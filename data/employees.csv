@@ -1,0 +1,2201 @@
+employee_id,hire_date,termination_date,department,job_level,age,work_location,work_arrangement,overtime,satisfaction_score,performance_rating,annual_salary_eur,employment_status
+EMP00001,2019-06-09,,Customer Support,Lead,42,Berlin,On-site,No,3.5,3,71900.0,Active
+EMP00002,2019-12-07,,Sales,Mid,27,Munich,Hybrid,No,3.3,1,62200.0,Active
+EMP00003,2022-11-22,,Engineering,Mid,35,Hamburg,Remote,No,3.9,3,65600.0,Active
+EMP00004,2021-11-22,2025-03-30,Operations,Mid,47,Cologne,Hybrid,No,3.4,5,52800.0,Former
+EMP00005,2021-01-20,,Sales,Mid,21,Remote,On-site,No,4.6,3,61600.0,Active
+EMP00006,2020-04-22,,Marketing,Senior,33,Berlin,Hybrid,No,3.9,3,63600.0,Active
+EMP00007,2020-04-27,,Sales,Senior,48,Munich,Hybrid,No,2.6,3,76900.0,Active
+EMP00008,2021-11-09,,Finance,Mid,31,Hamburg,On-site,Yes,4.2,3,57000.0,Active
+EMP00009,2024-12-01,,Sales,Junior,21,Cologne,On-site,No,4.1,5,39900.0,Active
+EMP00010,2018-11-25,,Engineering,Senior,29,Remote,Hybrid,No,4.2,3,78100.0,Active
+EMP00011,2021-09-02,,Sales,Junior,42,Berlin,Remote,Yes,2.3,3,42500.0,Active
+EMP00012,2022-07-08,,Engineering,Mid,36,Munich,Hybrid,No,3.4,3,65700.0,Active
+EMP00013,2019-11-17,,Sales,Mid,37,Hamburg,Remote,No,4.6,3,51700.0,Active
+EMP00014,2019-07-13,,Operations,Senior,35,Cologne,On-site,No,4.4,4,64600.0,Active
+EMP00015,2021-04-17,,Sales,Senior,34,Remote,On-site,Yes,3.7,3,77900.0,Active
+EMP00016,2018-07-06,,Finance,Senior,29,Berlin,Hybrid,Yes,3.4,3,77600.0,Active
+EMP00017,2022-08-19,,Engineering,Senior,40,Munich,On-site,No,4.7,3,84400.0,Active
+EMP00018,2019-10-06,,Finance,Mid,22,Hamburg,On-site,No,3.8,3,63700.0,Active
+EMP00019,2018-04-16,,Operations,Mid,36,Cologne,Hybrid,Yes,4.0,2,49100.0,Active
+EMP00020,2022-12-28,,Engineering,Lead,46,Remote,Hybrid,No,4.0,3,110700.0,Active
+EMP00021,2019-12-17,,Customer Support,Senior,22,Berlin,Hybrid,No,2.9,5,57800.0,Active
+EMP00022,2018-03-07,,Customer Support,Mid,37,Munich,Hybrid,No,3.0,2,49200.0,Active
+EMP00023,2018-02-26,,Sales,Senior,53,Hamburg,Hybrid,No,4.1,3,82300.0,Active
+EMP00024,2021-04-13,,Customer Support,Junior,39,Cologne,Remote,No,4.7,5,41200.0,Active
+EMP00025,2019-10-29,2023-07-07,Engineering,Senior,26,Remote,Hybrid,No,2.8,3,72900.0,Former
+EMP00026,2021-03-21,,Sales,Mid,39,Berlin,Hybrid,No,2.9,4,51300.0,Active
+EMP00027,2018-11-08,,Engineering,Junior,36,Munich,Hybrid,No,2.6,4,47200.0,Active
+EMP00028,2023-07-07,,Engineering,Mid,37,Hamburg,Hybrid,Yes,3.1,3,63400.0,Active
+EMP00029,2024-05-04,,Marketing,Mid,30,Cologne,On-site,No,3.9,3,58200.0,Active
+EMP00030,2019-07-15,,HR,Senior,25,Remote,On-site,No,3.6,3,76000.0,Active
+EMP00031,2020-09-03,,Engineering,Mid,25,Berlin,On-site,No,2.2,5,59200.0,Active
+EMP00032,2019-10-08,,Sales,Senior,36,Munich,On-site,No,3.4,5,83200.0,Active
+EMP00033,2024-05-09,,Sales,Mid,21,Hamburg,Hybrid,No,4.1,3,55500.0,Active
+EMP00034,2020-05-28,,Engineering,Mid,45,Cologne,Remote,No,3.9,4,59800.0,Active
+EMP00035,2023-12-10,,Customer Support,Junior,24,Remote,On-site,Yes,2.5,4,33800.0,Active
+EMP00036,2021-12-21,,Operations,Junior,21,Berlin,Hybrid,No,3.8,4,34900.0,Active
+EMP00037,2019-11-21,,Operations,Senior,22,Munich,Remote,No,4.3,4,60600.0,Active
+EMP00038,2021-08-22,,Marketing,Senior,38,Hamburg,Hybrid,No,2.5,5,65000.0,Active
+EMP00039,2018-01-13,,Customer Support,Senior,29,Cologne,On-site,No,4.0,4,71700.0,Active
+EMP00040,2018-04-01,,Engineering,Junior,21,Remote,Hybrid,No,2.9,2,49500.0,Active
+EMP00041,2021-02-05,,Marketing,Mid,33,Berlin,On-site,No,3.2,4,60400.0,Active
+EMP00042,2022-04-27,,Customer Support,Mid,29,Munich,On-site,No,2.7,3,54800.0,Active
+EMP00043,2021-06-05,,Sales,Junior,21,Hamburg,On-site,No,3.4,4,38800.0,Active
+EMP00044,2021-02-05,,Sales,Junior,30,Cologne,Hybrid,No,3.3,3,40600.0,Active
+EMP00045,2023-08-03,,Customer Support,Senior,34,Remote,On-site,No,3.6,3,58900.0,Active
+EMP00046,2020-12-13,,Sales,Junior,25,Berlin,Remote,No,4.5,3,41100.0,Active
+EMP00047,2024-01-29,,Engineering,Senior,35,Munich,Hybrid,No,3.5,3,88800.0,Active
+EMP00048,2023-01-11,,Customer Support,Mid,39,Hamburg,Hybrid,Yes,4.1,2,52100.0,Active
+EMP00049,2021-10-04,,Marketing,Junior,34,Cologne,On-site,Yes,3.4,4,46800.0,Active
+EMP00050,2020-04-10,,Sales,Senior,28,Remote,Hybrid,No,2.5,3,72900.0,Active
+EMP00051,2021-09-16,,Operations,Lead,30,Berlin,On-site,No,2.9,3,77900.0,Active
+EMP00052,2024-07-09,,Operations,Mid,44,Munich,Hybrid,No,4.1,4,50300.0,Active
+EMP00053,2018-10-08,,HR,Mid,28,Hamburg,Hybrid,No,4.1,3,53200.0,Active
+EMP00054,2023-01-25,2025-01-26,Finance,Mid,22,Cologne,On-site,Yes,3.0,3,51300.0,Former
+EMP00055,2022-02-01,,Finance,Junior,33,Remote,Remote,No,5.0,3,41200.0,Active
+EMP00056,2021-12-08,,Engineering,Junior,21,Berlin,Hybrid,No,3.2,5,50700.0,Active
+EMP00057,2018-06-09,,Engineering,Mid,25,Munich,On-site,Yes,3.0,3,60300.0,Active
+EMP00058,2021-08-26,,Marketing,Mid,46,Hamburg,On-site,No,3.8,3,50300.0,Active
+EMP00059,2024-02-01,,Customer Support,Junior,24,Cologne,Hybrid,No,3.6,4,40700.0,Active
+EMP00060,2023-10-16,,Engineering,Mid,42,Remote,Remote,No,3.6,3,67800.0,Active
+EMP00061,2023-02-13,,Sales,Mid,37,Berlin,Remote,No,3.9,4,57800.0,Active
+EMP00062,2021-03-02,,Sales,Junior,27,Munich,Hybrid,No,2.7,4,43000.0,Active
+EMP00063,2023-01-02,,Customer Support,Senior,26,Hamburg,On-site,No,4.2,2,64500.0,Active
+EMP00064,2019-03-02,,HR,Mid,41,Cologne,Hybrid,Yes,3.8,4,49100.0,Active
+EMP00065,2019-01-24,,Finance,Mid,39,Remote,Remote,No,4.5,4,53900.0,Active
+EMP00066,2021-08-30,2023-08-14,Operations,Mid,42,Berlin,Hybrid,No,3.3,3,53200.0,Former
+EMP00067,2022-08-20,2025-12-15,Operations,Junior,33,Munich,Hybrid,Yes,3.3,3,40000.0,Former
+EMP00068,2019-07-27,,Sales,Senior,21,Hamburg,On-site,No,4.6,5,80600.0,Active
+EMP00069,2023-09-16,,Finance,Mid,27,Cologne,On-site,No,1.6,3,52700.0,Active
+EMP00070,2020-09-16,2022-09-02,Engineering,Junior,36,Remote,On-site,No,1.9,5,43500.0,Former
+EMP00071,2019-12-30,,Sales,Mid,29,Berlin,On-site,No,3.2,4,55500.0,Active
+EMP00072,2020-02-24,,Sales,Senior,33,Munich,Remote,Yes,5.0,3,81100.0,Active
+EMP00073,2023-07-27,,Marketing,Junior,23,Hamburg,Hybrid,No,3.0,2,37600.0,Active
+EMP00074,2024-08-17,,Finance,Mid,23,Cologne,Hybrid,Yes,4.0,2,64700.0,Active
+EMP00075,2021-12-24,,Operations,Mid,30,Remote,Hybrid,No,3.5,3,50300.0,Active
+EMP00076,2020-06-01,,Finance,Mid,34,Berlin,On-site,No,2.7,3,57400.0,Active
+EMP00077,2019-09-09,,Customer Support,Mid,39,Munich,Hybrid,No,3.7,4,44400.0,Active
+EMP00078,2018-12-16,,Finance,Junior,32,Hamburg,Hybrid,No,2.9,2,39200.0,Active
+EMP00079,2024-10-10,2025-07-25,HR,Senior,21,Cologne,Hybrid,No,2.9,3,72600.0,Former
+EMP00080,2021-05-02,,Engineering,Lead,33,Remote,Remote,No,2.9,3,107600.0,Active
+EMP00081,2024-08-24,,Operations,Junior,39,Berlin,Hybrid,No,3.7,3,37600.0,Active
+EMP00082,2021-06-23,,Operations,Senior,36,Munich,On-site,No,3.5,4,70100.0,Active
+EMP00083,2024-01-24,,Sales,Senior,25,Hamburg,On-site,No,4.5,5,72900.0,Active
+EMP00084,2020-06-27,,Operations,Senior,30,Cologne,Hybrid,No,3.2,3,66000.0,Active
+EMP00085,2024-12-17,,Marketing,Mid,48,Remote,Remote,No,2.3,2,58500.0,Active
+EMP00086,2018-04-12,2021-12-28,Customer Support,Mid,24,Berlin,On-site,No,5.0,2,45500.0,Former
+EMP00087,2018-01-20,,HR,Mid,21,Munich,Hybrid,Yes,3.2,3,46300.0,Active
+EMP00088,2021-11-05,,Operations,Mid,29,Hamburg,Hybrid,No,3.7,3,51600.0,Active
+EMP00089,2023-06-01,,Sales,Junior,27,Cologne,Hybrid,No,4.5,3,41200.0,Active
+EMP00090,2023-01-25,,Finance,Senior,33,Remote,Hybrid,No,2.8,4,74300.0,Active
+EMP00091,2024-03-24,,Customer Support,Senior,40,Berlin,Hybrid,No,3.5,5,67600.0,Active
+EMP00092,2019-11-15,,Sales,Mid,48,Munich,Hybrid,No,3.5,4,56000.0,Active
+EMP00093,2018-05-25,,Engineering,Junior,43,Hamburg,On-site,No,3.5,4,51200.0,Active
+EMP00094,2018-09-05,,Finance,Senior,46,Cologne,Remote,No,2.5,3,77600.0,Active
+EMP00095,2023-05-18,,Operations,Mid,28,Remote,Hybrid,No,4.4,2,56300.0,Active
+EMP00096,2018-03-15,,Marketing,Senior,31,Berlin,Remote,No,2.8,2,80200.0,Active
+EMP00097,2020-10-14,,Sales,Senior,35,Munich,On-site,No,3.2,4,67400.0,Active
+EMP00098,2018-07-12,2021-10-30,Operations,Mid,33,Hamburg,On-site,Yes,4.7,3,47300.0,Former
+EMP00099,2020-05-09,,Customer Support,Lead,21,Cologne,Remote,No,2.9,3,72500.0,Active
+EMP00100,2021-06-11,,Operations,Lead,39,Remote,Hybrid,Yes,3.1,3,92300.0,Active
+EMP00101,2020-04-27,,Operations,Junior,44,Berlin,Hybrid,No,2.7,3,40400.0,Active
+EMP00102,2019-08-08,,Operations,Junior,39,Munich,Hybrid,No,3.3,1,44400.0,Active
+EMP00103,2018-03-02,,Engineering,Junior,41,Hamburg,Remote,No,3.9,4,49000.0,Active
+EMP00104,2020-08-11,,Marketing,Mid,25,Cologne,On-site,No,3.9,4,53200.0,Active
+EMP00105,2021-03-02,2023-02-15,Customer Support,Mid,32,Remote,Remote,No,2.2,4,44400.0,Former
+EMP00106,2019-01-14,,Finance,Junior,25,Berlin,On-site,Yes,3.4,3,40700.0,Active
+EMP00107,2023-04-18,,Operations,Junior,38,Munich,Remote,No,4.6,2,39500.0,Active
+EMP00108,2018-05-23,,HR,Senior,21,Hamburg,Hybrid,No,2.7,3,68400.0,Active
+EMP00109,2024-05-23,,Engineering,Junior,31,Cologne,On-site,No,4.6,3,49800.0,Active
+EMP00110,2023-06-21,,HR,Mid,37,Remote,On-site,No,2.0,3,51200.0,Active
+EMP00111,2019-08-14,,Marketing,Mid,37,Berlin,Hybrid,No,2.7,4,58600.0,Active
+EMP00112,2024-07-20,,Marketing,Junior,28,Munich,Hybrid,No,3.4,3,37000.0,Active
+EMP00113,2018-02-01,,Engineering,Junior,24,Hamburg,Hybrid,Yes,2.7,4,42300.0,Active
+EMP00114,2024-12-07,,Customer Support,Senior,26,Cologne,Hybrid,No,3.4,5,65200.0,Active
+EMP00115,2020-07-15,,Finance,Junior,30,Remote,Hybrid,No,3.5,4,43100.0,Active
+EMP00116,2019-03-31,,Operations,Lead,42,Berlin,Hybrid,No,3.6,4,87500.0,Active
+EMP00117,2019-06-29,,Customer Support,Mid,45,Munich,Hybrid,Yes,1.9,3,50400.0,Active
+EMP00118,2023-02-26,,Sales,Senior,32,Hamburg,Hybrid,No,2.2,3,81300.0,Active
+EMP00119,2023-06-08,,Operations,Junior,31,Cologne,Hybrid,Yes,3.4,4,39600.0,Active
+EMP00120,2023-03-24,,Engineering,Mid,33,Remote,Hybrid,No,2.1,4,62000.0,Active
+EMP00121,2021-05-20,,Sales,Mid,29,Berlin,Hybrid,No,3.7,3,57300.0,Active
+EMP00122,2022-12-01,,Customer Support,Junior,41,Munich,Hybrid,Yes,4.0,3,35200.0,Active
+EMP00123,2018-01-06,,Engineering,Junior,40,Hamburg,Hybrid,No,3.6,4,42400.0,Active
+EMP00124,2020-04-18,,Sales,Junior,31,Cologne,Hybrid,No,4.4,3,47600.0,Active
+EMP00125,2018-06-28,,Sales,Senior,23,Remote,Hybrid,No,3.0,5,77900.0,Active
+EMP00126,2024-09-30,,Engineering,Mid,22,Berlin,Remote,No,3.3,4,61700.0,Active
+EMP00127,2022-09-12,,Engineering,Junior,35,Munich,On-site,No,3.5,4,45300.0,Active
+EMP00128,2024-02-08,,Engineering,Mid,31,Hamburg,Hybrid,No,4.2,3,60200.0,Active
+EMP00129,2020-11-24,,Sales,Mid,36,Cologne,On-site,No,3.9,1,51300.0,Active
+EMP00130,2020-03-18,,Operations,Mid,25,Remote,Remote,Yes,3.6,4,58300.0,Active
+EMP00131,2022-10-07,,Operations,Junior,37,Berlin,On-site,No,3.9,4,42400.0,Active
+EMP00132,2022-01-15,,Sales,Lead,26,Munich,Hybrid,No,1.9,2,86600.0,Active
+EMP00133,2020-02-16,,Marketing,Mid,32,Hamburg,Hybrid,No,3.2,3,60400.0,Active
+EMP00134,2024-03-09,,Customer Support,Senior,33,Cologne,On-site,No,4.1,3,60400.0,Active
+EMP00135,2019-11-12,,Customer Support,Mid,34,Remote,Hybrid,No,4.4,4,48100.0,Active
+EMP00136,2023-03-01,,Sales,Junior,45,Berlin,On-site,No,2.9,4,37800.0,Active
+EMP00137,2023-05-10,,Customer Support,Mid,48,Munich,On-site,No,2.7,3,53700.0,Active
+EMP00138,2018-02-24,,Operations,Senior,21,Hamburg,Hybrid,No,3.2,2,72600.0,Active
+EMP00139,2019-12-23,,HR,Junior,32,Cologne,Hybrid,No,2.7,3,38300.0,Active
+EMP00140,2020-04-25,,HR,Lead,40,Remote,Hybrid,No,3.5,2,83500.0,Active
+EMP00141,2021-11-27,,Marketing,Mid,32,Berlin,Hybrid,Yes,2.7,1,55200.0,Active
+EMP00142,2020-11-14,,Finance,Junior,38,Munich,On-site,No,3.9,4,45000.0,Active
+EMP00143,2023-04-04,,Engineering,Junior,36,Hamburg,Hybrid,Yes,5.0,4,51900.0,Active
+EMP00144,2020-10-17,,Marketing,Senior,44,Cologne,Remote,No,3.7,2,74000.0,Active
+EMP00145,2023-12-09,,Customer Support,Mid,22,Remote,On-site,No,3.2,4,52700.0,Active
+EMP00146,2024-08-07,,Marketing,Mid,42,Berlin,Remote,Yes,4.5,3,59700.0,Active
+EMP00147,2021-03-03,,Engineering,Junior,31,Munich,On-site,Yes,4.8,3,46600.0,Active
+EMP00148,2020-09-06,,Engineering,Lead,26,Hamburg,On-site,No,2.7,2,105400.0,Active
+EMP00149,2019-10-28,,Operations,Senior,35,Cologne,On-site,Yes,2.8,3,75200.0,Active
+EMP00150,2021-10-22,,Sales,Senior,34,Remote,Hybrid,No,3.2,3,80600.0,Active
+EMP00151,2021-12-21,,Operations,Mid,24,Berlin,On-site,No,3.9,4,46900.0,Active
+EMP00152,2023-10-19,,HR,Senior,39,Munich,On-site,No,3.5,4,67400.0,Active
+EMP00153,2023-09-07,,Engineering,Junior,32,Hamburg,Remote,No,3.7,3,42500.0,Active
+EMP00154,2018-04-02,,Operations,Senior,27,Cologne,Hybrid,No,2.3,3,71600.0,Active
+EMP00155,2022-01-17,2024-09-15,Finance,Junior,35,Remote,Remote,No,3.6,3,49200.0,Former
+EMP00156,2018-07-10,,Operations,Mid,31,Berlin,On-site,No,3.2,4,51900.0,Active
+EMP00157,2021-12-30,,HR,Mid,48,Munich,On-site,Yes,2.9,3,47200.0,Active
+EMP00158,2020-06-15,,Engineering,Senior,36,Hamburg,Hybrid,No,4.2,2,77000.0,Active
+EMP00159,2022-04-15,,Customer Support,Mid,42,Cologne,Hybrid,No,3.8,3,52000.0,Active
+EMP00160,2020-03-06,,Sales,Senior,35,Remote,Hybrid,Yes,5.0,4,80200.0,Active
+EMP00161,2024-01-02,,Marketing,Mid,38,Berlin,Hybrid,No,3.9,4,55200.0,Active
+EMP00162,2021-01-17,,Engineering,Mid,32,Munich,Hybrid,No,3.0,5,61400.0,Active
+EMP00163,2022-08-17,,Engineering,Mid,22,Hamburg,Hybrid,Yes,5.0,4,70100.0,Active
+EMP00164,2022-02-27,,Customer Support,Mid,43,Cologne,Hybrid,Yes,2.3,5,49600.0,Active
+EMP00165,2020-01-13,,Engineering,Mid,21,Remote,Hybrid,No,2.5,3,60100.0,Active
+EMP00166,2022-01-03,,Operations,Senior,45,Berlin,Hybrid,No,3.7,3,65300.0,Active
+EMP00167,2023-03-19,,HR,Mid,38,Munich,On-site,Yes,3.6,2,47400.0,Active
+EMP00168,2024-09-06,,Sales,Junior,21,Hamburg,Remote,No,2.5,3,47300.0,Active
+EMP00169,2023-09-10,,HR,Lead,46,Cologne,Remote,No,4.5,3,82000.0,Active
+EMP00170,2019-08-12,,Sales,Mid,24,Remote,Hybrid,No,2.2,4,53200.0,Active
+EMP00171,2022-07-25,,Engineering,Junior,31,Berlin,Remote,No,2.2,4,49300.0,Active
+EMP00172,2022-05-10,,Sales,Mid,30,Munich,On-site,No,4.8,3,58200.0,Active
+EMP00173,2019-07-21,,Marketing,Mid,26,Hamburg,Hybrid,No,2.9,3,59600.0,Active
+EMP00174,2019-08-10,,Finance,Junior,50,Cologne,Remote,No,2.6,3,40200.0,Active
+EMP00175,2019-09-05,,Finance,Senior,35,Remote,Hybrid,No,3.2,4,85300.0,Active
+EMP00176,2021-09-27,,Customer Support,Junior,21,Berlin,Hybrid,No,3.3,4,35200.0,Active
+EMP00177,2019-04-03,2021-04-08,Engineering,Junior,21,Munich,Hybrid,No,2.1,4,50900.0,Former
+EMP00178,2024-12-22,,Engineering,Mid,30,Hamburg,Hybrid,No,4.0,4,69100.0,Active
+EMP00179,2022-06-05,,Finance,Senior,39,Cologne,On-site,No,5.0,4,81100.0,Active
+EMP00180,2018-05-03,,Operations,Lead,35,Remote,Hybrid,No,3.4,4,91900.0,Active
+EMP00181,2022-11-26,,Operations,Mid,25,Berlin,Hybrid,No,3.9,4,50200.0,Active
+EMP00182,2020-04-16,,Finance,Mid,34,Munich,On-site,Yes,2.9,5,63200.0,Active
+EMP00183,2022-10-24,,Marketing,Lead,42,Hamburg,On-site,Yes,3.1,3,97300.0,Active
+EMP00184,2020-04-15,,Customer Support,Senior,27,Cologne,On-site,Yes,3.5,1,55900.0,Active
+EMP00185,2023-12-08,,Sales,Junior,53,Remote,On-site,No,3.2,2,45700.0,Active
+EMP00186,2021-10-06,,Customer Support,Senior,41,Berlin,On-site,No,3.4,3,55800.0,Active
+EMP00187,2019-10-28,,Sales,Mid,39,Munich,On-site,No,2.3,4,51300.0,Active
+EMP00188,2019-12-17,,Sales,Mid,41,Hamburg,Hybrid,No,3.4,4,60400.0,Active
+EMP00189,2020-01-03,2023-09-29,Marketing,Junior,36,Cologne,On-site,No,3.0,3,43800.0,Former
+EMP00190,2022-06-21,2025-12-15,Customer Support,Lead,40,Remote,Hybrid,Yes,3.7,3,72900.0,Former
+EMP00191,2024-05-11,,Operations,Mid,24,Berlin,Hybrid,No,4.8,2,49500.0,Active
+EMP00192,2023-07-28,,Marketing,Junior,42,Munich,On-site,No,4.3,1,40300.0,Active
+EMP00193,2023-07-03,2025-12-15,Engineering,Senior,29,Hamburg,Hybrid,Yes,3.3,3,72100.0,Former
+EMP00194,2023-12-02,,Marketing,Junior,22,Cologne,Hybrid,No,1.9,4,37000.0,Active
+EMP00195,2020-06-25,,Finance,Senior,24,Remote,Hybrid,No,2.8,4,69900.0,Active
+EMP00196,2019-06-11,,Engineering,Junior,21,Berlin,Remote,No,3.3,5,52200.0,Active
+EMP00197,2021-07-12,,Sales,Senior,34,Munich,On-site,No,3.0,3,74300.0,Active
+EMP00198,2024-07-03,,Marketing,Mid,35,Hamburg,Remote,No,4.5,3,52700.0,Active
+EMP00199,2019-11-07,2024-03-06,Finance,Mid,21,Cologne,On-site,No,1.8,3,60900.0,Former
+EMP00200,2019-02-03,,Operations,Junior,37,Remote,Hybrid,No,4.1,2,42800.0,Active
+EMP00201,2022-03-31,,Customer Support,Senior,31,Berlin,On-site,No,4.4,3,67200.0,Active
+EMP00202,2022-10-22,,Operations,Mid,36,Munich,On-site,No,4.0,3,51100.0,Active
+EMP00203,2023-03-26,,Sales,Junior,42,Hamburg,On-site,No,4.0,4,39600.0,Active
+EMP00204,2018-02-27,,Sales,Junior,21,Cologne,Hybrid,No,5.0,4,40700.0,Active
+EMP00205,2023-01-29,,Finance,Junior,32,Remote,Hybrid,No,2.8,4,43700.0,Active
+EMP00206,2022-09-03,2025-12-15,Engineering,Mid,31,Berlin,Hybrid,Yes,3.2,4,56900.0,Former
+EMP00207,2024-12-14,,Marketing,Mid,26,Munich,Hybrid,No,2.7,4,60500.0,Active
+EMP00208,2018-03-16,,Operations,Junior,38,Hamburg,Hybrid,No,3.5,4,36400.0,Active
+EMP00209,2020-08-12,,Engineering,Mid,34,Cologne,On-site,No,3.3,4,64500.0,Active
+EMP00210,2020-01-03,2023-06-25,Finance,Junior,29,Remote,Hybrid,Yes,2.8,4,40900.0,Former
+EMP00211,2021-07-13,,Operations,Senior,23,Berlin,Hybrid,Yes,3.5,5,68100.0,Active
+EMP00212,2024-05-15,,Operations,Junior,40,Munich,Hybrid,No,5.0,4,35100.0,Active
+EMP00213,2020-01-13,,Sales,Mid,38,Hamburg,Remote,No,2.9,4,50500.0,Active
+EMP00214,2022-11-29,,HR,Senior,42,Cologne,Hybrid,No,3.8,4,72800.0,Active
+EMP00215,2020-05-10,,Customer Support,Mid,46,Remote,Hybrid,No,1.9,2,45000.0,Active
+EMP00216,2020-07-31,,Operations,Senior,41,Berlin,Hybrid,No,3.1,2,62800.0,Active
+EMP00217,2023-07-24,,Operations,Lead,38,Munich,Hybrid,No,3.7,3,81200.0,Active
+EMP00218,2024-03-04,2025-12-15,Engineering,Lead,32,Hamburg,Hybrid,No,2.5,4,92000.0,Former
+EMP00219,2022-02-25,,Sales,Mid,26,Cologne,On-site,Yes,3.9,2,56100.0,Active
+EMP00220,2021-05-30,,Engineering,Lead,38,Remote,Hybrid,No,2.4,3,87000.0,Active
+EMP00221,2019-08-22,,Finance,Mid,35,Berlin,Remote,No,3.0,3,54500.0,Active
+EMP00222,2022-02-23,,Engineering,Senior,35,Munich,Hybrid,Yes,3.9,4,77900.0,Active
+EMP00223,2023-07-24,,Engineering,Junior,35,Hamburg,On-site,No,2.9,4,43200.0,Active
+EMP00224,2021-12-24,,Finance,Senior,44,Cologne,Remote,No,3.5,3,77300.0,Active
+EMP00225,2020-11-27,,Finance,Mid,21,Remote,On-site,Yes,3.7,3,64700.0,Active
+EMP00226,2023-09-06,,Sales,Junior,22,Berlin,Remote,Yes,4.2,3,45300.0,Active
+EMP00227,2018-02-01,,Marketing,Junior,45,Munich,On-site,No,3.9,3,40300.0,Active
+EMP00228,2022-08-26,,Customer Support,Junior,32,Hamburg,Hybrid,No,3.2,3,34700.0,Active
+EMP00229,2023-03-05,,Operations,Senior,23,Cologne,On-site,No,4.2,4,76500.0,Active
+EMP00230,2018-06-22,2022-02-09,Marketing,Junior,42,Remote,Remote,Yes,2.3,3,37300.0,Former
+EMP00231,2018-08-30,,Engineering,Junior,33,Berlin,On-site,No,4.6,4,47500.0,Active
+EMP00232,2018-12-10,2021-03-26,Engineering,Mid,25,Munich,Hybrid,Yes,5.0,3,60200.0,Former
+EMP00233,2019-10-02,,Sales,Junior,43,Hamburg,Remote,Yes,4.1,2,43800.0,Active
+EMP00234,2024-06-01,,Customer Support,Senior,41,Cologne,Hybrid,No,3.6,3,68100.0,Active
+EMP00235,2020-12-14,2021-09-29,Customer Support,Senior,36,Remote,On-site,No,2.7,1,61800.0,Former
+EMP00236,2021-06-27,,Customer Support,Senior,21,Berlin,Remote,No,2.9,3,63100.0,Active
+EMP00237,2018-06-13,,Marketing,Senior,32,Munich,Hybrid,No,2.3,4,71200.0,Active
+EMP00238,2020-04-24,,Engineering,Junior,21,Hamburg,On-site,No,3.7,3,44800.0,Active
+EMP00239,2021-03-09,,Operations,Senior,41,Cologne,Hybrid,No,4.8,3,67200.0,Active
+EMP00240,2018-06-27,,Marketing,Junior,28,Remote,On-site,No,3.1,4,39600.0,Active
+EMP00241,2020-01-08,2022-06-22,Marketing,Junior,29,Berlin,Hybrid,Yes,4.3,5,45900.0,Former
+EMP00242,2019-03-14,,Customer Support,Mid,29,Munich,Remote,No,2.8,3,46200.0,Active
+EMP00243,2018-06-18,2022-10-10,HR,Mid,42,Hamburg,Hybrid,Yes,1.9,4,51600.0,Former
+EMP00244,2021-03-16,,Sales,Junior,38,Cologne,On-site,Yes,2.4,3,47600.0,Active
+EMP00245,2022-01-24,,Finance,Senior,31,Remote,On-site,Yes,4.0,4,82300.0,Active
+EMP00246,2020-11-15,2022-02-02,Engineering,Junior,27,Berlin,Hybrid,No,2.3,2,43900.0,Former
+EMP00247,2023-05-18,,Operations,Senior,40,Munich,On-site,Yes,2.7,3,74100.0,Active
+EMP00248,2020-05-18,,Engineering,Mid,32,Hamburg,On-site,No,3.9,3,57000.0,Active
+EMP00249,2019-02-11,,Sales,Lead,36,Cologne,Remote,Yes,3.0,3,90500.0,Active
+EMP00250,2019-09-18,,HR,Junior,29,Remote,Hybrid,No,3.4,4,36600.0,Active
+EMP00251,2023-06-07,,Engineering,Mid,33,Berlin,On-site,Yes,4.0,3,62200.0,Active
+EMP00252,2023-03-17,,Sales,Mid,30,Munich,Hybrid,No,2.3,4,49600.0,Active
+EMP00253,2021-03-25,,Engineering,Junior,41,Hamburg,On-site,Yes,4.4,3,48200.0,Active
+EMP00254,2019-12-07,,Finance,Senior,42,Cologne,Hybrid,No,1.7,3,67300.0,Active
+EMP00255,2020-01-31,,Sales,Senior,40,Remote,Hybrid,No,3.0,3,68500.0,Active
+EMP00256,2019-11-27,,Operations,Junior,21,Berlin,On-site,No,4.2,3,39200.0,Active
+EMP00257,2018-02-02,,Engineering,Junior,29,Munich,On-site,No,4.5,1,41700.0,Active
+EMP00258,2018-12-09,,Operations,Senior,39,Hamburg,On-site,No,3.0,4,60100.0,Active
+EMP00259,2021-07-06,,Customer Support,Senior,37,Cologne,Remote,No,3.7,2,60800.0,Active
+EMP00260,2022-05-02,,Operations,Lead,37,Remote,On-site,No,4.5,3,90900.0,Active
+EMP00261,2024-07-29,,Sales,Lead,33,Berlin,Hybrid,No,3.9,4,86100.0,Active
+EMP00262,2021-06-10,,Operations,Junior,40,Munich,Remote,No,3.4,3,40400.0,Active
+EMP00263,2019-04-11,,Sales,Junior,32,Hamburg,Hybrid,No,2.6,3,42600.0,Active
+EMP00264,2019-03-12,,HR,Junior,29,Cologne,On-site,No,3.8,3,43100.0,Active
+EMP00265,2022-06-02,,Finance,Junior,28,Remote,On-site,No,3.2,4,48400.0,Active
+EMP00266,2019-09-07,,HR,Mid,21,Berlin,Hybrid,No,2.4,3,58300.0,Active
+EMP00267,2018-10-03,2021-03-07,Operations,Lead,40,Munich,On-site,Yes,3.3,1,83100.0,Former
+EMP00268,2020-05-29,,Sales,Mid,49,Hamburg,Remote,No,4.0,3,61700.0,Active
+EMP00269,2023-10-10,,Engineering,Junior,34,Cologne,On-site,Yes,3.3,2,53000.0,Active
+EMP00270,2022-10-06,,Finance,Mid,34,Remote,On-site,Yes,2.3,3,57000.0,Active
+EMP00271,2020-11-30,,Finance,Senior,24,Berlin,Hybrid,Yes,3.2,4,72100.0,Active
+EMP00272,2023-04-06,,Engineering,Senior,29,Munich,Hybrid,No,2.5,2,77600.0,Active
+EMP00273,2020-09-23,,Engineering,Mid,46,Hamburg,Remote,No,2.6,3,65500.0,Active
+EMP00274,2022-07-06,,Sales,Mid,28,Cologne,Hybrid,No,4.0,4,59200.0,Active
+EMP00275,2023-09-23,,Operations,Mid,31,Remote,Hybrid,No,2.9,2,49100.0,Active
+EMP00276,2019-02-27,,Customer Support,Senior,40,Berlin,Hybrid,No,4.2,4,65100.0,Active
+EMP00277,2024-11-30,,Marketing,Junior,46,Munich,Hybrid,No,4.4,4,42100.0,Active
+EMP00278,2019-03-16,,HR,Lead,25,Hamburg,Hybrid,No,3.2,2,85200.0,Active
+EMP00279,2018-02-24,,Sales,Junior,37,Cologne,Hybrid,No,5.0,4,46500.0,Active
+EMP00280,2018-06-01,,Customer Support,Senior,21,Remote,On-site,No,4.0,4,66300.0,Active
+EMP00281,2023-08-13,,Operations,Senior,21,Berlin,Hybrid,No,2.4,2,62300.0,Active
+EMP00282,2019-04-02,,Customer Support,Mid,33,Munich,Hybrid,Yes,4.2,3,54000.0,Active
+EMP00283,2023-06-18,2025-12-15,Marketing,Senior,40,Hamburg,Hybrid,Yes,4.1,4,79000.0,Former
+EMP00284,2020-12-18,,Finance,Mid,21,Cologne,Hybrid,No,4.5,4,60700.0,Active
+EMP00285,2021-05-18,,Engineering,Junior,35,Remote,Remote,No,4.5,2,41600.0,Active
+EMP00286,2019-01-12,,Engineering,Mid,29,Berlin,Hybrid,Yes,4.3,4,64200.0,Active
+EMP00287,2021-11-16,,Engineering,Mid,46,Munich,Hybrid,No,4.0,4,56700.0,Active
+EMP00288,2022-12-19,,Finance,Senior,36,Hamburg,Hybrid,Yes,4.9,5,67500.0,Active
+EMP00289,2019-02-20,,Engineering,Mid,47,Cologne,On-site,No,3.4,3,62300.0,Active
+EMP00290,2023-04-23,,HR,Junior,53,Remote,Remote,No,2.8,4,43800.0,Active
+EMP00291,2021-10-18,,Operations,Mid,33,Berlin,Hybrid,Yes,2.8,4,52100.0,Active
+EMP00292,2019-11-06,,Marketing,Senior,47,Munich,Hybrid,No,2.9,3,76400.0,Active
+EMP00293,2023-06-24,,Sales,Senior,39,Hamburg,Hybrid,No,3.2,4,83500.0,Active
+EMP00294,2019-10-11,,HR,Senior,26,Cologne,Hybrid,No,4.1,4,75200.0,Active
+EMP00295,2021-03-26,,Sales,Junior,38,Remote,On-site,Yes,2.3,4,42300.0,Active
+EMP00296,2022-08-12,,HR,Mid,25,Berlin,Hybrid,No,2.3,3,48000.0,Active
+EMP00297,2022-11-06,,Finance,Junior,47,Munich,On-site,Yes,3.0,2,43800.0,Active
+EMP00298,2021-12-19,,Operations,Junior,32,Hamburg,On-site,No,4.7,4,35600.0,Active
+EMP00299,2019-03-30,2020-09-17,Engineering,Senior,34,Cologne,On-site,Yes,2.0,3,91600.0,Former
+EMP00300,2019-11-07,,Engineering,Mid,30,Remote,Hybrid,No,3.6,3,58100.0,Active
+EMP00301,2019-08-28,2020-12-14,Customer Support,Mid,33,Berlin,On-site,No,2.6,5,49600.0,Former
+EMP00302,2021-01-13,,Operations,Senior,32,Munich,On-site,No,4.7,3,62900.0,Active
+EMP00303,2021-09-27,,Customer Support,Mid,28,Hamburg,Hybrid,No,3.2,4,53700.0,Active
+EMP00304,2018-05-26,,Sales,Mid,37,Cologne,Remote,No,4.7,3,58400.0,Active
+EMP00305,2018-11-05,,HR,Junior,33,Remote,Hybrid,No,2.8,3,42900.0,Active
+EMP00306,2024-08-01,,Sales,Junior,31,Berlin,Hybrid,No,3.7,2,46500.0,Active
+EMP00307,2020-07-08,2023-11-16,Operations,Lead,39,Munich,On-site,No,2.5,2,93000.0,Former
+EMP00308,2023-10-21,,Engineering,Mid,32,Hamburg,Hybrid,No,4.5,3,56600.0,Active
+EMP00309,2023-09-14,,Finance,Mid,43,Cologne,On-site,Yes,3.9,2,55800.0,Active
+EMP00310,2020-08-01,2023-06-19,Engineering,Mid,39,Remote,Hybrid,No,2.7,4,69700.0,Former
+EMP00311,2022-01-16,2022-09-20,Sales,Senior,29,Berlin,On-site,No,2.7,3,82000.0,Former
+EMP00312,2018-08-01,,Finance,Lead,31,Munich,Hybrid,Yes,3.3,3,102000.0,Active
+EMP00313,2020-10-28,,Operations,Mid,21,Hamburg,Hybrid,No,4.8,3,53000.0,Active
+EMP00314,2022-09-21,,Engineering,Junior,35,Cologne,Hybrid,No,4.1,2,48600.0,Active
+EMP00315,2022-05-30,2022-12-19,Engineering,Junior,26,Remote,Hybrid,Yes,4.9,2,45500.0,Former
+EMP00316,2023-08-19,,Customer Support,Senior,47,Berlin,Hybrid,No,3.4,3,58200.0,Active
+EMP00317,2018-11-07,,HR,Junior,34,Munich,Hybrid,Yes,2.7,4,44000.0,Active
+EMP00318,2018-08-12,,HR,Junior,25,Hamburg,Hybrid,No,5.0,3,35300.0,Active
+EMP00319,2020-05-12,2022-10-03,Sales,Lead,43,Cologne,Hybrid,No,2.3,4,85500.0,Former
+EMP00320,2024-04-20,,Marketing,Lead,32,Remote,On-site,No,3.5,3,81900.0,Active
+EMP00321,2024-05-07,,Marketing,Senior,38,Berlin,Remote,No,4.4,3,76400.0,Active
+EMP00322,2023-05-27,,Marketing,Mid,38,Munich,Hybrid,No,3.6,3,60300.0,Active
+EMP00323,2021-12-26,,Engineering,Mid,44,Hamburg,Hybrid,No,2.2,2,58400.0,Active
+EMP00324,2018-04-24,,Sales,Junior,45,Cologne,Remote,Yes,3.5,3,41400.0,Active
+EMP00325,2020-06-15,,Marketing,Lead,21,Remote,Remote,No,3.7,4,90000.0,Active
+EMP00326,2019-08-27,,Marketing,Mid,35,Berlin,Hybrid,No,2.7,5,59900.0,Active
+EMP00327,2020-04-02,,Engineering,Senior,39,Munich,On-site,No,3.7,4,85800.0,Active
+EMP00328,2018-09-26,,Finance,Junior,40,Hamburg,Hybrid,No,3.6,3,45600.0,Active
+EMP00329,2018-08-10,,Sales,Junior,34,Cologne,Hybrid,No,3.0,3,42200.0,Active
+EMP00330,2020-01-08,,Operations,Senior,44,Remote,Remote,Yes,4.8,3,76100.0,Active
+EMP00331,2019-04-16,,Engineering,Junior,33,Berlin,Hybrid,Yes,4.2,3,51800.0,Active
+EMP00332,2020-09-10,,Finance,Senior,41,Munich,Remote,Yes,3.8,3,69600.0,Active
+EMP00333,2024-05-25,,HR,Junior,33,Hamburg,Remote,No,4.3,3,45300.0,Active
+EMP00334,2018-09-21,,Operations,Junior,35,Cologne,Hybrid,No,3.4,2,44100.0,Active
+EMP00335,2021-06-27,,Sales,Mid,35,Remote,On-site,Yes,4.6,4,55200.0,Active
+EMP00336,2019-02-09,,Customer Support,Lead,29,Berlin,Remote,No,3.2,4,69100.0,Active
+EMP00337,2022-11-21,,Operations,Senior,34,Munich,Hybrid,Yes,4.6,5,66300.0,Active
+EMP00338,2019-06-23,2020-09-26,Engineering,Lead,21,Hamburg,Remote,No,3.4,4,111900.0,Former
+EMP00339,2020-06-14,,Operations,Senior,40,Cologne,Hybrid,No,3.0,1,60200.0,Active
+EMP00340,2019-05-08,,Operations,Mid,37,Remote,On-site,No,2.4,4,54600.0,Active
+EMP00341,2024-01-17,,Operations,Mid,33,Berlin,On-site,Yes,3.8,3,55200.0,Active
+EMP00342,2024-06-15,,Engineering,Mid,44,Munich,On-site,No,3.7,3,56900.0,Active
+EMP00343,2024-02-04,,Customer Support,Lead,27,Hamburg,Hybrid,No,3.9,4,81100.0,Active
+EMP00344,2022-01-16,,Engineering,Mid,42,Cologne,Hybrid,No,3.1,3,62000.0,Active
+EMP00345,2022-11-06,2025-09-30,Operations,Senior,24,Remote,On-site,Yes,3.0,2,77000.0,Former
+EMP00346,2024-07-17,,Operations,Mid,21,Berlin,Remote,No,3.9,3,54700.0,Active
+EMP00347,2020-12-31,,Customer Support,Mid,38,Munich,Remote,No,4.1,3,48100.0,Active
+EMP00348,2018-11-30,,Operations,Senior,38,Hamburg,Hybrid,No,2.2,3,67500.0,Active
+EMP00349,2021-11-16,2022-06-08,Engineering,Lead,31,Cologne,On-site,No,4.8,4,90300.0,Former
+EMP00350,2019-01-23,,Sales,Mid,34,Remote,Remote,No,3.1,3,55900.0,Active
+EMP00351,2021-06-12,,HR,Lead,21,Berlin,Hybrid,No,4.4,3,74100.0,Active
+EMP00352,2024-09-13,,HR,Lead,38,Munich,On-site,No,3.7,3,76900.0,Active
+EMP00353,2021-03-20,,Sales,Junior,35,Hamburg,On-site,No,3.4,3,44000.0,Active
+EMP00354,2024-07-20,,Sales,Junior,25,Cologne,Hybrid,No,4.4,3,38900.0,Active
+EMP00355,2019-09-08,,Engineering,Senior,23,Remote,Hybrid,No,2.8,4,80400.0,Active
+EMP00356,2022-01-20,,Sales,Mid,28,Berlin,On-site,Yes,3.1,1,57700.0,Active
+EMP00357,2022-08-21,,Engineering,Senior,46,Munich,Hybrid,No,5.0,3,90800.0,Active
+EMP00358,2021-03-23,,Marketing,Lead,46,Hamburg,Hybrid,No,2.8,3,85300.0,Active
+EMP00359,2022-07-10,,Finance,Mid,51,Cologne,On-site,Yes,1.8,4,61200.0,Active
+EMP00360,2024-07-12,,Operations,Mid,43,Remote,Hybrid,Yes,3.4,3,48300.0,Active
+EMP00361,2018-05-17,,HR,Mid,42,Berlin,Remote,Yes,3.0,4,53500.0,Active
+EMP00362,2023-09-21,2025-07-08,Engineering,Lead,41,Munich,Hybrid,No,2.6,3,89300.0,Former
+EMP00363,2021-07-12,,Engineering,Junior,46,Hamburg,On-site,No,2.3,3,42500.0,Active
+EMP00364,2022-01-22,,Sales,Senior,34,Cologne,Hybrid,No,3.9,3,68200.0,Active
+EMP00365,2024-05-20,,Engineering,Senior,44,Remote,On-site,No,1.3,3,74900.0,Active
+EMP00366,2021-07-10,2024-07-09,HR,Junior,34,Berlin,Hybrid,Yes,4.8,3,39900.0,Former
+EMP00367,2018-08-28,,Operations,Lead,30,Munich,Hybrid,No,4.3,2,81100.0,Active
+EMP00368,2021-05-23,,Engineering,Senior,44,Hamburg,Hybrid,No,4.3,4,88700.0,Active
+EMP00369,2020-10-17,,Operations,Senior,42,Cologne,On-site,No,3.8,1,69900.0,Active
+EMP00370,2023-10-26,,Sales,Mid,32,Remote,Hybrid,No,3.4,5,53500.0,Active
+EMP00371,2023-04-13,,Operations,Junior,33,Berlin,Hybrid,No,4.0,4,39000.0,Active
+EMP00372,2022-11-23,,Operations,Junior,49,Munich,Hybrid,No,3.6,3,36700.0,Active
+EMP00373,2019-02-13,2020-09-07,Customer Support,Mid,32,Hamburg,Remote,No,2.6,4,45900.0,Former
+EMP00374,2018-10-28,,Engineering,Junior,33,Cologne,Remote,No,3.2,3,48900.0,Active
+EMP00375,2020-02-02,,Customer Support,Junior,48,Remote,Hybrid,Yes,3.5,4,32900.0,Active
+EMP00376,2024-05-31,,Sales,Junior,25,Berlin,Hybrid,No,2.9,4,40600.0,Active
+EMP00377,2019-02-24,2022-08-28,Customer Support,Mid,26,Munich,Hybrid,No,3.0,3,48900.0,Former
+EMP00378,2018-02-02,,Engineering,Junior,37,Hamburg,On-site,Yes,3.3,2,42500.0,Active
+EMP00379,2019-02-22,,Customer Support,Junior,29,Cologne,Hybrid,No,4.4,3,36900.0,Active
+EMP00380,2021-08-08,,Engineering,Mid,34,Remote,On-site,No,3.3,3,55400.0,Active
+EMP00381,2018-09-03,,Finance,Lead,43,Berlin,Hybrid,No,3.6,4,105300.0,Active
+EMP00382,2019-05-21,,Marketing,Mid,40,Munich,Hybrid,No,4.5,2,48300.0,Active
+EMP00383,2021-09-22,,Customer Support,Mid,41,Hamburg,On-site,No,1.8,4,44700.0,Active
+EMP00384,2024-06-02,,Operations,Junior,37,Cologne,On-site,Yes,3.2,2,34800.0,Active
+EMP00385,2022-10-16,,Customer Support,Mid,27,Remote,Remote,No,3.7,4,55100.0,Active
+EMP00386,2021-01-08,,Finance,Mid,48,Berlin,Remote,No,3.6,2,59400.0,Active
+EMP00387,2024-11-03,,Operations,Mid,22,Munich,Hybrid,No,4.0,3,48600.0,Active
+EMP00388,2021-05-21,2022-11-22,Operations,Mid,26,Hamburg,Remote,Yes,2.8,3,48100.0,Former
+EMP00389,2019-06-03,2020-03-25,Engineering,Junior,32,Cologne,Remote,Yes,3.4,5,47900.0,Former
+EMP00390,2018-11-05,,HR,Junior,21,Remote,Hybrid,No,3.4,3,43400.0,Active
+EMP00391,2018-10-13,,Engineering,Mid,31,Berlin,Hybrid,No,3.2,4,64800.0,Active
+EMP00392,2018-08-02,,Engineering,Mid,44,Munich,Hybrid,No,3.9,2,64500.0,Active
+EMP00393,2023-05-13,,Sales,Mid,38,Hamburg,Hybrid,No,4.1,4,50900.0,Active
+EMP00394,2018-06-10,,Customer Support,Mid,36,Cologne,On-site,No,3.4,4,49500.0,Active
+EMP00395,2024-04-30,,HR,Junior,34,Remote,Hybrid,No,3.9,2,35200.0,Active
+EMP00396,2020-11-20,,Engineering,Senior,32,Berlin,Hybrid,No,4.6,4,89900.0,Active
+EMP00397,2020-05-05,,Marketing,Junior,21,Munich,Hybrid,No,2.9,4,42600.0,Active
+EMP00398,2019-08-02,,Sales,Senior,29,Hamburg,Hybrid,No,3.6,4,75900.0,Active
+EMP00399,2023-04-14,,Operations,Senior,44,Cologne,On-site,No,3.7,4,60300.0,Active
+EMP00400,2019-06-26,,Engineering,Lead,37,Remote,Hybrid,No,2.6,3,111600.0,Active
+EMP00401,2022-09-19,,Sales,Mid,28,Berlin,Hybrid,No,4.0,4,54100.0,Active
+EMP00402,2021-01-01,2023-07-06,Marketing,Senior,25,Munich,Hybrid,No,4.5,3,63600.0,Former
+EMP00403,2024-06-18,,Marketing,Mid,28,Hamburg,Hybrid,Yes,3.3,3,53500.0,Active
+EMP00404,2023-03-20,,HR,Mid,21,Cologne,On-site,No,2.4,3,52800.0,Active
+EMP00405,2020-05-27,,Finance,Mid,43,Remote,Hybrid,Yes,3.3,5,61300.0,Active
+EMP00406,2021-01-19,,Marketing,Junior,34,Berlin,Remote,No,4.0,2,40900.0,Active
+EMP00407,2018-07-23,,Engineering,Senior,37,Munich,On-site,Yes,3.7,5,72200.0,Active
+EMP00408,2024-04-17,,Engineering,Mid,28,Hamburg,Hybrid,No,5.0,4,56000.0,Active
+EMP00409,2018-10-03,2019-05-18,Customer Support,Mid,26,Cologne,On-site,No,4.9,4,43900.0,Former
+EMP00410,2021-08-01,,Engineering,Mid,33,Remote,Hybrid,No,2.8,2,65100.0,Active
+EMP00411,2018-05-21,,HR,Senior,44,Berlin,Hybrid,No,2.5,3,69700.0,Active
+EMP00412,2023-06-11,,Sales,Mid,58,Munich,Hybrid,No,2.6,3,62000.0,Active
+EMP00413,2022-06-17,,Sales,Junior,41,Hamburg,Remote,No,3.1,4,38100.0,Active
+EMP00414,2022-04-02,,Engineering,Mid,40,Cologne,Hybrid,No,3.0,5,68100.0,Active
+EMP00415,2023-02-03,,Finance,Lead,34,Remote,Hybrid,No,3.2,3,100300.0,Active
+EMP00416,2019-10-10,,HR,Mid,41,Berlin,Hybrid,Yes,4.1,3,47300.0,Active
+EMP00417,2021-09-21,,Customer Support,Junior,34,Munich,On-site,Yes,5.0,5,38300.0,Active
+EMP00418,2022-12-04,,Customer Support,Junior,26,Hamburg,Hybrid,No,2.7,3,34800.0,Active
+EMP00419,2021-01-07,,Finance,Senior,38,Cologne,Hybrid,Yes,3.8,3,75600.0,Active
+EMP00420,2019-07-11,,Engineering,Senior,44,Remote,On-site,No,3.0,4,73800.0,Active
+EMP00421,2024-07-18,,Sales,Mid,38,Berlin,Hybrid,No,4.9,4,49900.0,Active
+EMP00422,2022-10-07,,Engineering,Junior,29,Munich,Hybrid,No,3.8,5,47700.0,Active
+EMP00423,2019-09-11,,Customer Support,Mid,40,Hamburg,Hybrid,No,3.8,3,50900.0,Active
+EMP00424,2021-02-20,,Operations,Mid,37,Cologne,Hybrid,No,3.1,4,50600.0,Active
+EMP00425,2023-04-13,,Engineering,Lead,22,Remote,Hybrid,No,4.2,2,106200.0,Active
+EMP00426,2024-04-10,,Engineering,Mid,35,Berlin,Hybrid,No,4.4,3,57600.0,Active
+EMP00427,2023-10-02,2025-12-15,Engineering,Mid,21,Munich,Hybrid,Yes,4.0,4,70100.0,Former
+EMP00428,2024-12-03,,Operations,Senior,38,Hamburg,On-site,Yes,4.4,3,70500.0,Active
+EMP00429,2022-05-12,,Engineering,Mid,22,Cologne,Remote,No,4.0,3,65000.0,Active
+EMP00430,2023-12-17,,Finance,Mid,34,Remote,On-site,No,3.0,4,61400.0,Active
+EMP00431,2018-03-06,,Operations,Senior,41,Berlin,On-site,Yes,2.3,1,63500.0,Active
+EMP00432,2020-11-29,,Marketing,Senior,43,Munich,Hybrid,Yes,3.6,3,76700.0,Active
+EMP00433,2023-09-29,,Operations,Mid,29,Hamburg,Hybrid,Yes,3.5,3,46600.0,Active
+EMP00434,2022-09-28,,Customer Support,Junior,49,Cologne,Hybrid,Yes,2.6,3,39000.0,Active
+EMP00435,2020-12-02,,Operations,Junior,33,Remote,On-site,No,3.1,3,36000.0,Active
+EMP00436,2021-11-25,,Marketing,Junior,34,Berlin,Hybrid,No,3.1,4,41300.0,Active
+EMP00437,2020-07-22,,Operations,Lead,40,Munich,On-site,No,2.3,2,88400.0,Active
+EMP00438,2019-01-22,2023-03-09,HR,Senior,30,Hamburg,Remote,No,2.7,3,71100.0,Former
+EMP00439,2022-01-02,,Sales,Mid,33,Cologne,Hybrid,No,3.9,3,56500.0,Active
+EMP00440,2020-11-14,,Marketing,Junior,38,Remote,Remote,No,4.8,2,40100.0,Active
+EMP00441,2019-06-15,,Sales,Junior,35,Berlin,Remote,No,3.7,3,38800.0,Active
+EMP00442,2021-04-01,,Engineering,Mid,34,Munich,Hybrid,No,4.4,5,64400.0,Active
+EMP00443,2019-02-16,,Finance,Senior,27,Hamburg,On-site,No,3.9,2,79300.0,Active
+EMP00444,2019-06-29,,HR,Mid,22,Cologne,Remote,No,3.7,3,58800.0,Active
+EMP00445,2022-08-09,,HR,Mid,30,Remote,Hybrid,No,4.0,4,48200.0,Active
+EMP00446,2023-01-21,,Sales,Junior,51,Berlin,Hybrid,No,2.5,3,43700.0,Active
+EMP00447,2020-06-18,,HR,Junior,29,Munich,Hybrid,No,5.0,4,39300.0,Active
+EMP00448,2021-05-29,,Marketing,Mid,39,Hamburg,Remote,No,4.2,3,57900.0,Active
+EMP00449,2020-04-16,,Operations,Senior,21,Cologne,On-site,Yes,4.3,3,76200.0,Active
+EMP00450,2023-06-28,,HR,Lead,35,Remote,Hybrid,Yes,3.2,2,79500.0,Active
+EMP00451,2022-02-01,,Sales,Senior,47,Berlin,On-site,Yes,2.7,3,80800.0,Active
+EMP00452,2022-02-12,,Customer Support,Mid,29,Munich,Hybrid,No,4.1,3,47500.0,Active
+EMP00453,2023-01-07,,Marketing,Mid,52,Hamburg,Remote,No,2.9,3,53100.0,Active
+EMP00454,2020-12-13,,Engineering,Mid,24,Cologne,Remote,No,3.7,4,62000.0,Active
+EMP00455,2021-10-04,,Finance,Senior,44,Remote,Hybrid,No,3.7,2,82600.0,Active
+EMP00456,2022-09-06,,Operations,Mid,32,Berlin,On-site,Yes,4.9,4,56500.0,Active
+EMP00457,2023-02-18,,Finance,Junior,34,Munich,Hybrid,No,4.3,1,43200.0,Active
+EMP00458,2020-08-14,,Engineering,Mid,31,Hamburg,On-site,No,4.8,3,65700.0,Active
+EMP00459,2020-04-04,,Finance,Mid,43,Cologne,Hybrid,No,2.8,2,62600.0,Active
+EMP00460,2022-02-07,,Engineering,Mid,33,Remote,Hybrid,No,2.9,2,61000.0,Active
+EMP00461,2018-05-31,,Customer Support,Junior,42,Berlin,Hybrid,No,2.4,3,33800.0,Active
+EMP00462,2020-09-12,,Sales,Mid,40,Munich,Remote,No,3.6,1,53000.0,Active
+EMP00463,2019-06-17,,Customer Support,Mid,32,Hamburg,Hybrid,No,2.9,3,47900.0,Active
+EMP00464,2019-07-10,,Operations,Mid,33,Cologne,On-site,Yes,4.4,2,56300.0,Active
+EMP00465,2024-04-25,,Sales,Senior,31,Remote,Hybrid,No,2.9,5,80300.0,Active
+EMP00466,2020-01-22,,HR,Junior,36,Berlin,Hybrid,No,3.7,3,41800.0,Active
+EMP00467,2019-05-20,,Customer Support,Junior,26,Munich,On-site,No,4.5,4,36400.0,Active
+EMP00468,2023-12-15,,Marketing,Senior,36,Hamburg,On-site,No,3.3,3,66200.0,Active
+EMP00469,2019-09-23,,Sales,Junior,44,Cologne,Hybrid,No,2.9,4,42200.0,Active
+EMP00470,2018-05-24,2021-06-06,Engineering,Mid,40,Remote,Hybrid,No,3.5,4,58900.0,Former
+EMP00471,2024-05-03,,Marketing,Mid,34,Berlin,Remote,Yes,1.9,4,60300.0,Active
+EMP00472,2018-05-13,,Sales,Mid,35,Munich,Remote,No,3.8,3,58700.0,Active
+EMP00473,2022-10-17,2025-05-01,Engineering,Junior,36,Hamburg,On-site,Yes,4.5,3,44300.0,Former
+EMP00474,2021-01-18,,Operations,Senior,38,Cologne,Remote,No,2.8,3,76900.0,Active
+EMP00475,2023-10-10,,Sales,Junior,25,Remote,Hybrid,No,4.2,3,45900.0,Active
+EMP00476,2018-09-02,,Operations,Mid,46,Berlin,Hybrid,Yes,2.7,3,55000.0,Active
+EMP00477,2019-06-05,,Sales,Junior,33,Munich,Hybrid,No,2.3,3,43600.0,Active
+EMP00478,2023-07-03,,Operations,Senior,21,Hamburg,Hybrid,Yes,4.8,3,69300.0,Active
+EMP00479,2022-07-18,,Sales,Junior,35,Cologne,Remote,No,2.9,3,48600.0,Active
+EMP00480,2024-11-17,,Engineering,Senior,35,Remote,Remote,No,2.0,4,88400.0,Active
+EMP00481,2023-12-16,,Finance,Lead,43,Berlin,Hybrid,No,3.6,3,96000.0,Active
+EMP00482,2024-04-23,,Operations,Senior,27,Munich,Hybrid,No,2.8,3,64100.0,Active
+EMP00483,2022-10-08,,Marketing,Mid,28,Hamburg,Hybrid,No,2.2,4,52600.0,Active
+EMP00484,2018-06-18,,Marketing,Lead,36,Cologne,Hybrid,No,1.4,4,94900.0,Active
+EMP00485,2020-11-14,,Operations,Junior,32,Remote,On-site,No,4.1,3,44300.0,Active
+EMP00486,2024-01-24,2025-12-15,Engineering,Junior,43,Berlin,On-site,Yes,4.6,3,43000.0,Former
+EMP00487,2024-01-16,,HR,Mid,35,Munich,Hybrid,No,2.7,1,57400.0,Active
+EMP00488,2019-04-23,,Customer Support,Junior,37,Hamburg,Hybrid,No,3.2,3,39000.0,Active
+EMP00489,2018-10-15,,Engineering,Junior,23,Cologne,Hybrid,No,3.1,4,52500.0,Active
+EMP00490,2019-04-25,,Operations,Lead,26,Remote,Hybrid,Yes,4.7,4,73900.0,Active
+EMP00491,2018-03-12,,Marketing,Mid,27,Berlin,Hybrid,No,3.8,3,49500.0,Active
+EMP00492,2021-09-06,,HR,Senior,35,Munich,On-site,No,4.3,4,64100.0,Active
+EMP00493,2020-07-23,,Engineering,Junior,42,Hamburg,Hybrid,No,2.6,3,50500.0,Active
+EMP00494,2018-01-29,,Operations,Junior,32,Cologne,On-site,No,2.8,5,42400.0,Active
+EMP00495,2018-08-27,,Customer Support,Junior,31,Remote,Hybrid,No,4.1,4,37500.0,Active
+EMP00496,2021-03-16,,Sales,Lead,37,Berlin,Hybrid,No,3.7,3,84900.0,Active
+EMP00497,2019-11-29,,Operations,Senior,38,Munich,Hybrid,No,3.7,3,67700.0,Active
+EMP00498,2019-01-04,,Engineering,Junior,51,Hamburg,Hybrid,No,4.0,4,46500.0,Active
+EMP00499,2018-06-03,,Sales,Mid,31,Cologne,On-site,No,3.9,4,55700.0,Active
+EMP00500,2018-07-31,,Finance,Junior,21,Remote,On-site,No,3.9,2,46900.0,Active
+EMP00501,2023-07-04,2025-12-15,HR,Mid,44,Berlin,Hybrid,No,4.1,3,59200.0,Former
+EMP00502,2019-08-22,,Customer Support,Mid,32,Munich,On-site,No,2.9,3,52100.0,Active
+EMP00503,2020-01-26,,Engineering,Senior,41,Hamburg,Remote,No,3.4,3,86900.0,Active
+EMP00504,2019-04-10,,Marketing,Mid,39,Cologne,On-site,No,2.8,3,49000.0,Active
+EMP00505,2019-09-08,,Finance,Junior,42,Remote,Remote,No,3.5,2,43100.0,Active
+EMP00506,2023-10-04,,Marketing,Mid,30,Berlin,Remote,No,3.0,4,58800.0,Active
+EMP00507,2020-05-03,,Finance,Junior,41,Munich,Hybrid,Yes,3.3,4,41500.0,Active
+EMP00508,2018-05-15,,Sales,Junior,25,Hamburg,On-site,No,3.6,4,44800.0,Active
+EMP00509,2019-12-08,,Sales,Mid,43,Cologne,Hybrid,No,2.2,3,57000.0,Active
+EMP00510,2024-03-10,,Sales,Mid,39,Remote,Remote,No,3.3,2,52100.0,Active
+EMP00511,2019-12-06,,Engineering,Mid,43,Berlin,On-site,No,3.5,2,56400.0,Active
+EMP00512,2019-12-13,,Operations,Junior,31,Munich,Hybrid,Yes,4.6,4,43700.0,Active
+EMP00513,2024-10-24,,Engineering,Senior,44,Hamburg,On-site,No,3.7,1,88600.0,Active
+EMP00514,2019-01-03,,Engineering,Mid,30,Cologne,Hybrid,No,3.4,3,66700.0,Active
+EMP00515,2023-07-18,,Finance,Mid,42,Remote,Remote,No,3.0,4,56800.0,Active
+EMP00516,2022-07-18,,Operations,Senior,30,Berlin,On-site,No,2.8,3,64700.0,Active
+EMP00517,2023-03-19,,Finance,Mid,35,Munich,On-site,No,4.0,3,58700.0,Active
+EMP00518,2020-12-28,,HR,Lead,40,Hamburg,Remote,Yes,2.9,2,94300.0,Active
+EMP00519,2019-05-22,2021-12-02,Operations,Mid,37,Cologne,On-site,Yes,4.3,2,46300.0,Former
+EMP00520,2024-04-02,,Finance,Mid,21,Remote,Hybrid,No,2.8,3,55800.0,Active
+EMP00521,2019-08-26,,Finance,Senior,43,Berlin,Hybrid,Yes,3.3,3,80700.0,Active
+EMP00522,2023-07-05,,Customer Support,Senior,29,Munich,On-site,No,2.7,1,63000.0,Active
+EMP00523,2019-11-14,,Engineering,Mid,39,Hamburg,On-site,No,4.2,3,65800.0,Active
+EMP00524,2021-06-15,,Sales,Junior,47,Cologne,Remote,No,4.4,5,40000.0,Active
+EMP00525,2019-07-02,,Customer Support,Mid,30,Remote,Remote,No,3.6,3,48800.0,Active
+EMP00526,2019-12-10,,Engineering,Mid,40,Berlin,Hybrid,No,2.5,3,69000.0,Active
+EMP00527,2020-02-08,,Operations,Junior,34,Munich,On-site,No,3.9,4,42400.0,Active
+EMP00528,2023-09-08,2025-12-15,Operations,Junior,29,Hamburg,Hybrid,No,4.1,3,42100.0,Former
+EMP00529,2019-03-18,,Operations,Mid,26,Cologne,On-site,No,4.0,3,51200.0,Active
+EMP00530,2020-12-22,,Operations,Senior,41,Remote,On-site,Yes,3.3,5,75000.0,Active
+EMP00531,2021-01-22,,Marketing,Mid,39,Berlin,Remote,No,4.5,3,59100.0,Active
+EMP00532,2021-11-13,,Operations,Mid,33,Munich,Hybrid,No,4.0,2,49400.0,Active
+EMP00533,2024-07-14,,Operations,Senior,44,Hamburg,On-site,Yes,3.0,3,60500.0,Active
+EMP00534,2024-05-08,,Engineering,Mid,43,Cologne,Hybrid,No,3.8,4,61500.0,Active
+EMP00535,2023-03-25,2025-02-20,Engineering,Mid,30,Remote,Hybrid,Yes,3.3,1,64600.0,Former
+EMP00536,2021-09-10,,HR,Mid,42,Berlin,Hybrid,No,3.5,3,49000.0,Active
+EMP00537,2022-09-17,,Marketing,Senior,38,Munich,On-site,Yes,1.2,3,65100.0,Active
+EMP00538,2020-03-31,2023-02-20,Engineering,Junior,31,Hamburg,On-site,No,3.3,2,48200.0,Former
+EMP00539,2021-01-27,2023-11-17,Operations,Senior,33,Cologne,Hybrid,No,3.3,3,76900.0,Former
+EMP00540,2022-11-26,,Marketing,Mid,35,Remote,Hybrid,No,3.8,1,53500.0,Active
+EMP00541,2022-06-25,,HR,Junior,36,Berlin,Hybrid,Yes,3.0,3,40000.0,Active
+EMP00542,2022-02-24,,Engineering,Senior,25,Munich,Remote,No,4.4,3,77100.0,Active
+EMP00543,2023-04-01,,Marketing,Mid,37,Hamburg,Hybrid,Yes,3.3,3,58900.0,Active
+EMP00544,2020-09-06,,HR,Mid,26,Cologne,Hybrid,No,3.4,4,46100.0,Active
+EMP00545,2022-04-25,,Engineering,Junior,34,Remote,On-site,No,2.6,3,48900.0,Active
+EMP00546,2019-06-07,,Operations,Mid,43,Berlin,Hybrid,Yes,3.4,3,56000.0,Active
+EMP00547,2021-06-20,,Finance,Junior,42,Munich,On-site,No,4.8,3,42500.0,Active
+EMP00548,2022-03-18,,Sales,Lead,22,Hamburg,On-site,No,3.8,2,81700.0,Active
+EMP00549,2022-03-17,,Engineering,Junior,31,Cologne,Hybrid,No,2.9,3,50900.0,Active
+EMP00550,2021-05-17,,Finance,Senior,45,Remote,On-site,No,4.2,4,80700.0,Active
+EMP00551,2021-09-12,,Customer Support,Senior,29,Berlin,Hybrid,Yes,3.8,4,59100.0,Active
+EMP00552,2020-12-28,,Engineering,Junior,35,Munich,Remote,No,5.0,5,45900.0,Active
+EMP00553,2019-10-09,,HR,Junior,35,Hamburg,Hybrid,Yes,5.0,3,35500.0,Active
+EMP00554,2024-05-02,,Customer Support,Mid,30,Cologne,On-site,Yes,1.9,3,52900.0,Active
+EMP00555,2023-01-09,,Customer Support,Mid,30,Remote,On-site,No,3.4,3,45700.0,Active
+EMP00556,2020-03-12,,Engineering,Senior,23,Berlin,On-site,No,3.6,1,89200.0,Active
+EMP00557,2024-05-09,,Operations,Junior,43,Munich,On-site,No,3.6,2,41200.0,Active
+EMP00558,2022-07-31,,Engineering,Mid,51,Hamburg,On-site,No,4.5,2,65500.0,Active
+EMP00559,2021-02-03,,Finance,Mid,37,Cologne,Hybrid,Yes,4.2,3,58600.0,Active
+EMP00560,2021-07-22,,Operations,Junior,21,Remote,On-site,No,2.6,3,39400.0,Active
+EMP00561,2022-12-01,,Sales,Mid,41,Berlin,Hybrid,Yes,3.1,3,52600.0,Active
+EMP00562,2021-03-12,,Engineering,Junior,23,Munich,Hybrid,No,5.0,3,50900.0,Active
+EMP00563,2018-11-20,,HR,Senior,21,Hamburg,Hybrid,No,5.0,1,68700.0,Active
+EMP00564,2019-04-02,,HR,Mid,29,Cologne,On-site,No,2.2,3,54500.0,Active
+EMP00565,2023-02-15,,Finance,Senior,21,Remote,Hybrid,No,4.4,4,85400.0,Active
+EMP00566,2023-06-30,,Marketing,Junior,26,Berlin,Remote,No,3.9,3,39200.0,Active
+EMP00567,2019-05-06,,Sales,Mid,30,Munich,Hybrid,No,2.6,1,54900.0,Active
+EMP00568,2019-11-17,,HR,Mid,45,Hamburg,Hybrid,No,4.1,4,49000.0,Active
+EMP00569,2023-10-11,,Marketing,Mid,33,Cologne,Hybrid,No,2.9,4,60600.0,Active
+EMP00570,2022-06-11,,Customer Support,Mid,32,Remote,On-site,No,5.0,4,49100.0,Active
+EMP00571,2018-04-30,,Engineering,Mid,36,Berlin,Remote,No,4.0,2,60200.0,Active
+EMP00572,2019-06-03,,Sales,Junior,21,Munich,On-site,No,4.0,4,42900.0,Active
+EMP00573,2018-10-10,,HR,Mid,36,Hamburg,Hybrid,Yes,4.1,3,55800.0,Active
+EMP00574,2020-10-15,,Sales,Senior,39,Cologne,On-site,No,2.5,2,81200.0,Active
+EMP00575,2020-11-12,2024-01-08,Finance,Mid,42,Remote,Hybrid,No,3.4,3,64200.0,Former
+EMP00576,2018-04-11,,Sales,Mid,33,Berlin,Remote,No,4.6,3,61800.0,Active
+EMP00577,2022-10-22,,Engineering,Junior,32,Munich,Hybrid,No,4.2,3,48900.0,Active
+EMP00578,2020-01-22,2023-03-12,Sales,Mid,23,Hamburg,Hybrid,Yes,3.4,4,53200.0,Former
+EMP00579,2024-03-08,,Customer Support,Mid,43,Cologne,On-site,No,2.6,2,43200.0,Active
+EMP00580,2020-06-19,,Engineering,Mid,23,Remote,On-site,No,4.1,3,56900.0,Active
+EMP00581,2020-02-22,,Customer Support,Junior,49,Berlin,Hybrid,Yes,3.0,4,37100.0,Active
+EMP00582,2024-05-27,,Operations,Junior,27,Munich,Hybrid,No,2.9,3,37200.0,Active
+EMP00583,2018-05-28,,Engineering,Mid,39,Hamburg,Hybrid,Yes,3.3,3,67400.0,Active
+EMP00584,2020-05-18,,Operations,Mid,45,Cologne,Hybrid,Yes,2.1,4,58500.0,Active
+EMP00585,2024-06-29,2025-12-15,Engineering,Mid,39,Remote,Hybrid,No,3.8,2,69300.0,Former
+EMP00586,2020-09-10,,Engineering,Mid,32,Berlin,Hybrid,No,5.0,4,63200.0,Active
+EMP00587,2020-11-23,,Finance,Mid,33,Munich,On-site,No,1.9,5,58100.0,Active
+EMP00588,2020-10-20,,Engineering,Mid,39,Hamburg,On-site,No,3.5,3,55200.0,Active
+EMP00589,2023-04-28,,Customer Support,Senior,34,Cologne,Remote,No,3.3,3,62500.0,Active
+EMP00590,2021-12-21,,Customer Support,Junior,26,Remote,Hybrid,No,5.0,5,34100.0,Active
+EMP00591,2023-01-23,,Operations,Mid,35,Berlin,Hybrid,Yes,2.7,4,53100.0,Active
+EMP00592,2023-08-09,,Operations,Junior,31,Munich,Hybrid,No,2.2,3,44100.0,Active
+EMP00593,2018-04-19,,Marketing,Mid,39,Hamburg,Remote,Yes,3.9,3,49600.0,Active
+EMP00594,2022-02-09,,Operations,Mid,27,Cologne,Hybrid,No,5.0,3,46200.0,Active
+EMP00595,2019-08-21,,Finance,Senior,26,Remote,Hybrid,No,3.7,4,81400.0,Active
+EMP00596,2019-05-29,,Sales,Mid,26,Berlin,On-site,No,3.7,3,55700.0,Active
+EMP00597,2022-10-25,,Marketing,Senior,26,Munich,Hybrid,Yes,3.1,4,68300.0,Active
+EMP00598,2018-04-29,,Operations,Senior,31,Hamburg,Hybrid,Yes,4.0,3,65800.0,Active
+EMP00599,2023-04-06,,Engineering,Lead,37,Cologne,Remote,No,5.0,3,92500.0,Active
+EMP00600,2024-05-03,,Engineering,Mid,40,Remote,Hybrid,No,3.7,1,66200.0,Active
+EMP00601,2023-01-09,,Operations,Mid,37,Berlin,On-site,No,3.9,3,47100.0,Active
+EMP00602,2022-03-16,,Sales,Junior,33,Munich,On-site,No,3.4,3,43500.0,Active
+EMP00603,2021-01-21,,Marketing,Mid,34,Hamburg,Hybrid,No,3.7,3,57700.0,Active
+EMP00604,2021-12-07,,Engineering,Mid,34,Cologne,On-site,No,4.3,5,66400.0,Active
+EMP00605,2023-02-26,,Sales,Junior,35,Remote,Hybrid,Yes,3.4,5,37800.0,Active
+EMP00606,2022-11-10,,Engineering,Junior,28,Berlin,Hybrid,Yes,3.5,3,50200.0,Active
+EMP00607,2020-04-20,,Engineering,Mid,31,Munich,Hybrid,No,4.1,5,69200.0,Active
+EMP00608,2019-07-17,,Customer Support,Senior,35,Hamburg,Hybrid,No,4.0,3,65400.0,Active
+EMP00609,2020-07-31,,Operations,Senior,21,Cologne,Remote,No,4.1,4,74800.0,Active
+EMP00610,2024-09-04,,Operations,Lead,36,Remote,On-site,Yes,4.1,3,83600.0,Active
+EMP00611,2019-06-14,,Marketing,Mid,37,Berlin,On-site,No,4.0,3,58400.0,Active
+EMP00612,2019-12-20,,Customer Support,Mid,30,Munich,Remote,No,4.4,3,42700.0,Active
+EMP00613,2019-04-23,,Engineering,Lead,30,Hamburg,Hybrid,No,4.5,2,102500.0,Active
+EMP00614,2018-11-12,,Operations,Junior,51,Cologne,Remote,No,4.7,3,35000.0,Active
+EMP00615,2024-03-06,,Operations,Junior,38,Remote,Hybrid,Yes,2.5,3,35400.0,Active
+EMP00616,2022-12-17,,Marketing,Mid,33,Berlin,Hybrid,No,3.4,3,58700.0,Active
+EMP00617,2019-09-14,,Engineering,Junior,36,Munich,On-site,No,1.7,3,46100.0,Active
+EMP00618,2020-01-22,,Customer Support,Junior,37,Hamburg,On-site,No,3.1,3,34800.0,Active
+EMP00619,2023-02-06,,Operations,Lead,48,Cologne,Hybrid,Yes,3.7,3,79500.0,Active
+EMP00620,2023-12-16,,Marketing,Junior,37,Remote,On-site,No,2.9,3,37000.0,Active
+EMP00621,2019-08-27,,Finance,Junior,21,Berlin,On-site,No,3.5,2,46900.0,Active
+EMP00622,2024-05-28,,Sales,Mid,43,Munich,Hybrid,No,5.0,3,63500.0,Active
+EMP00623,2020-03-18,,Engineering,Senior,46,Hamburg,Hybrid,No,5.0,4,71000.0,Active
+EMP00624,2023-01-05,,Sales,Mid,32,Cologne,On-site,No,2.1,3,50900.0,Active
+EMP00625,2023-04-14,,Engineering,Mid,51,Remote,On-site,No,4.1,2,69000.0,Active
+EMP00626,2021-05-29,,Marketing,Senior,37,Berlin,Hybrid,No,3.6,3,73600.0,Active
+EMP00627,2020-03-15,,Operations,Mid,36,Munich,Hybrid,Yes,2.8,4,54500.0,Active
+EMP00628,2019-01-09,,Sales,Mid,23,Hamburg,Hybrid,No,3.0,3,52700.0,Active
+EMP00629,2024-11-30,,Finance,Senior,23,Cologne,Hybrid,Yes,4.2,4,69000.0,Active
+EMP00630,2019-03-03,,Finance,Mid,41,Remote,On-site,No,4.0,4,54500.0,Active
+EMP00631,2021-01-07,,Operations,Junior,21,Berlin,Hybrid,No,3.0,3,37400.0,Active
+EMP00632,2020-06-24,,Engineering,Senior,42,Munich,Hybrid,No,3.5,5,89200.0,Active
+EMP00633,2023-03-26,,Engineering,Junior,41,Hamburg,Hybrid,No,4.0,5,48500.0,Active
+EMP00634,2024-07-23,,Engineering,Senior,41,Cologne,Remote,Yes,3.7,3,87200.0,Active
+EMP00635,2019-11-20,,Engineering,Junior,21,Remote,Hybrid,No,3.4,5,50900.0,Active
+EMP00636,2024-06-15,,Sales,Mid,38,Berlin,Remote,No,3.0,5,52100.0,Active
+EMP00637,2018-03-11,2021-04-01,HR,Senior,29,Munich,Hybrid,Yes,2.8,2,72100.0,Former
+EMP00638,2022-08-09,,Sales,Senior,37,Hamburg,Hybrid,No,3.1,3,65200.0,Active
+EMP00639,2023-03-07,,Operations,Mid,46,Cologne,Hybrid,Yes,3.2,2,47600.0,Active
+EMP00640,2020-10-14,,Marketing,Senior,38,Remote,On-site,Yes,3.6,4,80100.0,Active
+EMP00641,2018-09-01,,HR,Junior,44,Berlin,Remote,Yes,3.5,2,35100.0,Active
+EMP00642,2020-01-16,,Operations,Senior,38,Munich,On-site,No,3.8,4,62900.0,Active
+EMP00643,2021-12-31,,Engineering,Lead,21,Hamburg,On-site,Yes,3.1,3,87000.0,Active
+EMP00644,2020-04-15,,Engineering,Junior,43,Cologne,Remote,No,2.7,3,50800.0,Active
+EMP00645,2018-11-16,,Engineering,Senior,49,Remote,Hybrid,No,3.8,3,86900.0,Active
+EMP00646,2019-03-03,,Operations,Junior,36,Berlin,Hybrid,No,5.0,5,38400.0,Active
+EMP00647,2024-06-02,,Engineering,Senior,35,Munich,On-site,No,3.0,3,86800.0,Active
+EMP00648,2024-04-02,,Operations,Junior,42,Hamburg,On-site,No,3.3,3,44600.0,Active
+EMP00649,2020-09-11,,HR,Lead,26,Cologne,On-site,Yes,4.0,3,74600.0,Active
+EMP00650,2022-08-15,,Customer Support,Senior,36,Remote,On-site,No,3.5,3,71200.0,Active
+EMP00651,2019-01-18,2021-07-19,Finance,Senior,24,Berlin,On-site,No,2.0,3,70000.0,Former
+EMP00652,2024-04-20,,Engineering,Mid,27,Munich,On-site,No,4.5,4,59800.0,Active
+EMP00653,2021-08-10,,Customer Support,Senior,30,Hamburg,On-site,Yes,2.6,3,62000.0,Active
+EMP00654,2020-07-30,,Operations,Junior,29,Cologne,On-site,No,3.8,4,42700.0,Active
+EMP00655,2020-03-13,,Sales,Mid,28,Remote,Remote,No,4.3,3,54600.0,Active
+EMP00656,2020-12-21,,Sales,Mid,48,Berlin,On-site,No,2.8,3,52800.0,Active
+EMP00657,2020-05-01,,Operations,Junior,39,Munich,Remote,No,3.3,4,40700.0,Active
+EMP00658,2019-06-23,,Engineering,Mid,37,Hamburg,On-site,No,2.4,4,57800.0,Active
+EMP00659,2019-08-23,,Engineering,Junior,33,Cologne,Hybrid,No,2.8,4,52800.0,Active
+EMP00660,2018-09-04,,Operations,Mid,32,Remote,Hybrid,No,3.7,2,56800.0,Active
+EMP00661,2023-10-12,,Operations,Mid,23,Berlin,On-site,No,3.7,3,45700.0,Active
+EMP00662,2018-03-05,,Engineering,Mid,22,Munich,Hybrid,No,3.4,3,65100.0,Active
+EMP00663,2021-09-09,,Marketing,Mid,46,Hamburg,Remote,No,3.2,4,50800.0,Active
+EMP00664,2021-05-02,,Operations,Senior,24,Cologne,On-site,No,3.9,5,72700.0,Active
+EMP00665,2019-12-03,,Finance,Junior,25,Remote,Hybrid,Yes,3.6,3,43800.0,Active
+EMP00666,2019-01-08,2019-09-08,Engineering,Senior,25,Berlin,Remote,No,2.7,2,83500.0,Former
+EMP00667,2023-08-09,,Operations,Mid,37,Munich,Hybrid,No,4.1,3,46000.0,Active
+EMP00668,2020-06-07,,Operations,Mid,48,Hamburg,Hybrid,Yes,5.0,3,52200.0,Active
+EMP00669,2024-01-06,,Engineering,Senior,33,Cologne,Hybrid,Yes,4.5,3,89800.0,Active
+EMP00670,2024-11-01,2025-12-15,Engineering,Lead,36,Remote,Hybrid,Yes,3.9,2,106700.0,Former
+EMP00671,2018-10-24,,Customer Support,Senior,32,Berlin,Hybrid,Yes,4.0,3,69200.0,Active
+EMP00672,2021-05-14,,Customer Support,Mid,35,Munich,On-site,Yes,4.2,3,48200.0,Active
+EMP00673,2018-11-27,,Operations,Junior,38,Hamburg,Remote,Yes,4.9,3,37100.0,Active
+EMP00674,2020-01-10,,Finance,Senior,44,Cologne,On-site,No,4.3,3,85700.0,Active
+EMP00675,2023-06-06,,Engineering,Junior,33,Remote,Hybrid,No,1.8,5,49300.0,Active
+EMP00676,2020-03-05,,Operations,Junior,25,Berlin,Hybrid,No,4.3,2,35500.0,Active
+EMP00677,2022-03-05,2025-12-15,HR,Mid,44,Munich,Remote,No,3.4,3,53600.0,Former
+EMP00678,2022-08-31,,Sales,Junior,33,Hamburg,On-site,No,3.5,2,39100.0,Active
+EMP00679,2023-12-08,2025-12-15,Marketing,Mid,27,Cologne,Hybrid,Yes,3.4,3,55900.0,Former
+EMP00680,2018-10-09,,Customer Support,Mid,32,Remote,Hybrid,No,4.8,2,42800.0,Active
+EMP00681,2022-08-22,,Operations,Junior,22,Berlin,Remote,Yes,3.0,2,39200.0,Active
+EMP00682,2018-11-04,,Sales,Mid,29,Munich,Remote,No,3.3,4,53800.0,Active
+EMP00683,2023-09-03,,Engineering,Senior,42,Hamburg,Hybrid,No,3.1,3,73100.0,Active
+EMP00684,2018-03-23,,Engineering,Junior,25,Cologne,Hybrid,No,2.8,2,43000.0,Active
+EMP00685,2020-08-28,,Marketing,Junior,32,Remote,Hybrid,No,3.2,5,38900.0,Active
+EMP00686,2024-05-13,,Customer Support,Mid,37,Berlin,Remote,Yes,2.2,4,46100.0,Active
+EMP00687,2022-08-26,,Engineering,Senior,29,Munich,Hybrid,No,3.0,3,80300.0,Active
+EMP00688,2019-05-07,,Finance,Senior,45,Hamburg,Remote,No,4.1,3,77900.0,Active
+EMP00689,2021-10-19,2024-12-13,Customer Support,Mid,61,Cologne,Hybrid,Yes,4.9,4,43800.0,Former
+EMP00690,2022-11-12,2023-06-14,Finance,Senior,25,Remote,Hybrid,Yes,3.5,4,82200.0,Former
+EMP00691,2022-01-03,,Customer Support,Junior,34,Berlin,Hybrid,No,4.0,3,32900.0,Active
+EMP00692,2019-09-28,,Sales,Mid,35,Munich,Remote,No,3.2,4,55300.0,Active
+EMP00693,2019-11-21,,Finance,Mid,36,Hamburg,On-site,No,2.3,4,62200.0,Active
+EMP00694,2019-09-13,,Marketing,Lead,42,Cologne,Hybrid,No,4.7,3,93800.0,Active
+EMP00695,2018-10-08,,Engineering,Senior,27,Remote,On-site,No,4.3,2,79000.0,Active
+EMP00696,2022-01-31,,Operations,Mid,45,Berlin,Hybrid,No,3.9,3,50900.0,Active
+EMP00697,2019-11-27,,HR,Senior,39,Munich,Remote,No,2.8,3,60600.0,Active
+EMP00698,2018-08-05,,Customer Support,Mid,22,Hamburg,Remote,Yes,4.6,1,46300.0,Active
+EMP00699,2023-09-23,,Engineering,Mid,44,Cologne,On-site,No,4.4,3,67900.0,Active
+EMP00700,2018-04-12,,Operations,Mid,32,Remote,Hybrid,No,2.5,4,50400.0,Active
+EMP00701,2020-06-26,,Customer Support,Junior,37,Berlin,Hybrid,No,2.3,3,36300.0,Active
+EMP00702,2023-10-18,,Customer Support,Mid,34,Munich,On-site,No,4.3,3,51100.0,Active
+EMP00703,2022-01-09,,Customer Support,Lead,35,Hamburg,Hybrid,No,2.9,3,76600.0,Active
+EMP00704,2019-01-09,,Finance,Senior,29,Cologne,On-site,No,4.9,3,68500.0,Active
+EMP00705,2019-07-06,,Marketing,Mid,42,Remote,Hybrid,No,4.8,3,48300.0,Active
+EMP00706,2018-03-16,,Marketing,Lead,35,Berlin,Remote,No,3.6,3,81300.0,Active
+EMP00707,2021-07-28,,Engineering,Mid,22,Munich,On-site,No,3.0,3,57900.0,Active
+EMP00708,2021-12-29,,Operations,Junior,35,Hamburg,On-site,No,2.8,3,44500.0,Active
+EMP00709,2022-04-25,,Engineering,Lead,25,Cologne,On-site,No,2.2,3,110600.0,Active
+EMP00710,2020-11-11,,Operations,Junior,39,Remote,Hybrid,No,3.2,2,36100.0,Active
+EMP00711,2019-09-19,,Customer Support,Junior,21,Berlin,On-site,No,4.6,3,41000.0,Active
+EMP00712,2024-12-29,,Customer Support,Mid,24,Munich,Hybrid,No,3.5,3,45300.0,Active
+EMP00713,2024-11-28,,Finance,Senior,30,Hamburg,Hybrid,No,2.8,4,84900.0,Active
+EMP00714,2020-02-02,2021-09-26,Marketing,Mid,31,Cologne,On-site,No,3.3,5,51600.0,Former
+EMP00715,2019-12-24,,Engineering,Mid,32,Remote,Hybrid,No,3.4,4,62800.0,Active
+EMP00716,2021-09-26,,Operations,Junior,36,Berlin,Hybrid,No,3.2,3,40600.0,Active
+EMP00717,2018-02-20,,Sales,Mid,39,Munich,On-site,No,3.9,2,58100.0,Active
+EMP00718,2019-05-18,,Customer Support,Mid,34,Hamburg,On-site,No,3.0,4,53200.0,Active
+EMP00719,2022-11-08,,Customer Support,Senior,40,Cologne,Hybrid,No,2.8,4,58400.0,Active
+EMP00720,2020-06-10,,Engineering,Senior,35,Remote,On-site,No,2.1,5,87800.0,Active
+EMP00721,2022-04-12,,Engineering,Junior,40,Berlin,Hybrid,No,4.6,1,42200.0,Active
+EMP00722,2019-06-04,2022-01-06,Operations,Senior,28,Munich,Hybrid,No,4.1,3,73500.0,Former
+EMP00723,2024-07-27,,Finance,Lead,30,Hamburg,Remote,No,2.5,4,98500.0,Active
+EMP00724,2019-10-03,,Finance,Mid,22,Cologne,On-site,No,3.0,3,51900.0,Active
+EMP00725,2018-07-02,,Engineering,Mid,42,Remote,On-site,No,3.6,3,68200.0,Active
+EMP00726,2020-06-06,,Engineering,Senior,21,Berlin,Hybrid,No,3.6,4,82800.0,Active
+EMP00727,2024-06-09,,Operations,Junior,38,Munich,Hybrid,No,4.2,4,36000.0,Active
+EMP00728,2023-11-13,,Engineering,Mid,26,Hamburg,Hybrid,No,1.5,3,63400.0,Active
+EMP00729,2019-10-05,,Engineering,Mid,46,Cologne,On-site,Yes,3.8,1,59100.0,Active
+EMP00730,2020-04-06,,Sales,Junior,44,Remote,Hybrid,No,4.4,4,40000.0,Active
+EMP00731,2019-07-03,,Customer Support,Senior,26,Berlin,On-site,Yes,5.0,4,57400.0,Active
+EMP00732,2023-05-19,,Marketing,Mid,34,Munich,Remote,No,4.2,3,58600.0,Active
+EMP00733,2019-03-29,,Engineering,Junior,24,Hamburg,Hybrid,Yes,4.2,4,50000.0,Active
+EMP00734,2024-10-24,,Marketing,Mid,28,Cologne,On-site,No,2.4,1,56000.0,Active
+EMP00735,2023-08-16,,Customer Support,Mid,28,Remote,Hybrid,No,3.3,3,49900.0,Active
+EMP00736,2023-01-15,,Marketing,Mid,32,Berlin,On-site,Yes,3.8,3,61100.0,Active
+EMP00737,2023-12-13,,Operations,Senior,41,Munich,Hybrid,No,3.4,3,71900.0,Active
+EMP00738,2022-11-09,,Operations,Junior,30,Hamburg,Hybrid,No,2.7,2,38600.0,Active
+EMP00739,2019-01-16,,Operations,Mid,33,Cologne,On-site,Yes,3.1,2,55000.0,Active
+EMP00740,2021-06-25,,Sales,Junior,33,Remote,On-site,No,3.6,3,37800.0,Active
+EMP00741,2019-01-20,,Marketing,Senior,41,Berlin,Remote,No,3.8,4,72700.0,Active
+EMP00742,2022-02-06,,Operations,Mid,40,Munich,Hybrid,No,4.1,5,47100.0,Active
+EMP00743,2018-03-09,,Marketing,Mid,42,Hamburg,Remote,No,4.0,3,61200.0,Active
+EMP00744,2022-05-05,,Marketing,Senior,42,Cologne,Hybrid,Yes,4.4,2,78100.0,Active
+EMP00745,2022-03-27,,Sales,Senior,36,Remote,Hybrid,Yes,3.9,3,69000.0,Active
+EMP00746,2019-09-20,,Engineering,Junior,38,Berlin,Hybrid,No,4.5,3,53500.0,Active
+EMP00747,2019-01-17,,Sales,Junior,38,Munich,Hybrid,Yes,4.0,4,48700.0,Active
+EMP00748,2018-03-16,,Sales,Mid,42,Hamburg,Hybrid,No,4.2,3,61500.0,Active
+EMP00749,2020-07-21,,Customer Support,Senior,35,Cologne,Hybrid,No,3.5,1,71300.0,Active
+EMP00750,2019-10-13,2021-02-07,Engineering,Junior,27,Remote,On-site,No,3.9,3,51800.0,Former
+EMP00751,2018-06-12,,Marketing,Senior,25,Berlin,On-site,No,1.9,4,69400.0,Active
+EMP00752,2022-11-03,,Marketing,Junior,46,Munich,Hybrid,No,5.0,4,37300.0,Active
+EMP00753,2019-09-11,,Finance,Junior,34,Hamburg,Hybrid,No,4.1,3,49100.0,Active
+EMP00754,2022-06-11,,Finance,Mid,34,Cologne,On-site,No,2.7,2,63200.0,Active
+EMP00755,2019-12-06,,Sales,Mid,21,Remote,Remote,No,3.3,4,60400.0,Active
+EMP00756,2020-11-21,,Marketing,Lead,33,Berlin,Hybrid,No,4.7,3,98000.0,Active
+EMP00757,2023-11-27,,Finance,Mid,39,Munich,On-site,No,4.0,3,58600.0,Active
+EMP00758,2022-06-25,,Sales,Mid,34,Hamburg,On-site,No,3.7,4,61700.0,Active
+EMP00759,2021-10-26,,Operations,Junior,28,Cologne,Hybrid,Yes,3.3,4,35200.0,Active
+EMP00760,2023-02-24,,Sales,Mid,45,Remote,On-site,Yes,4.1,3,51200.0,Active
+EMP00761,2024-12-12,,Finance,Mid,28,Berlin,On-site,No,3.5,3,52000.0,Active
+EMP00762,2020-10-26,,Marketing,Junior,29,Munich,Hybrid,No,2.9,3,46000.0,Active
+EMP00763,2019-07-25,,Finance,Mid,32,Hamburg,On-site,Yes,4.8,3,62500.0,Active
+EMP00764,2023-01-29,,Engineering,Junior,30,Cologne,On-site,Yes,4.1,4,47500.0,Active
+EMP00765,2022-03-21,2023-11-18,Customer Support,Senior,43,Remote,Hybrid,No,3.8,2,55800.0,Former
+EMP00766,2021-02-20,,Sales,Mid,25,Berlin,Hybrid,No,2.5,3,56900.0,Active
+EMP00767,2019-05-04,,HR,Junior,40,Munich,Hybrid,No,2.9,1,41600.0,Active
+EMP00768,2022-01-08,,Sales,Junior,21,Hamburg,On-site,No,3.7,4,46800.0,Active
+EMP00769,2021-05-04,,Engineering,Junior,27,Cologne,Hybrid,No,4.4,3,51600.0,Active
+EMP00770,2019-02-02,,Engineering,Junior,40,Remote,On-site,No,3.3,5,42800.0,Active
+EMP00771,2019-12-28,,Finance,Mid,34,Berlin,Hybrid,Yes,3.2,5,56200.0,Active
+EMP00772,2020-10-07,,Engineering,Lead,32,Munich,On-site,No,3.8,4,112200.0,Active
+EMP00773,2022-11-15,,Sales,Lead,31,Hamburg,On-site,No,4.9,3,90400.0,Active
+EMP00774,2024-10-02,,Engineering,Senior,40,Cologne,Hybrid,No,2.8,3,84700.0,Active
+EMP00775,2019-04-23,,Engineering,Mid,36,Remote,On-site,No,3.3,4,54400.0,Active
+EMP00776,2020-01-26,2023-09-28,Engineering,Senior,26,Berlin,Hybrid,No,4.4,3,90900.0,Former
+EMP00777,2018-06-21,,Marketing,Junior,40,Munich,Hybrid,No,3.4,3,44600.0,Active
+EMP00778,2021-06-29,,Finance,Mid,29,Hamburg,Hybrid,No,3.2,4,56500.0,Active
+EMP00779,2022-11-16,,Customer Support,Mid,33,Cologne,Remote,No,3.0,2,43300.0,Active
+EMP00780,2018-02-02,,Customer Support,Mid,44,Remote,Hybrid,Yes,3.3,2,54600.0,Active
+EMP00781,2018-06-07,,Customer Support,Junior,33,Berlin,Remote,No,1.4,4,35300.0,Active
+EMP00782,2024-08-19,,Engineering,Senior,36,Munich,On-site,No,3.0,3,88900.0,Active
+EMP00783,2021-10-09,,HR,Junior,28,Hamburg,Hybrid,No,3.7,3,43600.0,Active
+EMP00784,2019-06-29,,Marketing,Junior,38,Cologne,On-site,No,2.5,2,44400.0,Active
+EMP00785,2018-03-24,,Engineering,Senior,51,Remote,Hybrid,Yes,3.2,3,72300.0,Active
+EMP00786,2021-09-30,,Operations,Senior,42,Berlin,Hybrid,No,3.6,3,70800.0,Active
+EMP00787,2024-11-27,,Engineering,Senior,40,Munich,Hybrid,No,3.7,3,90700.0,Active
+EMP00788,2018-12-10,,Finance,Senior,21,Hamburg,Remote,No,3.4,1,80500.0,Active
+EMP00789,2023-12-04,,HR,Mid,22,Cologne,On-site,Yes,3.2,4,47800.0,Active
+EMP00790,2023-02-17,,Engineering,Senior,34,Remote,Hybrid,No,4.3,3,72400.0,Active
+EMP00791,2020-06-17,,Engineering,Senior,38,Berlin,On-site,No,4.4,3,85800.0,Active
+EMP00792,2020-06-21,,Customer Support,Senior,41,Munich,Remote,No,3.5,3,69800.0,Active
+EMP00793,2018-12-11,,Sales,Junior,36,Hamburg,On-site,Yes,3.8,3,43300.0,Active
+EMP00794,2024-08-27,,Engineering,Mid,50,Cologne,Remote,No,2.7,4,67100.0,Active
+EMP00795,2019-06-29,2023-03-17,Customer Support,Mid,38,Remote,Hybrid,No,4.1,4,54200.0,Former
+EMP00796,2024-08-07,2025-12-15,Operations,Mid,29,Berlin,Hybrid,No,2.2,2,57300.0,Former
+EMP00797,2023-03-16,,Finance,Mid,34,Munich,Hybrid,No,2.6,2,64900.0,Active
+EMP00798,2018-01-29,,Operations,Senior,21,Hamburg,Hybrid,No,3.5,3,67800.0,Active
+EMP00799,2020-08-26,,Finance,Mid,43,Cologne,Hybrid,No,4.1,3,53800.0,Active
+EMP00800,2018-05-06,,Sales,Mid,26,Remote,Hybrid,No,2.1,5,52200.0,Active
+EMP00801,2022-08-04,,Engineering,Mid,38,Berlin,On-site,No,4.7,3,69700.0,Active
+EMP00802,2022-11-04,,Engineering,Mid,21,Munich,On-site,No,3.5,4,60600.0,Active
+EMP00803,2020-05-13,,Sales,Lead,40,Hamburg,Remote,No,3.7,3,94700.0,Active
+EMP00804,2023-12-05,,Operations,Mid,31,Cologne,Hybrid,Yes,4.1,3,46100.0,Active
+EMP00805,2021-01-15,2022-01-31,Sales,Junior,36,Remote,Hybrid,Yes,4.4,3,42300.0,Former
+EMP00806,2018-07-10,,Customer Support,Senior,24,Berlin,Hybrid,No,3.9,1,57600.0,Active
+EMP00807,2021-11-30,2025-12-15,Sales,Senior,21,Munich,Hybrid,Yes,2.5,3,66900.0,Former
+EMP00808,2023-05-19,,Marketing,Senior,26,Hamburg,Hybrid,No,3.8,3,77100.0,Active
+EMP00809,2023-10-30,,Engineering,Mid,30,Cologne,On-site,Yes,3.1,3,65200.0,Active
+EMP00810,2024-11-05,,Operations,Junior,33,Remote,Hybrid,No,4.4,5,42200.0,Active
+EMP00811,2019-12-01,,Engineering,Junior,41,Berlin,Hybrid,Yes,3.8,3,48900.0,Active
+EMP00812,2023-09-16,,HR,Senior,26,Munich,Remote,No,2.6,4,60300.0,Active
+EMP00813,2021-01-22,,Engineering,Junior,33,Hamburg,Hybrid,No,5.0,3,42100.0,Active
+EMP00814,2024-10-28,,Marketing,Mid,23,Cologne,On-site,No,3.7,4,50500.0,Active
+EMP00815,2023-10-10,,HR,Mid,42,Remote,Remote,No,5.0,3,55400.0,Active
+EMP00816,2018-08-05,,Customer Support,Mid,32,Berlin,Hybrid,No,4.7,3,44900.0,Active
+EMP00817,2024-12-18,,Engineering,Junior,30,Munich,Hybrid,No,3.9,4,48300.0,Active
+EMP00818,2021-07-14,,HR,Junior,38,Hamburg,Hybrid,No,2.5,3,37700.0,Active
+EMP00819,2024-01-15,,Marketing,Mid,32,Cologne,On-site,No,5.0,4,49000.0,Active
+EMP00820,2021-07-29,,Sales,Senior,22,Remote,On-site,No,4.3,3,78700.0,Active
+EMP00821,2024-06-26,,Sales,Mid,33,Berlin,Hybrid,No,3.8,4,54800.0,Active
+EMP00822,2023-01-07,,Sales,Junior,30,Munich,Hybrid,No,3.5,3,42100.0,Active
+EMP00823,2019-09-16,,Finance,Mid,30,Hamburg,Remote,No,4.5,2,59400.0,Active
+EMP00824,2022-06-07,,HR,Mid,28,Cologne,On-site,No,3.1,5,50600.0,Active
+EMP00825,2019-06-19,,Marketing,Mid,38,Remote,Hybrid,Yes,2.7,2,56900.0,Active
+EMP00826,2021-01-04,,Marketing,Mid,47,Berlin,Hybrid,No,2.0,3,59600.0,Active
+EMP00827,2021-04-19,,Engineering,Mid,28,Munich,On-site,No,4.7,4,65100.0,Active
+EMP00828,2024-07-12,,Finance,Senior,32,Hamburg,On-site,No,2.1,2,84200.0,Active
+EMP00829,2020-12-25,,Engineering,Junior,27,Cologne,On-site,No,2.5,3,51800.0,Active
+EMP00830,2022-05-16,,HR,Junior,43,Remote,On-site,No,3.1,3,42500.0,Active
+EMP00831,2019-12-18,,Finance,Lead,34,Berlin,Remote,No,4.1,4,83900.0,Active
+EMP00832,2023-11-03,,Marketing,Mid,37,Munich,On-site,No,3.9,3,52800.0,Active
+EMP00833,2020-10-11,2023-10-18,Marketing,Junior,36,Hamburg,On-site,No,3.5,4,44800.0,Former
+EMP00834,2023-05-23,,Finance,Mid,40,Cologne,Hybrid,No,4.6,3,62100.0,Active
+EMP00835,2018-05-21,,Engineering,Junior,32,Remote,Hybrid,No,3.8,3,47300.0,Active
+EMP00836,2023-11-25,,Engineering,Junior,30,Berlin,Hybrid,No,3.4,3,47600.0,Active
+EMP00837,2021-09-15,,Finance,Senior,35,Munich,Hybrid,No,2.5,4,83600.0,Active
+EMP00838,2022-01-21,,Engineering,Junior,24,Hamburg,On-site,No,3.8,3,51100.0,Active
+EMP00839,2019-01-08,,Marketing,Junior,30,Cologne,Hybrid,Yes,2.0,2,40300.0,Active
+EMP00840,2021-06-08,,Marketing,Mid,43,Remote,On-site,No,3.7,3,58600.0,Active
+EMP00841,2018-12-08,,HR,Senior,43,Berlin,Hybrid,No,2.7,3,77300.0,Active
+EMP00842,2018-06-15,,Customer Support,Lead,32,Munich,Hybrid,No,3.7,3,81100.0,Active
+EMP00843,2024-11-26,,Customer Support,Senior,40,Hamburg,Hybrid,Yes,3.6,3,58700.0,Active
+EMP00844,2019-06-30,,Customer Support,Mid,31,Cologne,Hybrid,No,3.6,4,54000.0,Active
+EMP00845,2022-02-06,,Finance,Junior,28,Remote,Hybrid,No,4.1,3,39500.0,Active
+EMP00846,2024-03-24,,HR,Junior,31,Berlin,On-site,No,2.8,3,38300.0,Active
+EMP00847,2021-07-02,,Customer Support,Junior,23,Munich,Hybrid,No,4.0,5,39700.0,Active
+EMP00848,2022-12-20,,Operations,Mid,41,Hamburg,Hybrid,No,2.0,5,51900.0,Active
+EMP00849,2024-02-23,,Engineering,Mid,43,Cologne,Remote,Yes,2.6,3,61500.0,Active
+EMP00850,2023-07-01,,Operations,Mid,42,Remote,On-site,No,3.5,4,48800.0,Active
+EMP00851,2021-09-01,,Engineering,Senior,34,Berlin,Hybrid,Yes,2.5,3,86500.0,Active
+EMP00852,2022-10-13,,Sales,Junior,44,Munich,Hybrid,No,4.7,1,41900.0,Active
+EMP00853,2024-04-02,,HR,Mid,26,Hamburg,Hybrid,Yes,4.0,2,55100.0,Active
+EMP00854,2020-11-01,,Finance,Mid,38,Cologne,Remote,No,3.2,3,59300.0,Active
+EMP00855,2018-01-25,,Engineering,Mid,37,Remote,Hybrid,Yes,2.3,3,55500.0,Active
+EMP00856,2023-01-21,,Engineering,Mid,34,Berlin,Hybrid,No,3.7,4,66200.0,Active
+EMP00857,2021-03-14,,Operations,Senior,25,Munich,On-site,No,2.1,4,74700.0,Active
+EMP00858,2023-11-21,2025-12-15,Finance,Senior,21,Hamburg,Hybrid,No,3.9,5,80000.0,Former
+EMP00859,2024-01-23,,Engineering,Senior,23,Cologne,Remote,No,2.4,3,80600.0,Active
+EMP00860,2023-04-13,2025-04-28,Engineering,Junior,36,Remote,On-site,Yes,3.0,3,44000.0,Former
+EMP00861,2022-03-13,,Customer Support,Junior,29,Berlin,Remote,No,2.5,3,39900.0,Active
+EMP00862,2018-10-30,,Engineering,Junior,53,Munich,Hybrid,No,2.6,3,42500.0,Active
+EMP00863,2019-07-20,,HR,Senior,38,Hamburg,Hybrid,No,4.1,5,72500.0,Active
+EMP00864,2024-01-28,,Marketing,Junior,39,Cologne,On-site,No,3.6,3,39100.0,Active
+EMP00865,2021-02-08,,Finance,Mid,27,Remote,On-site,Yes,4.0,3,62800.0,Active
+EMP00866,2019-06-16,,Marketing,Senior,23,Berlin,Hybrid,No,3.6,3,63700.0,Active
+EMP00867,2024-03-02,2025-11-13,Marketing,Mid,44,Munich,Hybrid,No,2.8,5,53700.0,Former
+EMP00868,2022-12-28,,Marketing,Senior,21,Hamburg,Remote,No,3.6,3,74300.0,Active
+EMP00869,2018-01-11,,Engineering,Senior,43,Cologne,Hybrid,Yes,2.0,3,86000.0,Active
+EMP00870,2021-08-04,,HR,Junior,33,Remote,Hybrid,No,2.8,2,43600.0,Active
+EMP00871,2020-08-07,,Engineering,Lead,32,Berlin,Hybrid,No,5.0,3,96200.0,Active
+EMP00872,2021-11-23,,Engineering,Mid,23,Munich,Hybrid,No,4.2,4,66100.0,Active
+EMP00873,2023-08-08,,Sales,Junior,40,Hamburg,Hybrid,No,3.3,3,42500.0,Active
+EMP00874,2023-11-18,,Operations,Junior,32,Cologne,Hybrid,No,4.0,3,42500.0,Active
+EMP00875,2022-09-09,,Customer Support,Mid,53,Remote,Hybrid,No,3.4,4,49600.0,Active
+EMP00876,2021-10-22,,Finance,Lead,32,Berlin,Hybrid,No,2.6,3,87700.0,Active
+EMP00877,2019-08-18,,Sales,Senior,37,Munich,Hybrid,No,4.6,4,69300.0,Active
+EMP00878,2023-01-29,2024-02-01,Marketing,Mid,50,Hamburg,Hybrid,No,2.8,3,52800.0,Former
+EMP00879,2019-07-25,,Sales,Mid,34,Cologne,Hybrid,Yes,4.1,5,56600.0,Active
+EMP00880,2022-10-08,,Operations,Mid,30,Remote,On-site,No,3.2,2,53400.0,Active
+EMP00881,2024-12-08,,Operations,Senior,21,Berlin,Hybrid,No,3.2,4,73500.0,Active
+EMP00882,2023-10-11,,Engineering,Senior,38,Munich,Hybrid,No,2.6,3,76400.0,Active
+EMP00883,2018-03-07,,Marketing,Mid,59,Hamburg,On-site,No,5.0,3,59800.0,Active
+EMP00884,2021-06-16,,Customer Support,Senior,29,Cologne,On-site,No,2.1,3,71100.0,Active
+EMP00885,2019-06-01,,Sales,Lead,21,Remote,Hybrid,No,3.7,4,88900.0,Active
+EMP00886,2021-08-24,,Marketing,Mid,30,Berlin,On-site,No,3.6,2,57200.0,Active
+EMP00887,2023-01-14,,Finance,Senior,30,Munich,Hybrid,No,2.6,4,73500.0,Active
+EMP00888,2023-05-03,,Operations,Lead,43,Hamburg,On-site,No,3.5,4,94300.0,Active
+EMP00889,2021-03-18,,Operations,Junior,24,Cologne,Remote,Yes,4.8,3,44500.0,Active
+EMP00890,2023-03-09,,Operations,Mid,38,Remote,On-site,No,4.3,3,52500.0,Active
+EMP00891,2022-09-11,,Finance,Senior,37,Berlin,Hybrid,No,4.5,3,67200.0,Active
+EMP00892,2020-12-25,,Engineering,Mid,42,Munich,On-site,No,2.4,1,59000.0,Active
+EMP00893,2023-05-28,,HR,Junior,24,Hamburg,Hybrid,Yes,4.1,4,40600.0,Active
+EMP00894,2020-09-19,2021-09-27,Customer Support,Senior,44,Cologne,Hybrid,No,4.5,4,70000.0,Former
+EMP00895,2021-12-17,,Engineering,Mid,35,Remote,Remote,Yes,1.7,4,60400.0,Active
+EMP00896,2019-06-11,,Operations,Senior,41,Berlin,Hybrid,No,2.3,3,62000.0,Active
+EMP00897,2019-07-25,,Finance,Mid,34,Munich,On-site,No,4.3,2,54600.0,Active
+EMP00898,2019-03-26,,Customer Support,Mid,42,Hamburg,Remote,No,3.5,3,52300.0,Active
+EMP00899,2022-12-12,,Customer Support,Senior,36,Cologne,Hybrid,No,3.8,3,68200.0,Active
+EMP00900,2024-11-05,2025-12-15,Operations,Senior,37,Remote,Hybrid,No,5.0,3,63800.0,Former
+EMP00901,2020-08-28,,Engineering,Junior,21,Berlin,Remote,No,2.6,2,43900.0,Active
+EMP00902,2020-01-19,,Marketing,Junior,43,Munich,Hybrid,No,4.4,3,42700.0,Active
+EMP00903,2020-08-09,,Engineering,Mid,46,Hamburg,On-site,No,4.5,3,56800.0,Active
+EMP00904,2023-06-10,2025-12-15,Operations,Senior,47,Cologne,Hybrid,No,1.7,3,67200.0,Former
+EMP00905,2018-04-10,,Marketing,Lead,46,Remote,Hybrid,No,4.2,3,84700.0,Active
+EMP00906,2019-04-30,,Finance,Mid,37,Berlin,On-site,Yes,3.6,2,50900.0,Active
+EMP00907,2022-05-02,,Marketing,Mid,21,Munich,Remote,No,3.2,3,53000.0,Active
+EMP00908,2022-12-02,2024-10-15,Marketing,Senior,45,Hamburg,Hybrid,No,3.6,3,72500.0,Former
+EMP00909,2019-07-25,,Marketing,Lead,40,Cologne,Hybrid,No,3.2,3,88700.0,Active
+EMP00910,2018-08-01,,Marketing,Junior,39,Remote,On-site,No,4.5,3,40500.0,Active
+EMP00911,2023-10-29,,Operations,Mid,37,Berlin,Hybrid,No,2.0,3,53600.0,Active
+EMP00912,2019-05-19,,Finance,Junior,39,Munich,Remote,Yes,2.6,3,46400.0,Active
+EMP00913,2020-08-22,,Engineering,Senior,21,Hamburg,Hybrid,Yes,3.2,3,87700.0,Active
+EMP00914,2022-09-26,,Engineering,Mid,28,Cologne,Hybrid,No,3.3,4,54700.0,Active
+EMP00915,2022-12-21,,Finance,Lead,40,Remote,Hybrid,Yes,4.0,3,89900.0,Active
+EMP00916,2020-07-22,,Operations,Mid,34,Berlin,Remote,No,4.0,4,48000.0,Active
+EMP00917,2019-10-08,,Engineering,Mid,30,Munich,On-site,No,2.4,4,59000.0,Active
+EMP00918,2019-10-18,,HR,Senior,22,Hamburg,Remote,No,3.1,3,78000.0,Active
+EMP00919,2024-02-18,,Customer Support,Junior,45,Cologne,Remote,Yes,2.2,3,40700.0,Active
+EMP00920,2022-12-16,2025-01-10,Sales,Junior,21,Remote,On-site,No,4.2,3,40200.0,Former
+EMP00921,2018-05-16,,Finance,Junior,21,Berlin,Remote,No,4.3,2,47000.0,Active
+EMP00922,2023-12-26,,Customer Support,Senior,25,Munich,Hybrid,No,3.6,3,66200.0,Active
+EMP00923,2023-03-06,,Marketing,Mid,27,Hamburg,On-site,Yes,3.2,3,49300.0,Active
+EMP00924,2021-06-29,,Finance,Senior,40,Cologne,Hybrid,No,3.9,4,70300.0,Active
+EMP00925,2024-03-17,,Operations,Senior,21,Remote,Hybrid,Yes,5.0,3,75300.0,Active
+EMP00926,2022-12-14,,Customer Support,Mid,38,Berlin,On-site,Yes,3.5,3,47000.0,Active
+EMP00927,2019-02-26,,Sales,Senior,34,Munich,Hybrid,No,2.6,4,80900.0,Active
+EMP00928,2024-02-28,,Operations,Lead,37,Hamburg,Hybrid,Yes,3.2,4,92600.0,Active
+EMP00929,2022-07-26,,Sales,Junior,46,Cologne,Hybrid,No,2.2,3,48000.0,Active
+EMP00930,2022-05-24,,Operations,Mid,26,Remote,Hybrid,No,3.7,3,47700.0,Active
+EMP00931,2024-02-29,2025-12-15,Sales,Senior,32,Berlin,Remote,No,1.6,4,82100.0,Former
+EMP00932,2021-10-21,,Engineering,Mid,21,Munich,On-site,No,3.0,3,69600.0,Active
+EMP00933,2019-06-19,,Sales,Mid,35,Hamburg,Hybrid,No,3.0,4,60400.0,Active
+EMP00934,2021-01-08,,Engineering,Junior,37,Cologne,Hybrid,Yes,4.3,3,50900.0,Active
+EMP00935,2021-03-15,,Operations,Junior,40,Remote,Hybrid,No,2.6,3,43400.0,Active
+EMP00936,2019-03-28,,Engineering,Mid,34,Berlin,Hybrid,No,3.7,4,58200.0,Active
+EMP00937,2022-10-04,,Engineering,Junior,22,Munich,On-site,Yes,3.6,3,52400.0,Active
+EMP00938,2022-09-01,,Customer Support,Senior,40,Hamburg,Remote,No,2.8,4,60000.0,Active
+EMP00939,2020-01-27,,Finance,Senior,36,Cologne,Hybrid,No,3.9,2,69700.0,Active
+EMP00940,2018-06-12,,Engineering,Junior,40,Remote,On-site,No,4.5,4,47500.0,Active
+EMP00941,2023-08-25,,Customer Support,Senior,25,Berlin,Hybrid,No,4.5,3,58700.0,Active
+EMP00942,2020-08-01,,Finance,Mid,38,Munich,Hybrid,Yes,3.8,3,58000.0,Active
+EMP00943,2023-07-31,,Finance,Junior,42,Hamburg,On-site,No,2.1,2,47200.0,Active
+EMP00944,2024-01-30,,Marketing,Junior,38,Cologne,Hybrid,No,2.0,1,39500.0,Active
+EMP00945,2023-05-29,,Operations,Mid,36,Remote,Hybrid,No,4.5,4,54000.0,Active
+EMP00946,2023-01-22,,Operations,Mid,26,Berlin,On-site,No,2.1,3,53100.0,Active
+EMP00947,2022-11-25,,Engineering,Junior,38,Munich,Hybrid,No,2.9,3,52200.0,Active
+EMP00948,2018-06-20,,Operations,Junior,35,Hamburg,Hybrid,No,4.9,4,38500.0,Active
+EMP00949,2021-04-15,,Operations,Senior,28,Cologne,Remote,No,2.9,5,71700.0,Active
+EMP00950,2021-07-23,,Engineering,Junior,52,Remote,Hybrid,No,3.5,4,52100.0,Active
+EMP00951,2021-03-30,,Finance,Junior,21,Berlin,On-site,No,2.7,4,47500.0,Active
+EMP00952,2022-05-08,,Engineering,Senior,29,Munich,Remote,No,2.7,3,73200.0,Active
+EMP00953,2018-09-24,,Sales,Mid,24,Hamburg,Hybrid,No,4.5,3,54300.0,Active
+EMP00954,2022-09-20,,Customer Support,Junior,35,Cologne,Hybrid,No,4.0,2,39500.0,Active
+EMP00955,2018-06-03,,Engineering,Senior,25,Remote,Remote,Yes,4.8,4,76500.0,Active
+EMP00956,2019-09-24,,Engineering,Mid,24,Berlin,On-site,No,5.0,5,54400.0,Active
+EMP00957,2019-06-21,2021-11-27,Engineering,Junior,21,Munich,Hybrid,Yes,2.1,4,50000.0,Former
+EMP00958,2024-08-01,,Marketing,Junior,36,Hamburg,Hybrid,Yes,3.8,5,40700.0,Active
+EMP00959,2021-08-23,,Marketing,Mid,42,Cologne,Hybrid,Yes,2.4,3,51000.0,Active
+EMP00960,2023-12-21,,Marketing,Mid,45,Remote,Hybrid,Yes,3.4,2,55400.0,Active
+EMP00961,2024-07-23,,Customer Support,Senior,47,Berlin,Hybrid,Yes,4.1,3,67300.0,Active
+EMP00962,2018-11-15,,Engineering,Junior,49,Munich,Hybrid,Yes,3.7,4,44200.0,Active
+EMP00963,2020-07-11,,Operations,Lead,29,Hamburg,Hybrid,No,4.9,1,80800.0,Active
+EMP00964,2023-01-21,,Finance,Mid,35,Cologne,Hybrid,No,4.4,2,61700.0,Active
+EMP00965,2024-06-28,,Operations,Junior,46,Remote,Hybrid,No,3.8,4,37700.0,Active
+EMP00966,2021-09-01,,Finance,Senior,22,Berlin,Remote,No,3.7,3,76800.0,Active
+EMP00967,2018-09-06,,Marketing,Mid,34,Munich,Hybrid,No,2.5,3,54900.0,Active
+EMP00968,2023-04-13,,Engineering,Senior,29,Hamburg,Hybrid,No,2.7,4,71800.0,Active
+EMP00969,2021-07-31,,Engineering,Senior,39,Cologne,Hybrid,No,1.8,3,80300.0,Active
+EMP00970,2023-09-17,,Operations,Mid,48,Remote,Hybrid,Yes,3.6,3,48400.0,Active
+EMP00971,2022-09-02,,Operations,Junior,31,Berlin,Remote,No,3.6,4,41300.0,Active
+EMP00972,2018-05-01,,Finance,Mid,41,Munich,On-site,No,3.0,5,56600.0,Active
+EMP00973,2023-06-06,,Marketing,Junior,27,Hamburg,Hybrid,No,5.0,3,43800.0,Active
+EMP00974,2020-02-13,,Finance,Mid,33,Cologne,Hybrid,No,3.8,3,63300.0,Active
+EMP00975,2024-02-17,,Sales,Mid,27,Remote,Remote,No,4.2,4,59400.0,Active
+EMP00976,2022-04-21,,Engineering,Junior,29,Berlin,On-site,No,3.4,1,42200.0,Active
+EMP00977,2018-07-28,,Engineering,Junior,39,Munich,Remote,Yes,3.0,5,49500.0,Active
+EMP00978,2018-09-23,,Sales,Mid,41,Hamburg,Remote,No,3.0,4,60300.0,Active
+EMP00979,2024-04-30,,Sales,Junior,33,Cologne,Remote,Yes,3.0,3,48700.0,Active
+EMP00980,2018-05-11,,Marketing,Senior,51,Remote,Hybrid,Yes,3.9,3,71800.0,Active
+EMP00981,2021-08-19,,Sales,Junior,37,Berlin,Hybrid,Yes,2.2,3,46900.0,Active
+EMP00982,2024-09-16,,Engineering,Mid,27,Munich,On-site,No,2.7,2,64400.0,Active
+EMP00983,2023-12-13,,Customer Support,Mid,30,Hamburg,Hybrid,No,3.1,2,53700.0,Active
+EMP00984,2018-12-06,,Operations,Mid,35,Cologne,On-site,Yes,4.3,3,47600.0,Active
+EMP00985,2024-11-25,,Engineering,Mid,39,Remote,Hybrid,No,2.3,3,56600.0,Active
+EMP00986,2024-07-14,,Marketing,Mid,21,Berlin,Hybrid,No,2.6,2,54800.0,Active
+EMP00987,2022-12-06,2023-08-06,Finance,Mid,21,Munich,Remote,No,4.2,5,62600.0,Former
+EMP00988,2023-10-14,,HR,Mid,35,Hamburg,Hybrid,No,4.7,3,46800.0,Active
+EMP00989,2022-06-15,,Finance,Senior,33,Cologne,Hybrid,No,3.3,3,68200.0,Active
+EMP00990,2020-12-19,,Sales,Junior,21,Remote,Remote,Yes,3.1,2,46500.0,Active
+EMP00991,2019-10-23,,Engineering,Mid,40,Berlin,Hybrid,No,3.5,3,63500.0,Active
+EMP00992,2020-07-22,,Customer Support,Senior,27,Munich,Hybrid,No,5.0,3,64700.0,Active
+EMP00993,2020-05-25,,Customer Support,Senior,22,Hamburg,On-site,No,4.0,3,57100.0,Active
+EMP00994,2021-04-17,,Marketing,Lead,26,Cologne,Hybrid,No,3.0,3,90100.0,Active
+EMP00995,2023-12-01,,Customer Support,Junior,35,Remote,Remote,No,3.3,4,37700.0,Active
+EMP00996,2022-09-04,,Engineering,Mid,43,Berlin,On-site,No,4.5,2,63100.0,Active
+EMP00997,2023-12-13,,Sales,Mid,41,Munich,On-site,No,3.8,3,52700.0,Active
+EMP00998,2023-09-22,,HR,Junior,42,Hamburg,Hybrid,No,2.9,5,38800.0,Active
+EMP00999,2020-05-23,,Sales,Mid,30,Cologne,Hybrid,No,2.5,4,57800.0,Active
+EMP01000,2018-04-25,,Marketing,Senior,30,Remote,Remote,No,3.4,5,76800.0,Active
+EMP01001,2021-10-14,,Customer Support,Lead,35,Berlin,On-site,No,1.3,3,78000.0,Active
+EMP01002,2018-01-14,,Engineering,Senior,34,Munich,Hybrid,No,4.4,4,79800.0,Active
+EMP01003,2024-06-23,,Customer Support,Lead,25,Hamburg,On-site,No,3.3,3,82100.0,Active
+EMP01004,2020-07-16,,Engineering,Junior,34,Cologne,Remote,No,2.3,3,51700.0,Active
+EMP01005,2018-10-18,,HR,Junior,36,Remote,Hybrid,No,3.3,2,41700.0,Active
+EMP01006,2023-05-18,,Sales,Mid,38,Berlin,Hybrid,No,3.2,3,59700.0,Active
+EMP01007,2021-11-29,,Operations,Mid,30,Munich,Hybrid,No,4.6,2,49100.0,Active
+EMP01008,2019-05-21,,Sales,Junior,41,Hamburg,Hybrid,Yes,3.1,4,44100.0,Active
+EMP01009,2019-10-05,,Engineering,Mid,37,Cologne,Hybrid,No,3.5,4,68500.0,Active
+EMP01010,2022-07-07,,Finance,Junior,41,Remote,On-site,No,3.7,3,39500.0,Active
+EMP01011,2021-09-03,,Engineering,Mid,33,Berlin,On-site,No,5.0,1,69200.0,Active
+EMP01012,2018-03-09,2018-10-06,Sales,Senior,21,Munich,Hybrid,No,2.9,3,66400.0,Former
+EMP01013,2023-12-16,,HR,Senior,40,Hamburg,Hybrid,No,3.4,4,76200.0,Active
+EMP01014,2021-09-16,,Sales,Junior,26,Cologne,On-site,No,4.2,4,40100.0,Active
+EMP01015,2018-12-11,,Sales,Mid,38,Remote,Hybrid,Yes,3.7,4,62900.0,Active
+EMP01016,2021-10-09,2023-02-27,Engineering,Junior,34,Berlin,Hybrid,No,3.5,5,46200.0,Former
+EMP01017,2019-04-11,,Finance,Junior,25,Munich,Hybrid,No,2.4,5,43800.0,Active
+EMP01018,2018-07-16,,Sales,Mid,29,Hamburg,Hybrid,No,2.6,4,55200.0,Active
+EMP01019,2021-09-29,,Engineering,Senior,44,Cologne,Hybrid,Yes,3.0,3,90000.0,Active
+EMP01020,2018-03-23,,Finance,Senior,31,Remote,On-site,No,4.9,2,70200.0,Active
+EMP01021,2024-02-15,,Finance,Junior,32,Berlin,Hybrid,No,4.7,3,47000.0,Active
+EMP01022,2019-03-28,,Engineering,Junior,34,Munich,Remote,Yes,2.7,3,46300.0,Active
+EMP01023,2023-07-04,,Customer Support,Junior,22,Hamburg,Hybrid,No,5.0,5,40200.0,Active
+EMP01024,2024-11-05,,Sales,Senior,37,Cologne,Hybrid,No,4.1,2,81800.0,Active
+EMP01025,2022-10-18,,Marketing,Mid,43,Remote,Hybrid,No,5.0,3,61300.0,Active
+EMP01026,2021-11-16,,Sales,Mid,28,Berlin,On-site,No,2.6,3,62300.0,Active
+EMP01027,2024-05-20,,Operations,Junior,28,Munich,Remote,Yes,1.9,5,42900.0,Active
+EMP01028,2019-11-12,,Marketing,Senior,33,Hamburg,Remote,Yes,4.2,4,73600.0,Active
+EMP01029,2020-06-26,,Sales,Junior,21,Cologne,Hybrid,No,3.0,4,45000.0,Active
+EMP01030,2018-03-31,,Marketing,Senior,24,Remote,On-site,No,1.4,4,76400.0,Active
+EMP01031,2024-12-21,,Sales,Mid,34,Berlin,Hybrid,No,3.8,3,56700.0,Active
+EMP01032,2023-11-22,,Engineering,Mid,30,Munich,On-site,Yes,2.8,3,56300.0,Active
+EMP01033,2021-11-12,,Sales,Junior,27,Hamburg,Hybrid,No,2.4,4,45100.0,Active
+EMP01034,2023-10-07,,HR,Mid,37,Cologne,Remote,Yes,4.3,4,55700.0,Active
+EMP01035,2020-11-05,,Marketing,Senior,26,Remote,Hybrid,No,3.4,3,74500.0,Active
+EMP01036,2024-11-04,2025-12-15,Sales,Mid,21,Berlin,Hybrid,No,2.5,4,51100.0,Former
+EMP01037,2020-06-07,,Customer Support,Senior,31,Munich,On-site,Yes,3.4,4,69400.0,Active
+EMP01038,2020-03-01,,Engineering,Junior,22,Hamburg,Hybrid,Yes,4.6,3,49700.0,Active
+EMP01039,2023-07-13,,HR,Senior,33,Cologne,Hybrid,No,3.7,3,64200.0,Active
+EMP01040,2023-09-20,,Engineering,Mid,40,Remote,On-site,Yes,3.6,4,56200.0,Active
+EMP01041,2023-03-14,,Marketing,Mid,52,Berlin,Remote,No,2.7,3,51700.0,Active
+EMP01042,2020-06-10,,Engineering,Mid,31,Munich,Hybrid,No,3.1,2,60300.0,Active
+EMP01043,2021-05-21,,Engineering,Mid,49,Hamburg,On-site,Yes,3.4,3,61900.0,Active
+EMP01044,2023-05-08,,Finance,Senior,28,Cologne,Hybrid,No,4.6,3,78400.0,Active
+EMP01045,2022-10-17,,Customer Support,Mid,26,Remote,Hybrid,No,3.5,3,49900.0,Active
+EMP01046,2021-06-15,,Engineering,Senior,49,Berlin,Hybrid,No,2.3,3,74900.0,Active
+EMP01047,2022-08-09,,Sales,Junior,35,Munich,Hybrid,Yes,3.0,4,40300.0,Active
+EMP01048,2020-08-19,,Marketing,Senior,32,Hamburg,Remote,No,3.3,4,66500.0,Active
+EMP01049,2024-03-13,,Engineering,Junior,34,Cologne,Hybrid,No,3.2,3,52400.0,Active
+EMP01050,2019-07-31,,Sales,Senior,32,Remote,Hybrid,No,3.1,3,66600.0,Active
+EMP01051,2023-04-22,,Finance,Senior,29,Berlin,Remote,No,3.0,4,85600.0,Active
+EMP01052,2018-11-16,,HR,Mid,21,Munich,Hybrid,No,3.1,4,54100.0,Active
+EMP01053,2019-05-19,,Engineering,Mid,30,Hamburg,Hybrid,No,3.6,4,68200.0,Active
+EMP01054,2018-06-21,,Customer Support,Mid,43,Cologne,Hybrid,No,4.3,3,43900.0,Active
+EMP01055,2021-02-28,,Sales,Senior,22,Remote,Remote,No,3.7,3,73200.0,Active
+EMP01056,2021-11-08,,Marketing,Mid,32,Berlin,Hybrid,No,4.2,4,56800.0,Active
+EMP01057,2023-12-31,,Operations,Junior,44,Munich,Remote,No,1.5,4,44900.0,Active
+EMP01058,2024-03-14,,Sales,Lead,42,Hamburg,On-site,No,3.2,2,98500.0,Active
+EMP01059,2023-08-15,2025-12-15,Engineering,Junior,34,Cologne,Hybrid,No,4.1,4,45800.0,Former
+EMP01060,2023-12-03,,Sales,Junior,29,Remote,On-site,No,4.2,4,46100.0,Active
+EMP01061,2022-10-21,,Sales,Senior,33,Berlin,On-site,No,4.0,3,69100.0,Active
+EMP01062,2023-05-04,,Sales,Junior,37,Munich,Hybrid,No,3.3,3,37800.0,Active
+EMP01063,2019-07-29,,Sales,Senior,36,Hamburg,Hybrid,No,4.3,2,70400.0,Active
+EMP01064,2019-10-08,,HR,Junior,52,Cologne,Hybrid,Yes,2.2,4,37800.0,Active
+EMP01065,2020-08-18,,Finance,Mid,34,Remote,Hybrid,No,3.6,3,54900.0,Active
+EMP01066,2018-08-16,,HR,Mid,34,Berlin,Hybrid,No,2.3,3,58200.0,Active
+EMP01067,2024-09-30,,Operations,Junior,26,Munich,Hybrid,No,2.3,4,35700.0,Active
+EMP01068,2022-08-19,,Finance,Mid,45,Hamburg,Remote,No,4.6,3,59100.0,Active
+EMP01069,2024-07-01,,Sales,Junior,24,Cologne,On-site,No,3.0,3,40900.0,Active
+EMP01070,2023-01-25,,Marketing,Lead,21,Remote,Hybrid,No,3.8,4,81000.0,Active
+EMP01071,2021-10-29,,Sales,Mid,36,Berlin,Hybrid,Yes,3.8,3,54300.0,Active
+EMP01072,2020-02-29,,Marketing,Senior,29,Munich,Hybrid,No,3.0,4,78700.0,Active
+EMP01073,2024-03-26,,Operations,Lead,32,Hamburg,Hybrid,No,3.2,3,73800.0,Active
+EMP01074,2018-06-03,,Sales,Mid,37,Cologne,On-site,No,4.9,3,55100.0,Active
+EMP01075,2021-12-30,,Engineering,Senior,42,Remote,On-site,No,4.1,4,75000.0,Active
+EMP01076,2024-11-06,,Engineering,Mid,30,Berlin,Hybrid,No,5.0,3,67600.0,Active
+EMP01077,2024-08-16,,Finance,Mid,21,Munich,Remote,No,3.2,5,53900.0,Active
+EMP01078,2019-03-30,,Operations,Junior,36,Hamburg,Hybrid,No,3.5,5,37900.0,Active
+EMP01079,2022-08-18,,Engineering,Senior,38,Cologne,On-site,No,2.1,3,88800.0,Active
+EMP01080,2023-05-27,,Marketing,Senior,33,Remote,On-site,No,3.6,4,64800.0,Active
+EMP01081,2018-06-13,,Customer Support,Mid,40,Berlin,Hybrid,No,3.3,3,54500.0,Active
+EMP01082,2022-01-05,,Operations,Senior,41,Munich,On-site,No,3.8,3,73200.0,Active
+EMP01083,2022-11-03,,Engineering,Senior,37,Hamburg,Hybrid,No,3.3,3,88400.0,Active
+EMP01084,2019-08-19,,Engineering,Junior,21,Cologne,On-site,Yes,2.6,4,47200.0,Active
+EMP01085,2019-12-29,2023-05-05,Engineering,Mid,40,Remote,Hybrid,No,3.2,3,64300.0,Former
+EMP01086,2019-02-16,,Customer Support,Senior,28,Berlin,Remote,No,5.0,3,57800.0,Active
+EMP01087,2019-05-18,,Sales,Mid,35,Munich,Hybrid,Yes,5.0,3,54700.0,Active
+EMP01088,2021-01-22,,Sales,Senior,40,Hamburg,Hybrid,No,3.2,2,83700.0,Active
+EMP01089,2020-09-28,,Marketing,Senior,31,Cologne,Hybrid,No,4.1,4,74900.0,Active
+EMP01090,2021-05-08,,Operations,Mid,28,Remote,Hybrid,Yes,3.9,3,46300.0,Active
+EMP01091,2019-09-13,,Marketing,Mid,35,Berlin,On-site,No,2.5,4,54100.0,Active
+EMP01092,2024-12-26,,Operations,Junior,39,Munich,Hybrid,Yes,2.8,5,38100.0,Active
+EMP01093,2021-07-30,,Operations,Senior,40,Hamburg,On-site,No,3.1,4,73000.0,Active
+EMP01094,2023-04-12,,Marketing,Senior,48,Cologne,Hybrid,No,4.4,4,79400.0,Active
+EMP01095,2023-10-12,,Engineering,Junior,48,Remote,Hybrid,No,2.4,4,41700.0,Active
+EMP01096,2023-12-11,,Marketing,Mid,46,Berlin,Hybrid,No,1.1,3,59500.0,Active
+EMP01097,2019-11-29,2022-07-08,Finance,Junior,29,Munich,Hybrid,No,3.2,3,38800.0,Former
+EMP01098,2023-04-23,,Customer Support,Senior,31,Hamburg,Hybrid,No,2.3,4,71300.0,Active
+EMP01099,2020-11-15,,Engineering,Junior,24,Cologne,On-site,Yes,2.5,2,47700.0,Active
+EMP01100,2020-09-29,,Marketing,Senior,31,Remote,Remote,No,4.8,2,74500.0,Active
+EMP01101,2023-10-16,,HR,Junior,27,Berlin,Hybrid,No,4.7,2,39800.0,Active
+EMP01102,2021-01-28,,Marketing,Senior,38,Munich,Hybrid,No,4.3,4,63400.0,Active
+EMP01103,2021-07-31,,Sales,Mid,37,Hamburg,Hybrid,No,2.7,2,58200.0,Active
+EMP01104,2021-05-22,,Engineering,Senior,27,Cologne,Hybrid,No,3.3,2,88700.0,Active
+EMP01105,2023-12-23,,Operations,Senior,32,Remote,Hybrid,No,3.8,4,73800.0,Active
+EMP01106,2021-06-10,,HR,Senior,38,Berlin,Remote,Yes,4.4,4,76100.0,Active
+EMP01107,2023-08-10,,Marketing,Lead,40,Munich,Remote,No,3.7,3,93900.0,Active
+EMP01108,2024-09-08,,Sales,Mid,30,Hamburg,Hybrid,No,2.7,5,61700.0,Active
+EMP01109,2021-09-11,2022-07-23,Customer Support,Junior,33,Cologne,Hybrid,Yes,2.5,3,34300.0,Former
+EMP01110,2019-07-13,,Operations,Mid,24,Remote,Hybrid,No,2.5,3,55600.0,Active
+EMP01111,2021-08-14,,HR,Mid,21,Berlin,Hybrid,Yes,3.2,4,49300.0,Active
+EMP01112,2019-08-25,,Operations,Mid,30,Munich,Hybrid,No,4.9,1,46400.0,Active
+EMP01113,2021-06-11,2025-06-06,HR,Senior,45,Hamburg,Hybrid,No,3.4,3,76100.0,Former
+EMP01114,2023-10-13,,HR,Mid,21,Cologne,Remote,No,2.5,5,58500.0,Active
+EMP01115,2019-05-22,2021-09-19,Customer Support,Mid,21,Remote,Hybrid,No,3.3,2,47000.0,Former
+EMP01116,2019-11-29,,Sales,Senior,36,Berlin,Hybrid,No,4.5,4,83000.0,Active
+EMP01117,2024-04-25,,Operations,Mid,31,Munich,Remote,No,3.6,2,52200.0,Active
+EMP01118,2019-11-01,,Engineering,Junior,36,Hamburg,Hybrid,No,3.4,3,46700.0,Active
+EMP01119,2023-08-17,,Operations,Lead,29,Cologne,On-site,No,3.3,4,88100.0,Active
+EMP01120,2023-10-29,,Engineering,Junior,37,Remote,Hybrid,No,3.7,3,43800.0,Active
+EMP01121,2019-01-19,2020-05-19,Finance,Mid,35,Berlin,Hybrid,Yes,1.8,3,57400.0,Former
+EMP01122,2021-11-12,,HR,Junior,35,Munich,Hybrid,No,2.5,4,43400.0,Active
+EMP01123,2023-08-04,,Engineering,Senior,24,Hamburg,Hybrid,No,3.6,5,87100.0,Active
+EMP01124,2021-07-17,,Marketing,Mid,21,Cologne,On-site,No,3.7,4,54200.0,Active
+EMP01125,2018-05-22,,Marketing,Mid,26,Remote,Hybrid,Yes,2.9,4,57300.0,Active
+EMP01126,2022-02-06,,Finance,Mid,27,Berlin,Remote,Yes,2.9,5,62700.0,Active
+EMP01127,2021-12-31,,Engineering,Mid,38,Munich,Hybrid,No,4.7,4,63900.0,Active
+EMP01128,2018-10-29,2020-10-13,Finance,Mid,27,Hamburg,On-site,No,4.2,3,56500.0,Former
+EMP01129,2019-11-03,2022-08-16,Operations,Senior,34,Cologne,Hybrid,Yes,4.4,3,63200.0,Former
+EMP01130,2022-11-02,2025-12-15,Sales,Junior,29,Remote,Remote,Yes,3.3,2,40800.0,Former
+EMP01131,2021-08-02,,Engineering,Junior,37,Berlin,Remote,No,3.2,3,49800.0,Active
+EMP01132,2020-10-31,,Marketing,Mid,34,Munich,Hybrid,Yes,3.5,4,54900.0,Active
+EMP01133,2022-06-26,,HR,Mid,27,Hamburg,Hybrid,No,1.5,3,47400.0,Active
+EMP01134,2019-04-16,,Customer Support,Mid,25,Cologne,Remote,No,4.8,4,53500.0,Active
+EMP01135,2021-04-11,,Operations,Mid,35,Remote,Hybrid,No,1.7,4,58300.0,Active
+EMP01136,2021-12-22,,Finance,Mid,39,Berlin,Remote,No,3.3,3,57800.0,Active
+EMP01137,2018-12-12,,Engineering,Senior,27,Munich,Hybrid,No,3.1,4,81600.0,Active
+EMP01138,2021-02-26,,Sales,Junior,21,Hamburg,Hybrid,No,3.1,4,48800.0,Active
+EMP01139,2018-03-20,,Engineering,Senior,37,Cologne,Hybrid,No,3.6,2,83700.0,Active
+EMP01140,2018-09-29,,Engineering,Junior,26,Remote,On-site,No,4.1,3,49100.0,Active
+EMP01141,2019-03-26,,Engineering,Senior,21,Berlin,Hybrid,No,3.7,1,84400.0,Active
+EMP01142,2023-05-14,,Sales,Senior,43,Munich,Hybrid,No,3.9,3,67500.0,Active
+EMP01143,2024-02-03,,Operations,Senior,47,Hamburg,On-site,No,3.3,1,59700.0,Active
+EMP01144,2018-05-09,,Engineering,Senior,37,Cologne,Hybrid,No,4.4,2,72400.0,Active
+EMP01145,2021-10-03,,Engineering,Mid,30,Remote,On-site,Yes,3.3,5,66300.0,Active
+EMP01146,2021-07-06,,Marketing,Mid,34,Berlin,On-site,No,2.3,3,55400.0,Active
+EMP01147,2018-12-24,,Engineering,Lead,41,Munich,Hybrid,No,3.0,3,93400.0,Active
+EMP01148,2021-08-17,,Finance,Senior,40,Hamburg,Hybrid,Yes,5.0,2,75000.0,Active
+EMP01149,2018-02-06,2019-09-23,HR,Mid,32,Cologne,Hybrid,Yes,3.7,1,54600.0,Former
+EMP01150,2024-07-06,,HR,Mid,33,Remote,Hybrid,Yes,2.6,5,57200.0,Active
+EMP01151,2021-12-09,,Customer Support,Junior,22,Berlin,On-site,No,2.8,3,33500.0,Active
+EMP01152,2019-12-17,,Engineering,Senior,33,Munich,On-site,No,3.2,3,85300.0,Active
+EMP01153,2022-01-12,,Engineering,Junior,31,Hamburg,Remote,Yes,2.8,2,43800.0,Active
+EMP01154,2024-04-12,,Operations,Mid,36,Cologne,On-site,Yes,4.3,4,57900.0,Active
+EMP01155,2021-10-26,2025-06-12,Engineering,Senior,29,Remote,Hybrid,No,2.8,4,75200.0,Former
+EMP01156,2020-05-22,,Engineering,Mid,24,Berlin,Hybrid,No,3.9,3,56900.0,Active
+EMP01157,2021-01-02,,Operations,Mid,26,Munich,On-site,No,2.7,3,58900.0,Active
+EMP01158,2021-11-28,,Finance,Senior,36,Hamburg,Hybrid,Yes,4.6,5,70300.0,Active
+EMP01159,2020-11-28,,Sales,Senior,24,Cologne,Hybrid,No,3.2,2,79200.0,Active
+EMP01160,2018-05-24,,Operations,Senior,36,Remote,Hybrid,Yes,4.1,4,67400.0,Active
+EMP01161,2021-03-24,,Engineering,Junior,31,Berlin,On-site,No,3.0,1,45500.0,Active
+EMP01162,2021-06-05,,Operations,Mid,21,Munich,Remote,No,4.2,3,46300.0,Active
+EMP01163,2021-08-30,,Marketing,Senior,36,Hamburg,Hybrid,No,1.7,3,75900.0,Active
+EMP01164,2023-10-07,,Operations,Senior,50,Cologne,Hybrid,No,3.1,3,64000.0,Active
+EMP01165,2022-07-18,,Marketing,Mid,27,Remote,Remote,No,3.6,4,57700.0,Active
+EMP01166,2019-01-19,,Sales,Junior,21,Berlin,On-site,No,4.3,3,40900.0,Active
+EMP01167,2023-12-23,,Sales,Lead,47,Munich,Hybrid,Yes,5.0,4,96600.0,Active
+EMP01168,2021-03-06,,Sales,Mid,30,Hamburg,On-site,No,3.1,3,50900.0,Active
+EMP01169,2022-01-14,,Marketing,Junior,29,Cologne,Hybrid,No,3.0,3,39800.0,Active
+EMP01170,2021-07-14,,Marketing,Mid,22,Remote,Hybrid,Yes,4.0,3,49000.0,Active
+EMP01171,2019-01-08,,Engineering,Lead,36,Berlin,On-site,No,5.0,3,95400.0,Active
+EMP01172,2024-04-06,2025-12-15,Sales,Mid,36,Munich,Hybrid,No,2.9,3,59300.0,Former
+EMP01173,2021-11-14,,Engineering,Junior,28,Hamburg,On-site,No,3.6,4,46200.0,Active
+EMP01174,2019-03-17,,Engineering,Junior,26,Cologne,Hybrid,No,2.8,1,47100.0,Active
+EMP01175,2024-01-17,,Customer Support,Mid,21,Remote,On-site,Yes,2.8,3,45700.0,Active
+EMP01176,2023-08-29,2025-12-15,Customer Support,Junior,36,Berlin,Hybrid,No,2.7,3,37300.0,Former
+EMP01177,2019-03-30,,Operations,Mid,40,Munich,Hybrid,No,3.0,3,52200.0,Active
+EMP01178,2024-03-10,2025-12-15,Customer Support,Junior,40,Hamburg,Hybrid,No,4.7,2,41700.0,Former
+EMP01179,2021-03-05,,Customer Support,Mid,41,Cologne,On-site,Yes,3.6,3,44000.0,Active
+EMP01180,2020-12-20,,Marketing,Junior,25,Remote,Hybrid,Yes,4.4,4,46600.0,Active
+EMP01181,2022-08-22,,Marketing,Senior,40,Berlin,Remote,No,4.3,4,67300.0,Active
+EMP01182,2021-04-14,,Operations,Senior,28,Munich,Hybrid,No,3.3,3,63500.0,Active
+EMP01183,2018-07-27,,Engineering,Mid,28,Hamburg,On-site,No,3.3,5,56200.0,Active
+EMP01184,2018-06-04,,Finance,Senior,26,Cologne,Hybrid,No,4.9,3,73400.0,Active
+EMP01185,2020-11-06,,Operations,Mid,29,Remote,Hybrid,No,2.6,3,55000.0,Active
+EMP01186,2023-10-11,,Engineering,Lead,40,Berlin,Hybrid,Yes,4.0,3,94800.0,Active
+EMP01187,2024-03-03,,Finance,Mid,38,Munich,Hybrid,No,2.1,5,63900.0,Active
+EMP01188,2024-03-01,,Operations,Senior,22,Hamburg,On-site,No,4.2,4,71400.0,Active
+EMP01189,2022-04-08,,Operations,Senior,41,Cologne,Remote,No,1.0,3,62600.0,Active
+EMP01190,2018-01-04,,Sales,Junior,32,Remote,Hybrid,No,4.1,3,41300.0,Active
+EMP01191,2020-03-21,,Engineering,Lead,38,Berlin,Hybrid,No,3.7,2,94400.0,Active
+EMP01192,2019-06-17,,Operations,Mid,34,Munich,Hybrid,No,2.8,1,47100.0,Active
+EMP01193,2020-12-20,,Customer Support,Mid,47,Hamburg,Hybrid,No,4.1,5,51000.0,Active
+EMP01194,2024-12-26,,Customer Support,Senior,37,Cologne,Remote,Yes,2.0,2,64600.0,Active
+EMP01195,2019-05-11,,Sales,Mid,41,Remote,On-site,No,2.4,3,51400.0,Active
+EMP01196,2024-05-07,,Marketing,Junior,31,Berlin,On-site,No,4.0,4,44800.0,Active
+EMP01197,2019-02-05,,Engineering,Mid,41,Munich,Hybrid,Yes,3.2,3,62900.0,Active
+EMP01198,2022-01-18,,Engineering,Junior,22,Hamburg,Hybrid,No,3.1,4,44400.0,Active
+EMP01199,2022-02-02,,HR,Mid,30,Cologne,On-site,No,3.5,4,52400.0,Active
+EMP01200,2021-07-21,,Marketing,Mid,27,Remote,On-site,Yes,4.6,4,59700.0,Active
+EMP01201,2021-10-08,,Marketing,Mid,31,Berlin,On-site,No,4.3,3,56500.0,Active
+EMP01202,2022-03-25,,Finance,Junior,29,Munich,On-site,Yes,2.9,3,39100.0,Active
+EMP01203,2021-03-05,,Engineering,Mid,42,Hamburg,Hybrid,No,3.1,3,64500.0,Active
+EMP01204,2019-03-10,,Engineering,Senior,31,Cologne,Hybrid,No,2.9,3,91700.0,Active
+EMP01205,2018-07-01,,Sales,Mid,40,Remote,On-site,No,3.4,4,49600.0,Active
+EMP01206,2023-08-19,,Marketing,Mid,41,Berlin,Hybrid,No,3.4,3,56700.0,Active
+EMP01207,2022-09-18,,Operations,Senior,35,Munich,Hybrid,No,5.0,3,68900.0,Active
+EMP01208,2024-02-23,,Engineering,Mid,44,Hamburg,Remote,No,5.0,3,54800.0,Active
+EMP01209,2018-09-07,,Engineering,Junior,35,Cologne,Remote,No,4.1,3,48700.0,Active
+EMP01210,2022-11-05,,Engineering,Junior,29,Remote,Remote,No,3.1,4,42500.0,Active
+EMP01211,2023-04-02,2024-07-21,Operations,Senior,21,Berlin,Hybrid,Yes,3.3,4,73600.0,Former
+EMP01212,2021-10-16,,Sales,Junior,27,Munich,Hybrid,No,3.4,4,46500.0,Active
+EMP01213,2018-04-06,2020-10-25,HR,Junior,34,Hamburg,Hybrid,No,5.0,3,40600.0,Former
+EMP01214,2020-01-12,,Marketing,Mid,40,Cologne,On-site,No,2.9,3,60200.0,Active
+EMP01215,2022-10-01,,Customer Support,Mid,24,Remote,Remote,No,3.6,4,53700.0,Active
+EMP01216,2019-06-19,,Sales,Lead,32,Berlin,Hybrid,No,4.7,2,87300.0,Active
+EMP01217,2020-07-14,,Marketing,Mid,39,Munich,On-site,Yes,3.3,2,58100.0,Active
+EMP01218,2019-01-24,,Engineering,Senior,24,Hamburg,Hybrid,No,3.3,3,80600.0,Active
+EMP01219,2023-11-17,,Engineering,Senior,34,Cologne,On-site,Yes,4.4,2,88000.0,Active
+EMP01220,2021-01-21,,Finance,Mid,36,Remote,On-site,No,3.8,3,65200.0,Active
+EMP01221,2024-01-06,,Engineering,Senior,46,Berlin,On-site,No,4.2,3,90000.0,Active
+EMP01222,2022-05-16,,Sales,Senior,40,Munich,Hybrid,No,2.8,3,82200.0,Active
+EMP01223,2023-12-05,,Sales,Senior,26,Hamburg,Hybrid,No,5.0,4,67900.0,Active
+EMP01224,2024-08-23,,Marketing,Mid,37,Cologne,Remote,No,2.5,2,56300.0,Active
+EMP01225,2019-03-15,,Sales,Mid,30,Remote,On-site,Yes,2.6,5,56600.0,Active
+EMP01226,2019-05-25,,Sales,Mid,35,Berlin,On-site,No,4.2,2,57600.0,Active
+EMP01227,2021-06-11,,Sales,Junior,41,Munich,Remote,Yes,3.5,2,45400.0,Active
+EMP01228,2024-10-01,,Marketing,Mid,35,Hamburg,On-site,No,3.4,2,56200.0,Active
+EMP01229,2022-12-26,,Sales,Mid,24,Cologne,Hybrid,No,4.3,3,50000.0,Active
+EMP01230,2018-05-06,,Finance,Lead,33,Remote,Hybrid,Yes,2.3,5,100300.0,Active
+EMP01231,2018-10-16,,HR,Mid,21,Berlin,Hybrid,No,3.0,3,57800.0,Active
+EMP01232,2023-05-16,,Operations,Mid,47,Munich,Hybrid,No,2.7,3,49100.0,Active
+EMP01233,2024-02-22,2025-12-15,Customer Support,Junior,33,Hamburg,Hybrid,No,4.1,4,37900.0,Former
+EMP01234,2019-02-03,,Finance,Senior,31,Cologne,Hybrid,No,3.3,3,67400.0,Active
+EMP01235,2020-07-20,,Customer Support,Mid,27,Remote,Hybrid,No,3.0,3,47900.0,Active
+EMP01236,2018-03-09,,Marketing,Junior,21,Berlin,On-site,No,3.6,2,39700.0,Active
+EMP01237,2021-04-02,,Engineering,Junior,47,Munich,Hybrid,No,3.1,5,46700.0,Active
+EMP01238,2024-09-22,2025-12-15,Operations,Senior,43,Hamburg,Hybrid,No,2.3,1,75300.0,Former
+EMP01239,2022-01-15,,Finance,Senior,37,Cologne,Hybrid,No,3.2,3,67800.0,Active
+EMP01240,2023-07-01,,Engineering,Mid,35,Remote,Hybrid,No,2.7,3,55800.0,Active
+EMP01241,2024-04-15,,Operations,Senior,31,Berlin,Hybrid,No,3.9,3,73800.0,Active
+EMP01242,2018-05-01,2020-01-17,Engineering,Senior,41,Munich,Remote,No,1.6,3,81300.0,Former
+EMP01243,2024-04-16,,Engineering,Junior,24,Hamburg,Hybrid,Yes,3.3,2,53100.0,Active
+EMP01244,2020-04-19,,HR,Mid,37,Cologne,On-site,No,3.4,3,49700.0,Active
+EMP01245,2021-05-30,,Operations,Junior,32,Remote,Hybrid,No,3.1,4,41200.0,Active
+EMP01246,2019-12-20,,Marketing,Junior,36,Berlin,Hybrid,Yes,5.0,3,39400.0,Active
+EMP01247,2020-06-25,,Operations,Senior,37,Munich,Remote,No,4.1,4,60100.0,Active
+EMP01248,2020-05-09,,Engineering,Junior,35,Hamburg,Remote,No,4.9,3,47900.0,Active
+EMP01249,2020-07-28,,Engineering,Mid,21,Cologne,Hybrid,No,3.8,2,66700.0,Active
+EMP01250,2021-04-29,,Engineering,Junior,43,Remote,Remote,No,3.3,4,41900.0,Active
+EMP01251,2018-07-24,,Operations,Junior,27,Berlin,Hybrid,No,4.9,4,44300.0,Active
+EMP01252,2024-11-02,,Marketing,Mid,21,Munich,On-site,No,3.5,4,60800.0,Active
+EMP01253,2021-04-06,,Customer Support,Junior,38,Hamburg,On-site,No,3.4,4,33600.0,Active
+EMP01254,2023-01-24,,Operations,Senior,32,Cologne,Hybrid,Yes,3.4,3,67700.0,Active
+EMP01255,2022-04-25,2023-06-10,Engineering,Mid,48,Remote,On-site,No,1.5,4,60600.0,Former
+EMP01256,2019-05-05,,Customer Support,Lead,35,Berlin,Hybrid,No,2.7,3,74300.0,Active
+EMP01257,2020-11-22,,Engineering,Mid,57,Munich,Remote,No,3.8,3,65800.0,Active
+EMP01258,2018-01-04,,Marketing,Mid,37,Hamburg,On-site,Yes,3.8,3,50500.0,Active
+EMP01259,2018-06-23,,Sales,Senior,25,Cologne,Remote,No,5.0,3,73100.0,Active
+EMP01260,2022-03-21,,Operations,Mid,44,Remote,On-site,No,3.4,3,47300.0,Active
+EMP01261,2018-11-18,,Operations,Senior,32,Berlin,On-site,Yes,2.2,1,59700.0,Active
+EMP01262,2019-07-02,,Customer Support,Senior,23,Munich,Hybrid,No,3.7,3,71700.0,Active
+EMP01263,2024-08-07,,Engineering,Senior,26,Hamburg,Hybrid,Yes,4.0,3,74000.0,Active
+EMP01264,2019-03-20,,Operations,Lead,33,Cologne,Hybrid,No,3.0,2,79100.0,Active
+EMP01265,2018-08-15,2019-12-20,Finance,Senior,26,Remote,Hybrid,No,2.4,4,84700.0,Former
+EMP01266,2022-04-04,,Engineering,Junior,39,Berlin,Hybrid,No,4.2,4,45400.0,Active
+EMP01267,2023-05-23,,Finance,Mid,27,Munich,On-site,No,3.7,3,58800.0,Active
+EMP01268,2023-06-10,,Marketing,Junior,30,Hamburg,On-site,No,3.2,3,41200.0,Active
+EMP01269,2018-07-15,,Engineering,Senior,24,Cologne,On-site,No,3.4,5,89300.0,Active
+EMP01270,2019-04-20,,Marketing,Senior,25,Remote,On-site,No,3.3,4,67300.0,Active
+EMP01271,2023-09-11,,Customer Support,Junior,51,Berlin,Remote,No,3.1,3,39900.0,Active
+EMP01272,2022-11-27,,Customer Support,Senior,30,Munich,Hybrid,Yes,3.0,3,60800.0,Active
+EMP01273,2023-04-23,,Operations,Junior,32,Hamburg,On-site,Yes,4.4,3,38800.0,Active
+EMP01274,2020-11-18,,Finance,Mid,25,Cologne,Hybrid,No,4.0,4,59700.0,Active
+EMP01275,2024-06-15,,Customer Support,Junior,36,Remote,Hybrid,No,3.5,3,35200.0,Active
+EMP01276,2024-06-09,,Customer Support,Lead,40,Berlin,On-site,No,4.4,3,82700.0,Active
+EMP01277,2018-04-13,,Sales,Junior,25,Munich,Hybrid,No,4.1,3,47800.0,Active
+EMP01278,2021-04-26,,Operations,Mid,35,Hamburg,Hybrid,Yes,4.8,3,49000.0,Active
+EMP01279,2020-08-20,,Sales,Senior,42,Cologne,On-site,No,3.7,4,68500.0,Active
+EMP01280,2023-08-03,,HR,Senior,39,Remote,On-site,Yes,3.7,4,61100.0,Active
+EMP01281,2023-07-31,,Engineering,Senior,35,Berlin,On-site,Yes,3.3,3,83600.0,Active
+EMP01282,2022-11-22,,Finance,Mid,30,Munich,Hybrid,No,3.1,4,65200.0,Active
+EMP01283,2020-02-22,,Engineering,Junior,35,Hamburg,Hybrid,No,3.6,4,44800.0,Active
+EMP01284,2022-10-05,,Sales,Junior,29,Cologne,Hybrid,No,3.6,4,44000.0,Active
+EMP01285,2020-06-15,,Sales,Lead,30,Remote,On-site,Yes,3.7,5,90100.0,Active
+EMP01286,2024-09-23,,Marketing,Junior,21,Berlin,Remote,No,2.7,3,38400.0,Active
+EMP01287,2020-06-21,,Sales,Junior,38,Munich,Hybrid,Yes,3.3,4,38600.0,Active
+EMP01288,2021-01-05,,Sales,Junior,25,Hamburg,Hybrid,No,3.9,3,44600.0,Active
+EMP01289,2023-08-10,,Customer Support,Junior,21,Cologne,Hybrid,No,3.1,5,40500.0,Active
+EMP01290,2020-02-29,2021-05-12,Finance,Senior,41,Remote,Remote,Yes,1.6,5,67500.0,Former
+EMP01291,2020-11-27,,Sales,Mid,35,Berlin,Hybrid,No,2.6,3,49500.0,Active
+EMP01292,2023-07-22,,Operations,Mid,47,Munich,Hybrid,No,3.8,4,48200.0,Active
+EMP01293,2024-08-19,,Engineering,Senior,34,Hamburg,Hybrid,No,2.0,3,78600.0,Active
+EMP01294,2022-05-10,,Finance,Mid,37,Cologne,Hybrid,No,3.8,3,63600.0,Active
+EMP01295,2020-02-26,,Operations,Mid,29,Remote,Hybrid,No,4.1,3,54500.0,Active
+EMP01296,2023-03-08,,Customer Support,Mid,40,Berlin,On-site,Yes,3.5,3,46700.0,Active
+EMP01297,2020-03-16,,Engineering,Mid,36,Munich,Hybrid,No,5.0,3,67900.0,Active
+EMP01298,2024-12-20,,Operations,Lead,44,Hamburg,On-site,No,3.5,5,86700.0,Active
+EMP01299,2018-05-18,,Operations,Junior,37,Cologne,Remote,Yes,3.5,4,38300.0,Active
+EMP01300,2023-05-23,2025-12-15,HR,Mid,25,Remote,Remote,No,2.9,3,59500.0,Former
+EMP01301,2020-08-07,,Marketing,Junior,21,Berlin,Hybrid,Yes,3.8,3,46400.0,Active
+EMP01302,2018-08-20,,Customer Support,Senior,26,Munich,Hybrid,No,3.7,4,62500.0,Active
+EMP01303,2022-11-11,,Marketing,Junior,29,Hamburg,Hybrid,Yes,4.2,4,41500.0,Active
+EMP01304,2018-03-18,,Operations,Junior,50,Cologne,Hybrid,Yes,3.0,2,40400.0,Active
+EMP01305,2024-08-23,2025-12-15,Operations,Senior,42,Remote,Hybrid,No,3.3,3,65100.0,Former
+EMP01306,2019-09-06,,Sales,Senior,36,Berlin,On-site,No,4.2,3,66100.0,Active
+EMP01307,2019-03-22,,Marketing,Junior,24,Munich,Hybrid,No,2.8,3,38200.0,Active
+EMP01308,2024-06-19,,Sales,Junior,40,Hamburg,On-site,No,2.6,4,43700.0,Active
+EMP01309,2020-02-29,,Customer Support,Mid,45,Cologne,Hybrid,Yes,4.1,3,51200.0,Active
+EMP01310,2024-06-25,,Operations,Junior,21,Remote,On-site,Yes,4.6,3,34800.0,Active
+EMP01311,2022-03-18,,Marketing,Junior,43,Berlin,Hybrid,No,3.9,3,38600.0,Active
+EMP01312,2018-10-13,,Finance,Senior,21,Munich,On-site,No,3.5,3,85100.0,Active
+EMP01313,2024-11-05,,Customer Support,Junior,26,Hamburg,On-site,No,3.4,4,38000.0,Active
+EMP01314,2023-07-21,,Engineering,Lead,32,Cologne,On-site,No,3.9,4,94100.0,Active
+EMP01315,2020-08-20,,Operations,Junior,42,Remote,Hybrid,No,5.0,4,42700.0,Active
+EMP01316,2022-08-07,,Finance,Mid,28,Berlin,On-site,No,5.0,2,59800.0,Active
+EMP01317,2018-12-02,2022-07-12,Operations,Junior,35,Munich,Hybrid,No,3.3,3,36400.0,Former
+EMP01318,2021-03-22,,Finance,Junior,26,Hamburg,Hybrid,No,3.8,4,49300.0,Active
+EMP01319,2019-06-05,,Customer Support,Senior,38,Cologne,Hybrid,No,5.0,4,58500.0,Active
+EMP01320,2018-12-11,,Engineering,Mid,33,Remote,On-site,Yes,2.0,4,60600.0,Active
+EMP01321,2018-09-03,,Engineering,Junior,21,Berlin,Hybrid,No,3.1,3,46000.0,Active
+EMP01322,2020-04-08,,Engineering,Lead,30,Munich,Hybrid,No,2.5,2,88600.0,Active
+EMP01323,2023-09-15,,Customer Support,Junior,35,Hamburg,Hybrid,Yes,3.8,1,36300.0,Active
+EMP01324,2018-11-17,,Engineering,Mid,39,Cologne,On-site,No,3.5,3,61500.0,Active
+EMP01325,2018-03-21,,Engineering,Junior,43,Remote,Hybrid,No,3.0,2,46000.0,Active
+EMP01326,2020-06-07,2023-11-29,Finance,Mid,38,Berlin,Hybrid,No,4.4,5,64500.0,Former
+EMP01327,2021-12-28,,Customer Support,Senior,21,Munich,Hybrid,Yes,4.1,3,72000.0,Active
+EMP01328,2019-02-27,2023-05-19,Sales,Senior,34,Hamburg,Hybrid,Yes,3.8,3,69300.0,Former
+EMP01329,2023-11-01,,HR,Junior,51,Cologne,Hybrid,Yes,4.0,3,37800.0,Active
+EMP01330,2023-05-25,,Customer Support,Junior,31,Remote,Hybrid,No,2.0,3,39300.0,Active
+EMP01331,2023-01-15,,Operations,Senior,27,Berlin,Remote,No,4.9,5,66500.0,Active
+EMP01332,2020-03-14,,Engineering,Senior,26,Munich,Hybrid,No,4.8,3,79300.0,Active
+EMP01333,2018-05-30,,Marketing,Mid,37,Hamburg,On-site,No,2.9,4,56900.0,Active
+EMP01334,2020-06-09,,Finance,Junior,43,Cologne,On-site,No,2.7,3,42800.0,Active
+EMP01335,2024-06-18,2025-03-20,Customer Support,Junior,21,Remote,Hybrid,No,2.2,3,40500.0,Former
+EMP01336,2019-10-25,,HR,Junior,35,Berlin,On-site,No,3.9,3,39500.0,Active
+EMP01337,2023-03-02,,HR,Senior,35,Munich,Remote,No,3.4,4,72000.0,Active
+EMP01338,2019-03-21,,Customer Support,Mid,29,Hamburg,On-site,No,3.3,4,50500.0,Active
+EMP01339,2023-03-17,,Marketing,Mid,45,Cologne,On-site,No,4.8,3,61300.0,Active
+EMP01340,2020-07-27,,Customer Support,Junior,25,Remote,On-site,Yes,3.1,1,37600.0,Active
+EMP01341,2019-04-03,,Customer Support,Senior,36,Berlin,On-site,No,2.1,3,69000.0,Active
+EMP01342,2023-10-12,,Customer Support,Junior,34,Munich,Hybrid,No,2.9,2,37200.0,Active
+EMP01343,2022-10-20,,Engineering,Junior,23,Hamburg,Hybrid,No,2.5,2,52200.0,Active
+EMP01344,2022-06-19,,HR,Senior,21,Cologne,Hybrid,No,4.7,3,77800.0,Active
+EMP01345,2022-06-29,,Marketing,Junior,36,Remote,Hybrid,No,2.5,2,44000.0,Active
+EMP01346,2024-12-16,,Engineering,Lead,36,Berlin,On-site,No,3.8,4,89900.0,Active
+EMP01347,2021-01-28,,Sales,Junior,24,Munich,Remote,Yes,1.6,4,39600.0,Active
+EMP01348,2020-10-16,,Sales,Mid,31,Hamburg,Hybrid,Yes,3.4,3,61300.0,Active
+EMP01349,2022-10-08,,HR,Senior,25,Cologne,On-site,Yes,3.7,3,70200.0,Active
+EMP01350,2021-07-06,,Operations,Mid,43,Remote,Hybrid,No,4.7,4,50100.0,Active
+EMP01351,2023-11-28,,Engineering,Senior,41,Berlin,On-site,No,2.7,4,73800.0,Active
+EMP01352,2018-07-31,,Customer Support,Mid,36,Munich,Hybrid,No,3.7,5,53300.0,Active
+EMP01353,2021-01-17,,Engineering,Senior,46,Hamburg,On-site,No,2.1,4,89700.0,Active
+EMP01354,2018-07-28,,Customer Support,Mid,39,Cologne,On-site,No,3.3,3,42800.0,Active
+EMP01355,2019-06-07,,Engineering,Junior,33,Remote,Hybrid,No,3.7,4,43800.0,Active
+EMP01356,2023-12-17,,Marketing,Junior,32,Berlin,On-site,No,3.6,5,42900.0,Active
+EMP01357,2018-10-28,,Operations,Mid,41,Munich,Hybrid,No,3.9,3,51600.0,Active
+EMP01358,2024-09-26,,Operations,Junior,24,Hamburg,On-site,Yes,1.8,1,35400.0,Active
+EMP01359,2020-11-02,,Sales,Junior,31,Cologne,On-site,No,3.8,3,46900.0,Active
+EMP01360,2021-07-01,,Finance,Mid,24,Remote,On-site,No,4.1,5,55300.0,Active
+EMP01361,2019-06-09,,Finance,Junior,21,Berlin,Hybrid,No,3.8,3,42500.0,Active
+EMP01362,2021-09-01,2025-03-15,Engineering,Junior,32,Munich,Hybrid,No,4.0,5,53300.0,Former
+EMP01363,2018-04-20,,Customer Support,Mid,35,Hamburg,On-site,No,4.5,2,53600.0,Active
+EMP01364,2019-02-19,,Customer Support,Senior,34,Cologne,Hybrid,No,3.9,4,56200.0,Active
+EMP01365,2023-07-10,,Marketing,Senior,29,Remote,Hybrid,No,2.5,2,63000.0,Active
+EMP01366,2021-05-14,,Customer Support,Mid,34,Berlin,Hybrid,No,5.0,2,49200.0,Active
+EMP01367,2018-01-01,,HR,Junior,31,Munich,On-site,No,3.8,4,41800.0,Active
+EMP01368,2023-10-04,,Sales,Lead,50,Hamburg,Hybrid,No,2.9,4,82000.0,Active
+EMP01369,2018-08-11,,Engineering,Junior,35,Cologne,Remote,Yes,1.8,4,49700.0,Active
+EMP01370,2024-04-14,,Customer Support,Junior,27,Remote,Remote,No,3.8,3,34800.0,Active
+EMP01371,2022-01-05,,Engineering,Mid,26,Berlin,Hybrid,No,4.5,3,68000.0,Active
+EMP01372,2020-11-14,,Finance,Senior,24,Munich,Hybrid,Yes,4.6,5,68800.0,Active
+EMP01373,2020-09-19,,Customer Support,Senior,37,Hamburg,Hybrid,No,3.8,3,63200.0,Active
+EMP01374,2022-04-02,,Engineering,Mid,34,Cologne,Remote,No,3.0,4,70100.0,Active
+EMP01375,2019-01-07,,Sales,Mid,48,Remote,Hybrid,No,4.8,5,61400.0,Active
+EMP01376,2019-08-26,,Operations,Senior,31,Berlin,Remote,No,3.0,3,65200.0,Active
+EMP01377,2018-07-15,2021-12-22,Sales,Mid,43,Munich,Remote,No,3.6,3,63100.0,Former
+EMP01378,2018-04-09,,Sales,Lead,40,Hamburg,On-site,No,3.2,1,82800.0,Active
+EMP01379,2019-01-18,,Operations,Mid,36,Cologne,On-site,No,5.0,5,53200.0,Active
+EMP01380,2019-03-25,2022-10-10,Sales,Junior,36,Remote,Remote,No,3.7,4,48500.0,Former
+EMP01381,2020-10-02,,Engineering,Senior,38,Berlin,On-site,No,3.3,2,71000.0,Active
+EMP01382,2018-07-03,,Engineering,Mid,33,Munich,Hybrid,No,1.7,2,65300.0,Active
+EMP01383,2022-09-19,,Sales,Senior,39,Hamburg,Hybrid,Yes,2.3,3,76400.0,Active
+EMP01384,2023-06-16,2024-09-16,HR,Lead,22,Cologne,Hybrid,Yes,3.4,4,94000.0,Former
+EMP01385,2022-08-03,,Customer Support,Senior,34,Remote,Hybrid,No,3.9,3,59000.0,Active
+EMP01386,2018-09-27,,Operations,Junior,33,Berlin,On-site,Yes,4.4,3,42700.0,Active
+EMP01387,2021-06-22,2023-11-19,Finance,Mid,40,Munich,On-site,No,4.8,3,61900.0,Former
+EMP01388,2023-10-05,,Finance,Senior,31,Hamburg,On-site,No,3.1,4,83200.0,Active
+EMP01389,2022-05-28,,Operations,Mid,30,Cologne,Hybrid,No,2.2,2,53200.0,Active
+EMP01390,2018-03-04,,Sales,Junior,49,Remote,On-site,No,3.5,3,38500.0,Active
+EMP01391,2023-07-20,,Marketing,Junior,38,Berlin,Hybrid,No,3.1,2,45800.0,Active
+EMP01392,2018-08-31,,Customer Support,Lead,43,Munich,Hybrid,Yes,4.9,3,73300.0,Active
+EMP01393,2018-04-29,,Engineering,Senior,35,Hamburg,On-site,No,2.1,3,83900.0,Active
+EMP01394,2018-03-12,,Finance,Senior,46,Cologne,On-site,No,4.0,3,74800.0,Active
+EMP01395,2019-08-10,,Operations,Senior,24,Remote,Hybrid,No,3.5,3,71900.0,Active
+EMP01396,2020-10-27,,Finance,Junior,33,Berlin,Hybrid,No,3.2,3,47600.0,Active
+EMP01397,2021-10-14,,Customer Support,Lead,31,Munich,Remote,No,2.3,4,84100.0,Active
+EMP01398,2021-04-11,,HR,Junior,43,Hamburg,Hybrid,No,4.0,3,39400.0,Active
+EMP01399,2018-11-26,,Marketing,Senior,21,Cologne,Remote,Yes,5.0,3,76400.0,Active
+EMP01400,2020-10-31,,Engineering,Junior,35,Remote,Hybrid,No,2.3,3,51500.0,Active
+EMP01401,2021-01-31,,Sales,Mid,59,Berlin,Hybrid,No,2.8,3,55500.0,Active
+EMP01402,2018-09-07,,Operations,Junior,41,Munich,On-site,No,4.5,3,40200.0,Active
+EMP01403,2024-11-23,,Engineering,Lead,39,Hamburg,Remote,No,2.8,4,99700.0,Active
+EMP01404,2024-02-20,,Marketing,Junior,21,Cologne,On-site,No,3.4,4,38500.0,Active
+EMP01405,2024-01-27,,Engineering,Mid,26,Remote,Remote,No,2.0,3,58700.0,Active
+EMP01406,2020-12-20,,Operations,Lead,27,Berlin,Hybrid,No,2.3,3,84100.0,Active
+EMP01407,2020-08-05,,Engineering,Mid,21,Munich,Hybrid,No,5.0,2,66900.0,Active
+EMP01408,2020-04-15,,Marketing,Junior,40,Hamburg,Remote,No,3.1,3,41800.0,Active
+EMP01409,2021-06-30,,Marketing,Mid,26,Cologne,Hybrid,No,2.9,3,59200.0,Active
+EMP01410,2022-02-13,,Sales,Junior,28,Remote,Hybrid,No,4.0,1,48500.0,Active
+EMP01411,2023-01-10,,Sales,Senior,33,Berlin,Hybrid,Yes,2.7,4,65200.0,Active
+EMP01412,2023-12-16,,Engineering,Lead,29,Munich,Remote,Yes,3.9,5,110400.0,Active
+EMP01413,2019-06-17,,Finance,Senior,42,Hamburg,On-site,No,3.1,5,67500.0,Active
+EMP01414,2023-07-30,2025-12-15,Finance,Mid,31,Cologne,On-site,No,4.4,4,56300.0,Former
+EMP01415,2020-06-20,2023-12-13,Engineering,Junior,31,Remote,Hybrid,No,4.5,3,45800.0,Former
+EMP01416,2021-03-30,,Sales,Mid,44,Berlin,Hybrid,No,4.4,3,56500.0,Active
+EMP01417,2024-09-22,,Engineering,Mid,27,Munich,Hybrid,No,4.2,3,57500.0,Active
+EMP01418,2019-09-29,2023-04-12,Finance,Mid,34,Hamburg,Remote,Yes,2.9,2,56100.0,Former
+EMP01419,2023-08-27,,HR,Junior,29,Cologne,Hybrid,No,4.3,3,38300.0,Active
+EMP01420,2020-09-09,,Sales,Mid,21,Remote,Hybrid,No,2.4,4,57500.0,Active
+EMP01421,2019-03-22,,Engineering,Lead,28,Berlin,On-site,No,3.1,4,87200.0,Active
+EMP01422,2020-09-24,,Engineering,Mid,41,Munich,On-site,No,4.5,3,63400.0,Active
+EMP01423,2024-04-22,,Engineering,Junior,37,Hamburg,Hybrid,No,4.3,4,46600.0,Active
+EMP01424,2019-06-09,,Operations,Senior,26,Cologne,Hybrid,No,3.9,2,69100.0,Active
+EMP01425,2018-03-20,,Sales,Mid,40,Remote,Hybrid,No,2.9,3,62300.0,Active
+EMP01426,2019-02-09,,HR,Junior,29,Berlin,Hybrid,No,3.2,4,35300.0,Active
+EMP01427,2024-08-05,,Engineering,Mid,25,Munich,Hybrid,Yes,2.7,3,67200.0,Active
+EMP01428,2018-03-03,,Sales,Mid,26,Hamburg,Hybrid,No,2.9,2,55600.0,Active
+EMP01429,2023-08-29,,Finance,Mid,39,Cologne,Hybrid,No,4.5,3,51300.0,Active
+EMP01430,2024-10-21,,Sales,Junior,37,Remote,Remote,Yes,3.5,4,39100.0,Active
+EMP01431,2023-06-25,,Marketing,Senior,40,Berlin,Remote,Yes,3.4,4,67800.0,Active
+EMP01432,2018-05-06,,Engineering,Mid,27,Munich,Hybrid,Yes,3.7,4,58500.0,Active
+EMP01433,2018-06-23,,Sales,Lead,24,Hamburg,Hybrid,No,3.4,1,89800.0,Active
+EMP01434,2024-01-22,,Operations,Senior,36,Cologne,Hybrid,Yes,3.4,3,75600.0,Active
+EMP01435,2018-02-11,,Finance,Junior,38,Remote,Hybrid,No,3.6,3,46200.0,Active
+EMP01436,2018-06-04,,Finance,Mid,29,Berlin,Hybrid,No,2.8,3,52000.0,Active
+EMP01437,2022-08-05,,Engineering,Senior,27,Munich,Hybrid,Yes,3.7,4,72600.0,Active
+EMP01438,2018-08-10,,Operations,Mid,31,Hamburg,Hybrid,Yes,2.8,5,49600.0,Active
+EMP01439,2024-03-17,,HR,Junior,38,Cologne,Remote,No,2.3,4,45300.0,Active
+EMP01440,2018-09-05,,Sales,Senior,35,Remote,Hybrid,No,3.2,3,70700.0,Active
+EMP01441,2023-08-10,,Engineering,Mid,26,Berlin,On-site,No,3.3,4,54600.0,Active
+EMP01442,2021-07-28,,HR,Senior,29,Munich,Hybrid,No,5.0,3,71600.0,Active
+EMP01443,2022-04-18,,Finance,Lead,43,Hamburg,Hybrid,Yes,3.1,1,96100.0,Active
+EMP01444,2023-02-04,,Sales,Mid,38,Cologne,Hybrid,No,1.9,3,55200.0,Active
+EMP01445,2022-05-21,,Marketing,Mid,40,Remote,On-site,No,2.6,3,51000.0,Active
+EMP01446,2021-02-27,,Operations,Senior,34,Berlin,Hybrid,No,4.2,4,60300.0,Active
+EMP01447,2018-09-19,,Engineering,Mid,22,Munich,Hybrid,No,4.4,4,56300.0,Active
+EMP01448,2018-03-09,2021-10-14,Customer Support,Lead,31,Hamburg,On-site,Yes,3.6,4,87900.0,Former
+EMP01449,2020-08-04,,Sales,Junior,39,Cologne,Hybrid,No,4.5,4,48000.0,Active
+EMP01450,2021-07-08,,Customer Support,Lead,22,Remote,Hybrid,Yes,4.2,4,82000.0,Active
+EMP01451,2019-12-14,,Engineering,Senior,24,Berlin,Hybrid,No,4.1,3,74600.0,Active
+EMP01452,2020-05-10,,Engineering,Mid,44,Munich,Hybrid,No,3.0,3,62300.0,Active
+EMP01453,2021-10-23,,Engineering,Junior,35,Hamburg,Hybrid,No,3.3,4,53100.0,Active
+EMP01454,2024-06-02,,Sales,Mid,33,Cologne,On-site,No,2.9,4,53200.0,Active
+EMP01455,2020-09-27,2024-01-23,Customer Support,Senior,33,Remote,Remote,No,2.6,4,61600.0,Former
+EMP01456,2018-07-12,,Operations,Mid,35,Berlin,Remote,No,4.1,3,56400.0,Active
+EMP01457,2021-02-09,,HR,Senior,40,Munich,Hybrid,No,2.1,4,72200.0,Active
+EMP01458,2023-03-12,,Customer Support,Senior,38,Hamburg,Hybrid,No,5.0,4,60400.0,Active
+EMP01459,2020-03-18,,Customer Support,Senior,21,Cologne,On-site,No,4.3,2,60400.0,Active
+EMP01460,2023-07-11,,Finance,Lead,33,Remote,On-site,No,3.5,4,102400.0,Active
+EMP01461,2022-11-23,,Sales,Junior,33,Berlin,Hybrid,Yes,4.7,5,37900.0,Active
+EMP01462,2020-08-22,,Sales,Mid,35,Munich,Hybrid,Yes,3.2,3,54700.0,Active
+EMP01463,2022-11-02,,Sales,Mid,39,Hamburg,Hybrid,No,4.7,3,53100.0,Active
+EMP01464,2020-03-06,,Operations,Lead,39,Cologne,Hybrid,No,3.5,4,79500.0,Active
+EMP01465,2021-12-12,,Engineering,Senior,37,Remote,Hybrid,Yes,3.4,4,78200.0,Active
+EMP01466,2018-01-04,,Sales,Mid,21,Berlin,Remote,No,1.4,4,52900.0,Active
+EMP01467,2020-10-23,,Customer Support,Senior,33,Munich,On-site,No,4.1,4,56900.0,Active
+EMP01468,2019-06-29,,Engineering,Mid,44,Hamburg,Hybrid,No,2.1,2,69500.0,Active
+EMP01469,2022-09-25,,Engineering,Senior,27,Cologne,Hybrid,No,3.6,4,86500.0,Active
+EMP01470,2020-10-30,,Customer Support,Mid,51,Remote,Hybrid,No,3.5,3,51000.0,Active
+EMP01471,2019-07-20,,Sales,Senior,27,Berlin,On-site,No,3.5,3,65800.0,Active
+EMP01472,2020-08-05,,Engineering,Lead,41,Munich,Remote,Yes,4.4,4,100700.0,Active
+EMP01473,2024-07-18,,Marketing,Mid,40,Hamburg,On-site,No,2.2,4,53800.0,Active
+EMP01474,2023-03-17,,Operations,Junior,40,Cologne,On-site,Yes,3.5,2,44900.0,Active
+EMP01475,2022-03-25,2023-08-19,HR,Junior,33,Remote,Hybrid,Yes,2.9,4,36300.0,Former
+EMP01476,2019-07-17,,HR,Senior,31,Berlin,Hybrid,No,3.2,5,72900.0,Active
+EMP01477,2021-01-14,,Customer Support,Junior,36,Munich,Hybrid,No,3.9,4,37100.0,Active
+EMP01478,2023-08-15,,Engineering,Junior,30,Hamburg,Hybrid,No,3.5,3,49600.0,Active
+EMP01479,2022-07-16,,Operations,Senior,36,Cologne,Hybrid,No,1.6,4,74700.0,Active
+EMP01480,2018-10-04,,Customer Support,Mid,34,Remote,Hybrid,No,3.8,3,53500.0,Active
+EMP01481,2019-09-14,,Finance,Lead,26,Berlin,Hybrid,No,2.3,3,97000.0,Active
+EMP01482,2018-05-06,,Operations,Junior,38,Munich,Hybrid,No,4.4,3,39200.0,Active
+EMP01483,2020-03-23,,Operations,Mid,48,Hamburg,Hybrid,No,3.8,5,58500.0,Active
+EMP01484,2020-09-27,,Sales,Senior,45,Cologne,On-site,Yes,2.1,5,79900.0,Active
+EMP01485,2022-12-17,,Engineering,Junior,23,Remote,Hybrid,No,2.9,2,52300.0,Active
+EMP01486,2020-08-31,,HR,Mid,42,Berlin,Hybrid,No,3.4,3,58100.0,Active
+EMP01487,2023-04-12,,Marketing,Mid,34,Munich,Hybrid,No,4.9,2,51700.0,Active
+EMP01488,2022-11-11,,HR,Mid,50,Hamburg,Remote,Yes,4.8,4,54500.0,Active
+EMP01489,2022-04-13,,HR,Junior,26,Cologne,On-site,No,4.7,3,37000.0,Active
+EMP01490,2023-02-07,,Engineering,Mid,23,Remote,On-site,Yes,3.8,4,56100.0,Active
+EMP01491,2023-01-16,,Sales,Mid,27,Berlin,Hybrid,No,2.6,5,49700.0,Active
+EMP01492,2019-05-27,,HR,Lead,36,Munich,Hybrid,Yes,3.5,4,79800.0,Active
+EMP01493,2023-04-25,,Marketing,Lead,35,Hamburg,Remote,Yes,3.6,4,86100.0,Active
+EMP01494,2018-09-27,,Operations,Junior,38,Cologne,On-site,No,3.8,4,43200.0,Active
+EMP01495,2022-05-23,,Marketing,Junior,41,Remote,On-site,No,3.5,3,42600.0,Active
+EMP01496,2021-08-23,,Customer Support,Mid,25,Berlin,Remote,No,2.3,3,43500.0,Active
+EMP01497,2024-03-23,2025-12-15,Engineering,Senior,40,Munich,Hybrid,No,3.5,4,81800.0,Former
+EMP01498,2024-03-05,,Operations,Senior,32,Hamburg,Hybrid,Yes,2.7,3,64900.0,Active
+EMP01499,2024-05-08,,Engineering,Mid,31,Cologne,On-site,No,3.9,2,66900.0,Active
+EMP01500,2018-02-28,,Sales,Lead,42,Remote,On-site,No,4.2,2,98600.0,Active
+EMP01501,2023-01-11,,Operations,Mid,24,Berlin,Hybrid,No,4.2,4,48900.0,Active
+EMP01502,2018-08-29,,Marketing,Mid,32,Munich,On-site,No,2.8,3,54700.0,Active
+EMP01503,2018-02-25,,Engineering,Mid,37,Hamburg,On-site,No,3.6,2,56800.0,Active
+EMP01504,2024-10-28,,Customer Support,Senior,33,Cologne,Hybrid,Yes,2.3,4,65200.0,Active
+EMP01505,2020-01-14,,Operations,Mid,23,Remote,Remote,No,4.3,3,55800.0,Active
+EMP01506,2023-07-08,,Operations,Junior,21,Berlin,Hybrid,No,3.4,4,42600.0,Active
+EMP01507,2022-04-30,,Engineering,Lead,21,Munich,On-site,Yes,1.8,4,103100.0,Active
+EMP01508,2022-11-26,,Customer Support,Mid,42,Hamburg,On-site,No,2.9,5,46700.0,Active
+EMP01509,2019-08-14,,Engineering,Senior,31,Cologne,Hybrid,No,3.5,3,73300.0,Active
+EMP01510,2024-01-29,,Operations,Junior,28,Remote,Remote,No,3.0,4,36600.0,Active
+EMP01511,2022-04-10,,Engineering,Mid,44,Berlin,Hybrid,No,5.0,2,59000.0,Active
+EMP01512,2023-07-27,,Engineering,Senior,44,Munich,Hybrid,No,4.2,2,73500.0,Active
+EMP01513,2018-05-03,,Engineering,Lead,28,Hamburg,Hybrid,No,3.8,3,88100.0,Active
+EMP01514,2020-06-10,,Operations,Junior,28,Cologne,Hybrid,No,2.0,3,40900.0,Active
+EMP01515,2022-05-07,,Sales,Junior,39,Remote,Remote,No,3.1,3,43200.0,Active
+EMP01516,2021-12-21,,Finance,Mid,26,Berlin,Hybrid,No,3.6,4,53600.0,Active
+EMP01517,2021-06-21,,Customer Support,Junior,34,Munich,On-site,No,3.5,4,37500.0,Active
+EMP01518,2018-08-11,2022-11-20,Engineering,Mid,45,Hamburg,Hybrid,Yes,2.6,1,66600.0,Former
+EMP01519,2019-11-09,2020-05-21,Operations,Mid,27,Cologne,Hybrid,No,3.1,3,58800.0,Former
+EMP01520,2020-03-21,,HR,Mid,48,Remote,On-site,No,3.0,4,58500.0,Active
+EMP01521,2024-06-01,,HR,Lead,34,Berlin,Hybrid,No,3.3,3,78600.0,Active
+EMP01522,2021-11-09,,Customer Support,Junior,29,Munich,Remote,No,3.3,5,36000.0,Active
+EMP01523,2019-04-24,,Customer Support,Mid,46,Hamburg,Remote,No,4.5,3,48200.0,Active
+EMP01524,2023-02-17,,Sales,Mid,22,Cologne,Hybrid,Yes,1.9,3,61600.0,Active
+EMP01525,2020-07-30,,Customer Support,Senior,49,Remote,Remote,No,2.9,3,61600.0,Active
+EMP01526,2021-07-05,,HR,Lead,35,Berlin,Hybrid,No,3.8,4,79200.0,Active
+EMP01527,2022-02-21,,Engineering,Senior,42,Munich,On-site,No,3.6,4,84600.0,Active
+EMP01528,2021-07-27,,Sales,Junior,33,Hamburg,Hybrid,No,3.2,3,40700.0,Active
+EMP01529,2024-01-21,,Customer Support,Junior,37,Cologne,Hybrid,No,3.0,3,35200.0,Active
+EMP01530,2020-03-08,,Operations,Mid,40,Remote,On-site,Yes,4.0,4,55300.0,Active
+EMP01531,2021-07-19,,HR,Mid,38,Berlin,Remote,No,4.5,5,47300.0,Active
+EMP01532,2022-12-16,,Operations,Senior,28,Munich,Hybrid,Yes,2.8,2,73900.0,Active
+EMP01533,2018-03-09,,Marketing,Junior,37,Hamburg,On-site,No,4.5,2,40500.0,Active
+EMP01534,2019-05-13,2022-12-04,Operations,Senior,30,Cologne,Hybrid,Yes,4.2,3,61700.0,Former
+EMP01535,2023-10-28,,HR,Junior,38,Remote,Hybrid,No,2.9,3,42100.0,Active
+EMP01536,2019-06-01,,Marketing,Mid,42,Berlin,On-site,No,2.7,2,49700.0,Active
+EMP01537,2019-09-02,,Engineering,Lead,37,Munich,Hybrid,Yes,4.7,5,96600.0,Active
+EMP01538,2018-04-16,2021-08-31,Sales,Mid,28,Hamburg,On-site,No,3.3,3,63200.0,Former
+EMP01539,2022-05-27,2025-12-15,Operations,Junior,29,Cologne,On-site,Yes,3.3,3,40200.0,Former
+EMP01540,2021-06-15,,Engineering,Mid,37,Remote,Hybrid,No,3.7,3,55600.0,Active
+EMP01541,2020-10-19,,Engineering,Senior,29,Berlin,Hybrid,No,4.5,3,86200.0,Active
+EMP01542,2020-11-09,2023-06-04,Marketing,Senior,23,Munich,Hybrid,No,3.0,4,74600.0,Former
+EMP01543,2019-01-11,,Engineering,Senior,24,Hamburg,On-site,No,5.0,4,85500.0,Active
+EMP01544,2022-03-03,,Engineering,Senior,25,Cologne,On-site,Yes,3.2,4,74700.0,Active
+EMP01545,2024-04-20,2025-10-19,Marketing,Senior,38,Remote,Hybrid,No,4.5,4,76900.0,Former
+EMP01546,2020-03-23,2023-09-28,Sales,Mid,35,Berlin,On-site,No,4.2,3,51800.0,Former
+EMP01547,2021-03-24,,Customer Support,Mid,44,Munich,Hybrid,No,4.5,3,53600.0,Active
+EMP01548,2021-04-08,,Operations,Junior,23,Hamburg,Hybrid,No,3.8,3,34900.0,Active
+EMP01549,2019-05-09,,Customer Support,Mid,37,Cologne,Hybrid,No,4.3,2,46600.0,Active
+EMP01550,2019-12-23,,Sales,Mid,33,Remote,Hybrid,No,3.0,2,62600.0,Active
+EMP01551,2020-02-23,,Marketing,Junior,30,Berlin,Remote,Yes,3.4,2,39700.0,Active
+EMP01552,2020-03-22,,Marketing,Junior,30,Munich,Hybrid,No,3.4,4,43100.0,Active
+EMP01553,2022-10-17,,Operations,Junior,32,Hamburg,On-site,Yes,3.5,4,41300.0,Active
+EMP01554,2018-02-11,,Marketing,Junior,51,Cologne,On-site,No,2.8,3,37800.0,Active
+EMP01555,2021-02-02,,Engineering,Junior,24,Remote,Hybrid,No,3.7,4,52500.0,Active
+EMP01556,2018-08-19,2022-08-25,Engineering,Mid,28,Berlin,Hybrid,No,3.8,4,69800.0,Former
+EMP01557,2021-12-06,,Sales,Junior,28,Munich,Hybrid,No,4.0,3,48500.0,Active
+EMP01558,2023-05-03,2025-08-12,Sales,Senior,21,Hamburg,On-site,Yes,2.5,2,68600.0,Former
+EMP01559,2021-08-28,,Marketing,Mid,40,Cologne,Remote,No,3.1,4,58700.0,Active
+EMP01560,2020-02-14,,Customer Support,Junior,25,Remote,Remote,No,2.6,2,42100.0,Active
+EMP01561,2018-05-04,,Customer Support,Mid,33,Berlin,On-site,No,3.5,3,54100.0,Active
+EMP01562,2024-02-06,,Engineering,Senior,29,Munich,Hybrid,No,2.6,3,71200.0,Active
+EMP01563,2024-09-28,,Operations,Junior,29,Hamburg,Hybrid,No,2.2,3,43000.0,Active
+EMP01564,2020-05-09,,Engineering,Senior,39,Cologne,Hybrid,Yes,1.9,2,89600.0,Active
+EMP01565,2019-03-08,,Marketing,Junior,40,Remote,On-site,Yes,3.3,4,43200.0,Active
+EMP01566,2019-12-09,,Finance,Senior,33,Berlin,Hybrid,No,4.3,5,69000.0,Active
+EMP01567,2024-06-27,,Customer Support,Junior,49,Munich,Hybrid,Yes,4.1,3,39900.0,Active
+EMP01568,2024-12-01,,Sales,Junior,27,Hamburg,Hybrid,Yes,3.2,3,43700.0,Active
+EMP01569,2024-08-09,,Marketing,Mid,28,Cologne,Hybrid,No,4.1,4,50200.0,Active
+EMP01570,2020-06-24,,Engineering,Senior,46,Remote,Remote,No,1.9,4,86500.0,Active
+EMP01571,2020-05-23,,Engineering,Lead,24,Berlin,On-site,No,5.0,3,96800.0,Active
+EMP01572,2021-02-22,,Customer Support,Junior,36,Munich,Hybrid,Yes,2.7,3,38400.0,Active
+EMP01573,2023-01-04,,Operations,Junior,29,Hamburg,Hybrid,Yes,3.6,4,40400.0,Active
+EMP01574,2024-05-08,,Engineering,Mid,31,Cologne,Hybrid,No,3.3,4,58100.0,Active
+EMP01575,2018-10-22,,Customer Support,Lead,34,Remote,On-site,No,1.7,3,71300.0,Active
+EMP01576,2020-09-12,,Engineering,Mid,34,Berlin,On-site,Yes,2.9,5,70200.0,Active
+EMP01577,2018-07-04,,Engineering,Mid,28,Munich,Remote,Yes,3.2,3,57200.0,Active
+EMP01578,2024-11-02,,Engineering,Senior,35,Hamburg,Hybrid,No,3.8,2,89900.0,Active
+EMP01579,2018-10-20,,Sales,Senior,43,Cologne,On-site,No,2.7,5,81800.0,Active
+EMP01580,2023-10-13,,Customer Support,Mid,21,Remote,Hybrid,No,4.0,4,50300.0,Active
+EMP01581,2022-05-23,,Engineering,Senior,25,Berlin,Remote,No,3.2,3,79500.0,Active
+EMP01582,2023-11-07,,Marketing,Junior,31,Munich,Remote,No,4.4,4,38800.0,Active
+EMP01583,2023-10-16,,Finance,Mid,57,Hamburg,On-site,No,4.0,3,55100.0,Active
+EMP01584,2022-11-13,,Customer Support,Senior,24,Cologne,Hybrid,No,3.3,4,58700.0,Active
+EMP01585,2019-12-18,,Customer Support,Mid,26,Remote,On-site,Yes,4.6,5,54300.0,Active
+EMP01586,2024-07-28,,Engineering,Lead,35,Berlin,Hybrid,No,2.5,2,94000.0,Active
+EMP01587,2023-10-29,,HR,Lead,35,Munich,Remote,No,4.2,3,76200.0,Active
+EMP01588,2024-11-30,,HR,Senior,53,Hamburg,Hybrid,No,2.6,2,71900.0,Active
+EMP01589,2023-10-21,,Marketing,Mid,35,Cologne,Hybrid,No,3.4,4,51000.0,Active
+EMP01590,2022-09-19,,Marketing,Junior,35,Remote,Hybrid,No,3.2,4,38200.0,Active
+EMP01591,2024-07-19,,Operations,Senior,33,Berlin,Hybrid,No,2.9,2,61000.0,Active
+EMP01592,2024-05-20,,Customer Support,Senior,31,Munich,Remote,No,4.3,3,60100.0,Active
+EMP01593,2018-07-19,,Operations,Mid,34,Hamburg,On-site,No,4.3,1,52900.0,Active
+EMP01594,2021-04-25,,Marketing,Mid,32,Cologne,Hybrid,Yes,2.9,3,58900.0,Active
+EMP01595,2018-01-14,,Sales,Mid,30,Remote,Hybrid,No,4.6,5,60500.0,Active
+EMP01596,2020-03-12,,Engineering,Senior,45,Berlin,On-site,No,2.8,5,90600.0,Active
+EMP01597,2023-01-19,,Customer Support,Senior,37,Munich,On-site,No,4.5,4,70600.0,Active
+EMP01598,2020-01-16,,Engineering,Mid,29,Hamburg,Hybrid,Yes,4.5,2,62400.0,Active
+EMP01599,2019-10-10,,Finance,Mid,28,Cologne,Hybrid,No,1.8,3,58200.0,Active
+EMP01600,2022-07-31,,Engineering,Senior,23,Remote,On-site,No,2.6,4,84900.0,Active
+EMP01601,2020-09-27,2024-08-20,Marketing,Mid,21,Berlin,Hybrid,Yes,4.7,4,49900.0,Former
+EMP01602,2024-06-21,,Operations,Junior,36,Munich,Hybrid,No,3.6,4,35700.0,Active
+EMP01603,2018-12-05,,HR,Mid,35,Hamburg,Hybrid,Yes,4.4,4,53500.0,Active
+EMP01604,2021-12-05,,Finance,Mid,34,Cologne,Hybrid,Yes,3.3,3,52900.0,Active
+EMP01605,2019-07-09,,Customer Support,Senior,31,Remote,Hybrid,Yes,3.5,5,70500.0,Active
+EMP01606,2022-07-31,,Sales,Mid,29,Berlin,Hybrid,Yes,3.6,1,62800.0,Active
+EMP01607,2021-04-14,,Marketing,Mid,45,Munich,Hybrid,No,3.8,2,52700.0,Active
+EMP01608,2019-04-05,,Engineering,Mid,34,Hamburg,Hybrid,Yes,4.0,5,56700.0,Active
+EMP01609,2019-04-10,,Engineering,Mid,25,Cologne,Hybrid,No,2.6,3,62700.0,Active
+EMP01610,2019-08-17,,Marketing,Junior,46,Remote,On-site,No,2.2,3,42900.0,Active
+EMP01611,2024-07-09,,Sales,Junior,43,Berlin,Hybrid,No,3.0,3,45900.0,Active
+EMP01612,2023-01-31,,Sales,Junior,38,Munich,Hybrid,No,3.9,4,47400.0,Active
+EMP01613,2018-06-20,2018-12-22,Operations,Senior,25,Hamburg,On-site,No,4.1,4,61600.0,Former
+EMP01614,2018-11-18,,Customer Support,Senior,33,Cologne,On-site,No,4.4,5,71400.0,Active
+EMP01615,2020-11-15,,HR,Junior,34,Remote,On-site,No,2.8,3,35700.0,Active
+EMP01616,2018-03-05,,Marketing,Junior,21,Berlin,Hybrid,No,3.4,3,46900.0,Active
+EMP01617,2020-10-27,,Customer Support,Lead,31,Munich,On-site,No,2.9,4,83000.0,Active
+EMP01618,2023-06-02,,Operations,Senior,41,Hamburg,On-site,No,3.9,4,66700.0,Active
+EMP01619,2018-07-11,,Marketing,Mid,37,Cologne,On-site,No,3.1,3,52100.0,Active
+EMP01620,2023-08-16,,Sales,Junior,35,Remote,Hybrid,No,4.1,4,43400.0,Active
+EMP01621,2024-08-12,,Finance,Mid,29,Berlin,Remote,No,2.9,3,51000.0,Active
+EMP01622,2021-01-01,,Sales,Junior,30,Munich,Remote,No,2.7,4,48500.0,Active
+EMP01623,2019-12-29,,Engineering,Senior,27,Hamburg,Hybrid,No,4.1,4,83100.0,Active
+EMP01624,2022-04-26,,Operations,Mid,47,Cologne,On-site,No,2.5,2,47600.0,Active
+EMP01625,2023-02-02,,Sales,Mid,33,Remote,Hybrid,No,3.2,4,61200.0,Active
+EMP01626,2024-12-17,,Operations,Senior,30,Berlin,Hybrid,No,3.8,3,67200.0,Active
+EMP01627,2019-05-03,,Engineering,Junior,24,Munich,Hybrid,No,4.1,4,48900.0,Active
+EMP01628,2023-05-15,,Finance,Senior,21,Hamburg,Remote,Yes,3.7,2,83600.0,Active
+EMP01629,2018-08-06,,Engineering,Junior,29,Cologne,Hybrid,Yes,4.3,3,41900.0,Active
+EMP01630,2020-07-25,,Customer Support,Junior,29,Remote,Hybrid,No,4.7,4,37500.0,Active
+EMP01631,2020-06-03,,Sales,Mid,29,Berlin,Hybrid,No,3.7,3,57800.0,Active
+EMP01632,2024-06-02,,Sales,Junior,45,Munich,Hybrid,No,5.0,3,48700.0,Active
+EMP01633,2023-03-19,,Sales,Junior,40,Hamburg,Hybrid,No,4.8,1,46000.0,Active
+EMP01634,2023-11-09,,Marketing,Lead,23,Cologne,Hybrid,No,3.3,3,91500.0,Active
+EMP01635,2020-02-05,,Sales,Senior,31,Remote,On-site,No,4.3,4,80300.0,Active
+EMP01636,2021-07-14,,Engineering,Mid,30,Berlin,Hybrid,No,4.8,4,67300.0,Active
+EMP01637,2022-04-07,,Finance,Junior,51,Munich,On-site,Yes,3.6,5,40500.0,Active
+EMP01638,2021-11-08,,Sales,Mid,26,Hamburg,Hybrid,No,3.4,4,56100.0,Active
+EMP01639,2023-09-25,,Marketing,Mid,34,Cologne,Hybrid,No,3.7,4,49900.0,Active
+EMP01640,2021-07-22,,Sales,Senior,32,Remote,Hybrid,No,4.6,3,74200.0,Active
+EMP01641,2019-10-28,,Customer Support,Junior,42,Berlin,On-site,No,4.1,3,36600.0,Active
+EMP01642,2022-04-04,,HR,Mid,43,Munich,Hybrid,No,2.7,3,54900.0,Active
+EMP01643,2020-01-15,,Sales,Mid,21,Hamburg,Hybrid,No,4.1,4,52800.0,Active
+EMP01644,2022-06-06,,Finance,Junior,35,Cologne,Remote,No,3.7,5,45300.0,Active
+EMP01645,2019-03-29,,Engineering,Mid,34,Remote,On-site,No,3.1,3,64900.0,Active
+EMP01646,2022-07-10,,HR,Mid,27,Berlin,On-site,No,4.1,3,54500.0,Active
+EMP01647,2022-12-09,,Customer Support,Mid,40,Munich,Hybrid,No,2.3,3,45300.0,Active
+EMP01648,2020-10-20,2024-07-26,Engineering,Mid,41,Hamburg,On-site,Yes,3.4,3,57500.0,Former
+EMP01649,2024-10-11,,Engineering,Mid,32,Cologne,Hybrid,No,3.0,5,65800.0,Active
+EMP01650,2021-04-11,,Operations,Senior,34,Remote,Hybrid,No,4.1,4,67700.0,Active
+EMP01651,2019-07-18,,Engineering,Junior,40,Berlin,Hybrid,No,4.8,2,47900.0,Active
+EMP01652,2024-11-06,,HR,Mid,21,Munich,Hybrid,Yes,3.4,3,54300.0,Active
+EMP01653,2024-02-02,,Marketing,Senior,28,Hamburg,Hybrid,Yes,2.7,4,63000.0,Active
+EMP01654,2019-08-05,,Sales,Junior,26,Cologne,Hybrid,No,4.3,3,41300.0,Active
+EMP01655,2024-01-04,,Operations,Junior,33,Remote,Hybrid,No,3.7,2,35500.0,Active
+EMP01656,2023-12-20,,Customer Support,Mid,36,Berlin,Hybrid,No,4.5,3,44400.0,Active
+EMP01657,2021-03-21,2022-09-25,Engineering,Mid,36,Munich,Hybrid,No,2.9,3,68800.0,Former
+EMP01658,2022-02-28,2025-03-02,Sales,Junior,42,Hamburg,On-site,No,3.1,3,39700.0,Former
+EMP01659,2021-08-20,,Customer Support,Mid,36,Cologne,On-site,Yes,4.4,3,47000.0,Active
+EMP01660,2020-08-27,2022-04-19,Sales,Mid,39,Remote,Remote,No,3.8,3,61200.0,Former
+EMP01661,2024-10-02,2025-07-31,HR,Junior,36,Berlin,Hybrid,Yes,2.8,1,35500.0,Former
+EMP01662,2022-06-08,,Engineering,Junior,47,Munich,Hybrid,No,3.9,5,42700.0,Active
+EMP01663,2024-06-06,,Operations,Mid,34,Hamburg,On-site,No,3.6,3,52100.0,Active
+EMP01664,2023-12-01,,Engineering,Mid,36,Cologne,Hybrid,Yes,4.0,3,66000.0,Active
+EMP01665,2018-08-01,,Marketing,Junior,46,Remote,Hybrid,No,3.7,4,45900.0,Active
+EMP01666,2020-10-22,,Engineering,Mid,28,Berlin,Remote,No,4.8,3,55100.0,Active
+EMP01667,2018-08-01,,Marketing,Senior,36,Munich,On-site,No,4.5,5,72600.0,Active
+EMP01668,2023-10-07,2025-06-23,Sales,Mid,41,Hamburg,Hybrid,Yes,2.3,3,55000.0,Former
+EMP01669,2021-11-05,,Operations,Junior,21,Cologne,On-site,No,2.6,4,36400.0,Active
+EMP01670,2022-01-16,,Engineering,Junior,33,Remote,Remote,Yes,2.7,2,47000.0,Active
+EMP01671,2023-12-22,,Sales,Senior,21,Berlin,On-site,No,3.4,4,83700.0,Active
+EMP01672,2018-09-01,,Engineering,Junior,40,Munich,Hybrid,Yes,2.1,3,47000.0,Active
+EMP01673,2021-06-23,2022-03-26,HR,Junior,48,Hamburg,Hybrid,No,1.0,3,43500.0,Former
+EMP01674,2021-08-28,2023-07-07,Customer Support,Senior,33,Cologne,Remote,No,1.4,5,57300.0,Former
+EMP01675,2019-01-15,,Sales,Mid,31,Remote,Remote,No,2.6,5,58400.0,Active
+EMP01676,2024-08-16,,Finance,Mid,33,Berlin,Hybrid,No,2.8,4,59900.0,Active
+EMP01677,2018-10-18,,Marketing,Mid,45,Munich,Remote,No,3.3,3,49400.0,Active
+EMP01678,2021-02-24,,HR,Senior,25,Hamburg,Remote,No,3.6,5,64500.0,Active
+EMP01679,2023-02-16,,Sales,Mid,44,Cologne,Hybrid,No,3.1,3,59900.0,Active
+EMP01680,2018-12-31,,HR,Mid,21,Remote,Hybrid,No,2.7,4,54200.0,Active
+EMP01681,2020-03-02,,Operations,Mid,34,Berlin,Remote,No,3.8,3,47200.0,Active
+EMP01682,2022-02-24,2025-09-17,Customer Support,Senior,21,Munich,Hybrid,No,2.3,2,61600.0,Former
+EMP01683,2023-05-28,,Marketing,Junior,41,Hamburg,On-site,Yes,2.9,4,46200.0,Active
+EMP01684,2020-11-18,,Customer Support,Junior,40,Cologne,Hybrid,No,3.4,3,34500.0,Active
+EMP01685,2021-10-17,,Sales,Mid,38,Remote,Remote,Yes,4.0,3,57100.0,Active
+EMP01686,2018-09-14,,Customer Support,Junior,36,Berlin,Hybrid,No,4.1,5,33700.0,Active
+EMP01687,2019-08-12,,Sales,Junior,37,Munich,On-site,No,3.4,4,40100.0,Active
+EMP01688,2022-08-05,,Operations,Senior,33,Hamburg,Hybrid,No,3.5,5,76800.0,Active
+EMP01689,2020-03-23,,Sales,Senior,29,Cologne,Remote,No,3.2,4,71300.0,Active
+EMP01690,2020-01-30,,Engineering,Junior,38,Remote,Hybrid,No,2.9,4,42800.0,Active
+EMP01691,2019-06-05,,Customer Support,Junior,29,Berlin,Hybrid,No,3.5,3,35200.0,Active
+EMP01692,2023-06-24,,Customer Support,Mid,21,Munich,Remote,No,4.1,5,50400.0,Active
+EMP01693,2020-10-17,,Customer Support,Junior,36,Hamburg,Hybrid,No,3.5,3,40200.0,Active
+EMP01694,2023-05-30,,Marketing,Mid,31,Cologne,Remote,No,2.5,3,59400.0,Active
+EMP01695,2021-07-07,,Operations,Mid,41,Remote,Remote,Yes,1.6,4,48600.0,Active
+EMP01696,2020-10-30,,Operations,Mid,25,Berlin,On-site,No,3.6,3,53300.0,Active
+EMP01697,2024-08-14,,Customer Support,Junior,28,Munich,Hybrid,No,2.8,2,37700.0,Active
+EMP01698,2022-04-19,,HR,Junior,45,Hamburg,Hybrid,No,2.9,4,38300.0,Active
+EMP01699,2023-02-27,,Operations,Mid,28,Cologne,Hybrid,No,1.4,3,53300.0,Active
+EMP01700,2023-12-10,,Engineering,Mid,21,Remote,On-site,No,4.1,4,67300.0,Active
+EMP01701,2024-02-17,,Customer Support,Junior,28,Berlin,On-site,No,3.5,3,38600.0,Active
+EMP01702,2020-04-16,,Engineering,Junior,26,Munich,On-site,No,4.7,2,46800.0,Active
+EMP01703,2024-08-14,,Operations,Mid,28,Hamburg,Hybrid,Yes,4.5,4,50600.0,Active
+EMP01704,2019-01-10,,Operations,Junior,45,Cologne,Hybrid,No,3.1,3,34900.0,Active
+EMP01705,2024-04-28,2024-12-17,Customer Support,Mid,36,Remote,Remote,No,3.0,4,49200.0,Former
+EMP01706,2024-06-24,,Sales,Senior,36,Berlin,Hybrid,No,3.6,1,82200.0,Active
+EMP01707,2023-09-12,,Engineering,Mid,37,Munich,Hybrid,Yes,3.1,3,68600.0,Active
+EMP01708,2021-02-11,,Finance,Senior,40,Hamburg,Hybrid,No,3.5,3,79000.0,Active
+EMP01709,2024-01-05,,Operations,Junior,33,Cologne,Hybrid,No,3.9,2,42000.0,Active
+EMP01710,2021-02-20,,Sales,Senior,34,Remote,Hybrid,No,3.8,3,74700.0,Active
+EMP01711,2023-07-26,,Customer Support,Junior,32,Berlin,Hybrid,No,3.0,4,36700.0,Active
+EMP01712,2020-10-14,,Sales,Mid,35,Munich,Hybrid,Yes,4.8,5,60700.0,Active
+EMP01713,2023-01-23,,Sales,Mid,26,Hamburg,On-site,No,1.6,3,54400.0,Active
+EMP01714,2024-12-28,,Customer Support,Senior,30,Cologne,Hybrid,Yes,3.2,5,65600.0,Active
+EMP01715,2024-02-10,,Finance,Junior,25,Remote,Hybrid,No,3.5,5,44400.0,Active
+EMP01716,2018-08-26,,Finance,Junior,34,Berlin,Hybrid,No,2.1,3,40300.0,Active
+EMP01717,2022-10-19,,Engineering,Senior,43,Munich,Remote,No,4.9,5,85200.0,Active
+EMP01718,2022-06-12,,Marketing,Lead,21,Hamburg,Hybrid,No,2.3,2,76700.0,Active
+EMP01719,2021-03-29,,Finance,Junior,22,Cologne,Remote,No,2.2,3,42400.0,Active
+EMP01720,2024-09-08,,Operations,Mid,28,Remote,Hybrid,No,3.4,5,52200.0,Active
+EMP01721,2018-04-01,,HR,Mid,42,Berlin,Hybrid,Yes,3.4,3,53100.0,Active
+EMP01722,2018-09-14,,HR,Junior,31,Munich,Hybrid,Yes,3.7,3,38400.0,Active
+EMP01723,2024-05-03,,Customer Support,Senior,40,Hamburg,On-site,No,4.5,3,70000.0,Active
+EMP01724,2021-01-13,,Finance,Senior,43,Cologne,On-site,No,3.8,4,78400.0,Active
+EMP01725,2022-07-31,,Marketing,Mid,33,Remote,Remote,No,5.0,4,57500.0,Active
+EMP01726,2019-04-17,,Sales,Junior,22,Berlin,Hybrid,No,2.9,4,41100.0,Active
+EMP01727,2019-02-05,,Marketing,Mid,35,Munich,Hybrid,No,3.1,4,49800.0,Active
+EMP01728,2018-04-22,2019-03-21,Finance,Junior,26,Hamburg,Remote,Yes,2.7,2,46000.0,Former
+EMP01729,2022-07-31,,Operations,Mid,34,Cologne,Remote,No,2.7,4,52000.0,Active
+EMP01730,2023-05-18,,Engineering,Senior,40,Remote,Hybrid,No,3.7,4,85900.0,Active
+EMP01731,2021-08-31,,Engineering,Mid,26,Berlin,On-site,No,2.7,5,66400.0,Active
+EMP01732,2018-03-13,,Customer Support,Mid,34,Munich,Hybrid,No,3.6,3,44400.0,Active
+EMP01733,2023-04-22,,Sales,Junior,35,Hamburg,Hybrid,No,4.0,4,45700.0,Active
+EMP01734,2020-09-09,,Sales,Senior,33,Cologne,Hybrid,Yes,3.0,2,68800.0,Active
+EMP01735,2020-08-26,,Operations,Senior,34,Remote,Hybrid,No,3.1,4,67500.0,Active
+EMP01736,2018-10-18,,Customer Support,Junior,25,Berlin,Remote,No,3.4,3,39800.0,Active
+EMP01737,2023-09-10,,Finance,Junior,21,Munich,Hybrid,No,3.9,2,47700.0,Active
+EMP01738,2021-10-17,,Sales,Senior,35,Hamburg,On-site,No,2.4,2,70500.0,Active
+EMP01739,2021-03-09,,Sales,Mid,37,Cologne,Hybrid,No,4.7,4,53300.0,Active
+EMP01740,2019-04-14,,Engineering,Senior,21,Remote,Hybrid,Yes,4.7,4,88300.0,Active
+EMP01741,2018-03-28,,Sales,Junior,35,Berlin,On-site,No,2.0,4,42200.0,Active
+EMP01742,2021-05-12,,Engineering,Mid,21,Munich,Hybrid,No,3.3,5,58200.0,Active
+EMP01743,2021-01-24,,Marketing,Mid,33,Hamburg,On-site,No,4.6,3,57200.0,Active
+EMP01744,2022-10-04,,Engineering,Mid,23,Cologne,Hybrid,No,2.0,3,58900.0,Active
+EMP01745,2021-09-26,,Customer Support,Mid,39,Remote,Hybrid,Yes,3.9,3,45400.0,Active
+EMP01746,2018-10-21,,Engineering,Mid,33,Berlin,Hybrid,No,4.9,3,66300.0,Active
+EMP01747,2020-09-22,2024-03-31,Engineering,Senior,23,Munich,Hybrid,No,3.2,2,75000.0,Former
+EMP01748,2018-10-25,,Engineering,Mid,33,Hamburg,Hybrid,Yes,3.8,3,54800.0,Active
+EMP01749,2018-12-11,2019-10-16,Engineering,Lead,59,Cologne,Hybrid,Yes,3.7,2,99600.0,Former
+EMP01750,2023-09-13,,Marketing,Lead,48,Remote,Hybrid,No,1.0,2,87400.0,Active
+EMP01751,2021-11-08,2022-06-21,Engineering,Junior,36,Berlin,Hybrid,No,4.6,4,50900.0,Former
+EMP01752,2018-02-05,,Engineering,Senior,41,Munich,Hybrid,No,3.6,4,74800.0,Active
+EMP01753,2019-10-21,,Operations,Lead,25,Hamburg,On-site,No,4.0,4,81800.0,Active
+EMP01754,2020-09-12,,Engineering,Senior,42,Cologne,Hybrid,No,2.0,3,82500.0,Active
+EMP01755,2019-01-12,2020-07-04,Marketing,Senior,45,Remote,Hybrid,No,2.5,4,74600.0,Former
+EMP01756,2018-05-01,2019-11-30,Sales,Mid,23,Berlin,On-site,Yes,2.2,3,59000.0,Former
+EMP01757,2018-06-15,,Marketing,Lead,21,Munich,Remote,Yes,3.4,4,96600.0,Active
+EMP01758,2018-10-23,,Finance,Mid,40,Hamburg,Hybrid,No,4.1,3,53400.0,Active
+EMP01759,2018-08-04,,Customer Support,Senior,41,Cologne,Hybrid,No,2.5,3,58000.0,Active
+EMP01760,2024-03-05,,Marketing,Junior,27,Remote,On-site,No,4.4,3,40900.0,Active
+EMP01761,2021-04-30,,Operations,Junior,32,Berlin,Hybrid,No,2.8,4,38600.0,Active
+EMP01762,2023-03-24,2025-06-20,Customer Support,Junior,30,Munich,On-site,Yes,3.7,3,38600.0,Former
+EMP01763,2020-02-22,,Operations,Senior,34,Hamburg,Remote,No,2.9,3,63600.0,Active
+EMP01764,2018-12-31,2020-04-23,Engineering,Mid,36,Cologne,Hybrid,No,3.3,5,60800.0,Former
+EMP01765,2024-11-19,,Engineering,Lead,39,Remote,Hybrid,No,3.8,3,98700.0,Active
+EMP01766,2019-06-05,,Operations,Junior,32,Berlin,On-site,No,4.2,3,42300.0,Active
+EMP01767,2022-09-23,,Engineering,Senior,40,Munich,Remote,No,4.1,1,91500.0,Active
+EMP01768,2021-01-29,,Engineering,Senior,35,Hamburg,Hybrid,No,2.3,2,81600.0,Active
+EMP01769,2024-01-09,,Engineering,Junior,34,Cologne,Hybrid,No,2.6,3,48200.0,Active
+EMP01770,2019-01-05,,Customer Support,Junior,22,Remote,On-site,Yes,3.8,3,36500.0,Active
+EMP01771,2022-07-05,,Marketing,Junior,21,Berlin,Remote,No,2.8,3,44700.0,Active
+EMP01772,2020-02-27,,Engineering,Senior,28,Munich,Hybrid,No,5.0,4,84500.0,Active
+EMP01773,2022-11-06,,Operations,Mid,40,Hamburg,Hybrid,No,3.8,3,48900.0,Active
+EMP01774,2018-04-23,,Engineering,Mid,40,Cologne,Remote,Yes,2.8,3,63500.0,Active
+EMP01775,2024-11-07,,Engineering,Mid,37,Remote,Remote,No,3.2,4,61400.0,Active
+EMP01776,2020-09-19,,HR,Senior,33,Berlin,Hybrid,No,4.0,5,73400.0,Active
+EMP01777,2019-05-08,,Sales,Mid,29,Munich,Hybrid,No,5.0,3,58900.0,Active
+EMP01778,2018-07-29,,Sales,Senior,23,Hamburg,Hybrid,No,3.7,3,78800.0,Active
+EMP01779,2023-10-23,,Operations,Senior,35,Cologne,Hybrid,No,3.0,4,72300.0,Active
+EMP01780,2020-01-01,,HR,Mid,50,Remote,Hybrid,No,4.0,1,52200.0,Active
+EMP01781,2019-01-23,,Engineering,Senior,25,Berlin,Hybrid,Yes,3.6,5,84000.0,Active
+EMP01782,2020-11-16,,Engineering,Senior,37,Munich,Remote,No,2.8,3,80500.0,Active
+EMP01783,2018-09-30,,Finance,Mid,45,Hamburg,Remote,No,3.8,2,51800.0,Active
+EMP01784,2019-11-21,2023-01-20,Operations,Junior,22,Cologne,Hybrid,No,2.3,3,37300.0,Former
+EMP01785,2023-09-04,,Finance,Senior,21,Remote,Hybrid,No,3.4,5,70400.0,Active
+EMP01786,2024-03-17,,Sales,Senior,34,Berlin,Hybrid,Yes,3.4,3,82000.0,Active
+EMP01787,2022-06-23,,Engineering,Junior,22,Munich,Remote,No,2.3,4,44200.0,Active
+EMP01788,2018-02-11,,Sales,Senior,21,Hamburg,Hybrid,No,2.4,3,72900.0,Active
+EMP01789,2022-03-10,,HR,Senior,30,Cologne,Remote,Yes,3.3,4,77200.0,Active
+EMP01790,2021-11-12,2022-12-24,Marketing,Junior,21,Remote,Remote,No,1.7,4,38800.0,Former
+EMP01791,2021-01-03,,Customer Support,Junior,46,Berlin,Hybrid,Yes,4.2,3,33500.0,Active
+EMP01792,2019-06-13,,HR,Junior,24,Munich,On-site,No,1.8,3,35900.0,Active
+EMP01793,2021-02-18,,Operations,Junior,44,Hamburg,Hybrid,Yes,2.8,4,44300.0,Active
+EMP01794,2023-12-05,,Engineering,Senior,39,Cologne,Remote,No,2.9,3,80600.0,Active
+EMP01795,2018-03-04,,Operations,Mid,29,Remote,Hybrid,Yes,3.4,3,54900.0,Active
+EMP01796,2019-07-15,,Marketing,Mid,21,Berlin,Hybrid,No,3.7,3,53800.0,Active
+EMP01797,2024-01-24,,HR,Senior,40,Munich,Remote,No,1.9,3,75800.0,Active
+EMP01798,2018-02-19,,Sales,Junior,28,Hamburg,On-site,Yes,4.0,3,46900.0,Active
+EMP01799,2022-05-26,,Customer Support,Senior,32,Cologne,Remote,No,3.5,3,64100.0,Active
+EMP01800,2023-07-07,,Operations,Senior,35,Remote,On-site,Yes,3.6,3,66900.0,Active
+EMP01801,2020-02-05,,Engineering,Mid,33,Berlin,Hybrid,Yes,2.2,4,66600.0,Active
+EMP01802,2021-01-22,,Customer Support,Senior,37,Munich,Remote,No,2.8,3,64600.0,Active
+EMP01803,2024-03-19,,Customer Support,Mid,45,Hamburg,Hybrid,No,3.1,3,43100.0,Active
+EMP01804,2022-09-03,,Engineering,Mid,26,Cologne,On-site,No,2.7,3,60600.0,Active
+EMP01805,2024-11-05,,Customer Support,Senior,49,Remote,On-site,No,2.7,3,56300.0,Active
+EMP01806,2023-05-03,2024-08-04,Sales,Mid,25,Berlin,Hybrid,No,2.9,1,55700.0,Former
+EMP01807,2024-10-25,,Operations,Junior,36,Munich,Hybrid,Yes,1.0,3,39400.0,Active
+EMP01808,2023-06-02,,HR,Junior,21,Hamburg,Hybrid,No,5.0,4,41100.0,Active
+EMP01809,2021-07-30,,Operations,Junior,39,Cologne,Hybrid,No,1.9,5,36300.0,Active
+EMP01810,2018-09-05,,Finance,Junior,27,Remote,Remote,Yes,4.3,3,44700.0,Active
+EMP01811,2023-11-13,2025-02-15,Marketing,Junior,28,Berlin,Hybrid,No,2.8,3,46100.0,Former
+EMP01812,2024-07-28,,Customer Support,Mid,30,Munich,Hybrid,No,3.7,2,51200.0,Active
+EMP01813,2024-04-04,,Customer Support,Senior,37,Hamburg,On-site,No,2.7,4,57900.0,Active
+EMP01814,2018-01-16,,Sales,Mid,31,Cologne,On-site,No,3.3,1,60000.0,Active
+EMP01815,2023-02-03,2025-12-15,Sales,Mid,36,Remote,Remote,Yes,2.4,3,49500.0,Former
+EMP01816,2020-05-28,,HR,Junior,24,Berlin,Hybrid,Yes,4.2,3,39800.0,Active
+EMP01817,2023-09-11,,Operations,Junior,32,Munich,Hybrid,Yes,2.9,3,40300.0,Active
+EMP01818,2023-12-26,,Engineering,Mid,38,Hamburg,Hybrid,No,3.3,2,55600.0,Active
+EMP01819,2021-06-29,2023-10-29,Sales,Mid,21,Cologne,Hybrid,No,1.6,4,56500.0,Former
+EMP01820,2018-09-16,,Engineering,Mid,24,Remote,Remote,No,3.8,3,55600.0,Active
+EMP01821,2019-09-30,,Marketing,Senior,29,Berlin,Hybrid,Yes,3.2,5,68500.0,Active
+EMP01822,2019-02-03,,Engineering,Junior,42,Munich,Hybrid,Yes,2.9,4,44500.0,Active
+EMP01823,2018-03-02,,Operations,Senior,41,Hamburg,Hybrid,No,3.9,4,64100.0,Active
+EMP01824,2019-01-21,,Finance,Mid,26,Cologne,Hybrid,No,3.2,3,54800.0,Active
+EMP01825,2024-04-07,,Sales,Mid,26,Remote,Hybrid,Yes,3.6,1,55200.0,Active
+EMP01826,2020-06-30,,Operations,Lead,40,Berlin,Hybrid,No,3.7,3,91500.0,Active
+EMP01827,2018-03-07,,Sales,Mid,29,Munich,On-site,No,3.8,3,49900.0,Active
+EMP01828,2019-11-04,,Finance,Junior,35,Hamburg,Remote,No,5.0,5,39800.0,Active
+EMP01829,2020-11-04,,Engineering,Senior,26,Cologne,Hybrid,Yes,4.8,5,79500.0,Active
+EMP01830,2022-02-19,,Marketing,Junior,22,Remote,Hybrid,No,3.3,3,37500.0,Active
+EMP01831,2020-01-14,,Customer Support,Senior,42,Berlin,On-site,No,3.3,3,69900.0,Active
+EMP01832,2018-08-21,2021-07-21,Finance,Senior,41,Munich,On-site,Yes,3.4,3,84200.0,Former
+EMP01833,2023-01-19,2025-12-15,Finance,Mid,23,Hamburg,Hybrid,No,2.5,1,53500.0,Former
+EMP01834,2020-06-09,,Finance,Senior,35,Cologne,Hybrid,Yes,3.7,1,86000.0,Active
+EMP01835,2021-08-27,,Sales,Lead,30,Remote,Hybrid,No,3.2,2,101400.0,Active
+EMP01836,2020-09-27,2021-06-07,Finance,Senior,46,Berlin,Hybrid,Yes,3.8,4,82600.0,Former
+EMP01837,2020-07-02,,Engineering,Lead,34,Munich,Hybrid,No,2.3,3,94500.0,Active
+EMP01838,2019-02-19,,Sales,Lead,36,Hamburg,Hybrid,Yes,3.1,3,98000.0,Active
+EMP01839,2023-12-10,,Operations,Lead,27,Cologne,Hybrid,No,2.7,4,84800.0,Active
+EMP01840,2021-07-13,,Operations,Senior,21,Remote,Hybrid,No,4.2,3,76600.0,Active
+EMP01841,2021-03-08,,Engineering,Mid,39,Berlin,Hybrid,No,2.6,3,58700.0,Active
+EMP01842,2021-02-12,,Sales,Mid,44,Munich,Remote,No,2.4,5,57800.0,Active
+EMP01843,2018-04-27,,Engineering,Senior,44,Hamburg,Hybrid,No,3.2,3,83200.0,Active
+EMP01844,2021-08-14,,Engineering,Mid,22,Cologne,On-site,Yes,4.8,3,60900.0,Active
+EMP01845,2023-06-11,,HR,Senior,35,Remote,Hybrid,No,3.1,3,70500.0,Active
+EMP01846,2018-01-12,,HR,Senior,36,Berlin,Hybrid,No,3.8,4,64400.0,Active
+EMP01847,2021-10-30,,HR,Senior,25,Munich,Remote,No,2.1,4,60400.0,Active
+EMP01848,2022-01-10,,Marketing,Mid,30,Hamburg,Remote,No,3.5,4,56600.0,Active
+EMP01849,2019-03-23,,Engineering,Mid,32,Cologne,Hybrid,No,1.6,2,57600.0,Active
+EMP01850,2020-12-05,,Marketing,Lead,33,Remote,On-site,No,3.6,4,83200.0,Active
+EMP01851,2018-05-10,,Sales,Junior,41,Berlin,Hybrid,No,3.6,3,39400.0,Active
+EMP01852,2022-08-30,,Operations,Mid,38,Munich,On-site,No,3.1,4,57700.0,Active
+EMP01853,2022-09-05,,HR,Senior,21,Hamburg,Hybrid,Yes,4.4,3,70300.0,Active
+EMP01854,2023-01-19,,Engineering,Junior,23,Cologne,Hybrid,No,2.9,1,44400.0,Active
+EMP01855,2023-06-03,,Customer Support,Senior,35,Remote,Hybrid,No,3.4,1,67000.0,Active
+EMP01856,2020-10-18,,Operations,Lead,38,Berlin,Hybrid,Yes,3.2,3,83300.0,Active
+EMP01857,2019-04-27,,Sales,Mid,21,Munich,Remote,No,4.8,3,61800.0,Active
+EMP01858,2019-11-15,,Sales,Mid,37,Hamburg,Hybrid,No,3.3,3,61600.0,Active
+EMP01859,2020-12-13,,Sales,Senior,21,Cologne,Remote,No,3.8,4,82600.0,Active
+EMP01860,2020-10-15,,Customer Support,Junior,40,Remote,On-site,No,3.0,3,38900.0,Active
+EMP01861,2020-12-01,,Sales,Senior,34,Berlin,Hybrid,No,3.7,2,72400.0,Active
+EMP01862,2023-07-06,,Finance,Lead,41,Munich,Hybrid,No,2.9,3,100000.0,Active
+EMP01863,2023-05-02,,Finance,Junior,39,Hamburg,Hybrid,No,3.1,3,48800.0,Active
+EMP01864,2022-08-18,,Customer Support,Mid,30,Cologne,Remote,No,2.6,3,53100.0,Active
+EMP01865,2021-04-11,,Sales,Lead,53,Remote,Hybrid,No,3.8,2,79800.0,Active
+EMP01866,2021-11-18,,Engineering,Lead,27,Berlin,Hybrid,No,2.2,3,106600.0,Active
+EMP01867,2019-11-18,,Engineering,Lead,23,Munich,On-site,No,3.3,4,109000.0,Active
+EMP01868,2024-11-11,,Engineering,Junior,51,Hamburg,On-site,No,3.8,4,49700.0,Active
+EMP01869,2023-03-31,,Sales,Junior,32,Cologne,Hybrid,No,4.0,3,43600.0,Active
+EMP01870,2020-04-30,2023-10-26,Finance,Junior,25,Remote,On-site,Yes,3.4,3,48300.0,Former
+EMP01871,2020-08-10,,Finance,Mid,29,Berlin,Hybrid,No,5.0,3,63000.0,Active
+EMP01872,2022-02-19,,Engineering,Senior,23,Munich,On-site,No,2.5,4,85900.0,Active
+EMP01873,2019-12-24,,Finance,Mid,44,Hamburg,Hybrid,Yes,3.2,4,59400.0,Active
+EMP01874,2021-07-18,,Marketing,Lead,41,Cologne,On-site,No,3.5,3,84200.0,Active
+EMP01875,2022-01-27,,Engineering,Mid,41,Remote,Hybrid,Yes,3.4,4,65900.0,Active
+EMP01876,2018-08-19,,HR,Mid,23,Berlin,Hybrid,No,2.1,5,52700.0,Active
+EMP01877,2023-05-21,,Marketing,Mid,43,Munich,On-site,No,4.2,3,52000.0,Active
+EMP01878,2022-09-12,,Finance,Mid,36,Hamburg,On-site,Yes,3.3,3,60100.0,Active
+EMP01879,2022-12-29,,Engineering,Mid,25,Cologne,Hybrid,No,2.3,4,66800.0,Active
+EMP01880,2020-03-06,,Operations,Mid,42,Remote,Hybrid,No,3.3,4,49100.0,Active
+EMP01881,2024-03-03,,Sales,Junior,25,Berlin,Hybrid,Yes,3.2,2,38800.0,Active
+EMP01882,2019-02-17,,Finance,Junior,22,Munich,Hybrid,No,3.5,3,38900.0,Active
+EMP01883,2018-12-25,,Sales,Mid,43,Hamburg,Remote,No,4.3,3,62100.0,Active
+EMP01884,2024-01-19,,Engineering,Junior,32,Cologne,Hybrid,No,2.8,4,45700.0,Active
+EMP01885,2022-07-23,,Customer Support,Senior,28,Remote,On-site,No,3.9,3,63500.0,Active
+EMP01886,2022-06-04,,HR,Senior,52,Berlin,On-site,No,4.5,3,67700.0,Active
+EMP01887,2018-02-26,,Engineering,Mid,27,Munich,Remote,No,2.3,3,62200.0,Active
+EMP01888,2022-06-20,,Engineering,Mid,24,Hamburg,Remote,No,4.3,1,67100.0,Active
+EMP01889,2024-08-23,2025-12-15,Operations,Senior,34,Cologne,Hybrid,No,3.2,5,72200.0,Former
+EMP01890,2020-03-15,,Customer Support,Mid,31,Remote,On-site,No,2.3,1,45000.0,Active
+EMP01891,2021-11-07,,Engineering,Mid,37,Berlin,Hybrid,No,3.6,3,64100.0,Active
+EMP01892,2022-12-02,,Engineering,Senior,28,Munich,On-site,No,3.9,3,78600.0,Active
+EMP01893,2018-05-07,,Operations,Mid,21,Hamburg,Hybrid,Yes,1.7,3,50200.0,Active
+EMP01894,2018-10-30,,Engineering,Mid,25,Cologne,Hybrid,No,3.3,5,54600.0,Active
+EMP01895,2021-09-20,,Marketing,Mid,34,Remote,Remote,No,3.2,5,57500.0,Active
+EMP01896,2023-11-16,2025-12-15,Sales,Mid,42,Berlin,On-site,Yes,1.2,4,55600.0,Former
+EMP01897,2022-11-24,,Finance,Mid,28,Munich,Hybrid,No,3.8,3,55500.0,Active
+EMP01898,2018-04-15,,Finance,Senior,24,Hamburg,On-site,Yes,3.1,3,79900.0,Active
+EMP01899,2024-02-09,,Finance,Mid,32,Cologne,Hybrid,No,4.1,4,61200.0,Active
+EMP01900,2019-12-08,2022-10-27,Operations,Junior,43,Remote,Remote,No,3.2,3,37000.0,Former
+EMP01901,2024-03-19,,Operations,Junior,21,Berlin,Hybrid,No,3.1,3,41700.0,Active
+EMP01902,2024-01-27,,Engineering,Mid,45,Munich,On-site,No,4.4,3,62300.0,Active
+EMP01903,2022-12-01,,Operations,Junior,42,Hamburg,On-site,No,2.6,3,44100.0,Active
+EMP01904,2022-09-11,,Engineering,Lead,25,Cologne,On-site,No,2.3,3,106600.0,Active
+EMP01905,2022-06-09,,Sales,Mid,33,Remote,Hybrid,Yes,3.4,5,50100.0,Active
+EMP01906,2021-01-11,,Sales,Junior,36,Berlin,Hybrid,Yes,3.9,4,43100.0,Active
+EMP01907,2022-04-23,,Marketing,Junior,36,Munich,Remote,No,2.9,2,39100.0,Active
+EMP01908,2019-12-28,,Customer Support,Senior,21,Hamburg,On-site,Yes,3.7,3,56900.0,Active
+EMP01909,2022-09-20,,Customer Support,Senior,21,Cologne,Hybrid,No,4.2,3,57200.0,Active
+EMP01910,2021-03-31,,Sales,Junior,21,Remote,Hybrid,No,3.0,3,40100.0,Active
+EMP01911,2024-09-04,,Engineering,Mid,22,Berlin,Remote,No,4.4,4,70100.0,Active
+EMP01912,2022-11-22,,Marketing,Junior,42,Munich,Hybrid,No,1.5,3,45300.0,Active
+EMP01913,2024-11-08,,Sales,Junior,30,Hamburg,Remote,No,4.8,3,48800.0,Active
+EMP01914,2024-01-25,,Marketing,Senior,37,Cologne,Remote,No,2.9,3,77700.0,Active
+EMP01915,2024-01-09,2025-12-15,Marketing,Mid,42,Remote,Hybrid,No,3.3,5,47600.0,Former
+EMP01916,2024-05-24,,Marketing,Junior,31,Berlin,On-site,No,3.8,3,45200.0,Active
+EMP01917,2023-11-26,,Customer Support,Mid,41,Munich,On-site,No,2.5,3,47400.0,Active
+EMP01918,2023-10-02,,Customer Support,Junior,30,Hamburg,On-site,Yes,4.8,3,40300.0,Active
+EMP01919,2018-07-20,,Customer Support,Mid,36,Cologne,Hybrid,Yes,3.5,4,51900.0,Active
+EMP01920,2020-09-04,2022-12-06,Customer Support,Junior,35,Remote,Hybrid,Yes,4.0,2,33900.0,Former
+EMP01921,2019-12-20,,Operations,Mid,28,Berlin,Hybrid,No,3.1,4,47600.0,Active
+EMP01922,2019-12-27,,Sales,Junior,37,Munich,On-site,No,3.4,3,44100.0,Active
+EMP01923,2022-10-13,,Engineering,Senior,36,Hamburg,On-site,No,2.4,2,91200.0,Active
+EMP01924,2024-10-07,,Operations,Senior,25,Cologne,Remote,Yes,3.1,3,64300.0,Active
+EMP01925,2022-03-05,2024-08-09,Operations,Junior,36,Remote,Hybrid,Yes,3.6,2,36000.0,Former
+EMP01926,2020-06-26,,Sales,Senior,40,Berlin,Remote,No,3.2,4,78200.0,Active
+EMP01927,2021-03-04,,Sales,Senior,41,Munich,Hybrid,Yes,3.4,5,73400.0,Active
+EMP01928,2019-09-11,,Finance,Junior,29,Hamburg,Hybrid,No,3.7,4,40300.0,Active
+EMP01929,2018-07-13,,Marketing,Senior,34,Cologne,Hybrid,No,3.6,5,73000.0,Active
+EMP01930,2020-12-11,,Customer Support,Mid,37,Remote,Hybrid,No,1.7,3,47400.0,Active
+EMP01931,2024-09-26,2025-12-15,Customer Support,Lead,36,Berlin,Hybrid,No,1.4,3,81100.0,Former
+EMP01932,2019-12-27,,Operations,Mid,37,Munich,On-site,Yes,2.8,3,49400.0,Active
+EMP01933,2021-03-22,,Sales,Lead,31,Hamburg,On-site,No,2.8,1,82700.0,Active
+EMP01934,2022-11-19,,Finance,Senior,32,Cologne,Hybrid,No,3.1,3,73900.0,Active
+EMP01935,2022-04-18,,Customer Support,Senior,35,Remote,Hybrid,No,4.3,3,69000.0,Active
+EMP01936,2022-11-09,,Engineering,Lead,37,Berlin,On-site,No,2.9,5,105500.0,Active
+EMP01937,2024-12-07,,Engineering,Mid,44,Munich,Hybrid,No,3.0,2,59000.0,Active
+EMP01938,2019-01-18,2020-05-23,Engineering,Senior,42,Hamburg,Hybrid,Yes,3.4,4,73500.0,Former
+EMP01939,2019-10-25,,Sales,Mid,40,Cologne,Hybrid,No,3.1,4,54800.0,Active
+EMP01940,2018-02-22,,Engineering,Lead,21,Remote,Remote,Yes,4.3,3,98700.0,Active
+EMP01941,2018-03-24,2019-01-12,Customer Support,Mid,30,Berlin,On-site,Yes,3.9,3,45600.0,Former
+EMP01942,2021-08-25,,Finance,Mid,26,Munich,On-site,No,2.6,4,52700.0,Active
+EMP01943,2019-12-11,,Customer Support,Mid,40,Hamburg,Remote,No,3.3,4,52500.0,Active
+EMP01944,2022-08-14,,Customer Support,Senior,31,Cologne,On-site,No,3.4,5,65700.0,Active
+EMP01945,2023-06-08,,Operations,Senior,21,Remote,Hybrid,No,2.9,3,72500.0,Active
+EMP01946,2018-04-26,,HR,Senior,33,Berlin,Hybrid,Yes,3.8,3,71500.0,Active
+EMP01947,2022-04-12,,Sales,Senior,35,Munich,On-site,No,4.2,4,80800.0,Active
+EMP01948,2024-09-09,,Engineering,Mid,32,Hamburg,Hybrid,No,3.7,4,59800.0,Active
+EMP01949,2021-06-07,,Engineering,Junior,30,Cologne,Hybrid,Yes,4.7,4,45100.0,Active
+EMP01950,2023-01-08,,Customer Support,Mid,44,Remote,Hybrid,Yes,3.3,3,50900.0,Active
+EMP01951,2019-10-15,2023-06-22,Marketing,Junior,31,Berlin,On-site,No,2.2,4,38800.0,Former
+EMP01952,2021-05-25,,Sales,Senior,39,Munich,On-site,Yes,4.2,4,75600.0,Active
+EMP01953,2024-03-11,,Engineering,Mid,34,Hamburg,Hybrid,Yes,3.5,4,66200.0,Active
+EMP01954,2020-02-26,,Finance,Lead,33,Cologne,Hybrid,No,3.4,3,102500.0,Active
+EMP01955,2020-12-02,,Engineering,Mid,30,Remote,On-site,No,3.2,2,67200.0,Active
+EMP01956,2023-02-16,,Sales,Senior,44,Berlin,On-site,No,3.5,4,83000.0,Active
+EMP01957,2019-08-13,2021-01-29,Customer Support,Lead,31,Munich,On-site,No,3.0,3,71100.0,Former
+EMP01958,2020-12-22,,Customer Support,Junior,42,Hamburg,Remote,No,2.9,4,32900.0,Active
+EMP01959,2024-02-19,,Engineering,Junior,54,Cologne,Hybrid,No,1.9,3,49900.0,Active
+EMP01960,2024-12-07,,HR,Junior,34,Remote,On-site,No,4.0,5,35100.0,Active
+EMP01961,2021-01-03,,Engineering,Mid,26,Berlin,Hybrid,No,3.1,5,65400.0,Active
+EMP01962,2022-02-17,,Engineering,Senior,31,Munich,Hybrid,No,2.7,3,90300.0,Active
+EMP01963,2019-08-13,,Engineering,Senior,28,Hamburg,Hybrid,No,4.4,4,83700.0,Active
+EMP01964,2022-05-11,,Finance,Lead,28,Cologne,Remote,No,3.7,3,86100.0,Active
+EMP01965,2020-06-19,,Engineering,Junior,25,Remote,Hybrid,Yes,3.0,4,42900.0,Active
+EMP01966,2020-03-29,,Sales,Mid,29,Berlin,On-site,No,3.3,4,60100.0,Active
+EMP01967,2018-01-21,,Sales,Lead,29,Munich,On-site,No,2.4,3,87300.0,Active
+EMP01968,2024-07-27,,Operations,Lead,32,Hamburg,On-site,No,3.6,1,88100.0,Active
+EMP01969,2023-01-04,,Sales,Senior,44,Cologne,Hybrid,No,2.9,5,70900.0,Active
+EMP01970,2024-10-27,,Sales,Junior,28,Remote,Hybrid,No,2.7,4,48100.0,Active
+EMP01971,2024-10-21,,Operations,Junior,23,Berlin,Hybrid,No,4.4,3,41200.0,Active
+EMP01972,2018-08-23,,Customer Support,Senior,33,Munich,Hybrid,No,4.6,5,56000.0,Active
+EMP01973,2022-11-02,,Marketing,Junior,33,Hamburg,On-site,Yes,3.3,3,44000.0,Active
+EMP01974,2024-05-20,,Marketing,Mid,33,Cologne,Hybrid,No,2.8,3,49900.0,Active
+EMP01975,2022-04-03,,Customer Support,Mid,34,Remote,On-site,Yes,3.5,2,48300.0,Active
+EMP01976,2019-01-29,,Marketing,Junior,41,Berlin,Remote,No,3.4,3,42400.0,Active
+EMP01977,2020-03-30,,Finance,Senior,35,Munich,Hybrid,Yes,3.8,3,82100.0,Active
+EMP01978,2022-09-12,,Sales,Junior,38,Hamburg,Hybrid,No,3.2,3,43100.0,Active
+EMP01979,2019-06-21,,Finance,Lead,21,Cologne,Hybrid,No,4.5,1,96600.0,Active
+EMP01980,2019-03-04,,Sales,Mid,47,Remote,Hybrid,No,3.9,4,62100.0,Active
+EMP01981,2021-06-30,,Sales,Mid,38,Berlin,Hybrid,No,1.9,1,54600.0,Active
+EMP01982,2024-03-22,,Marketing,Junior,28,Munich,Hybrid,No,3.8,3,36400.0,Active
+EMP01983,2019-11-05,,Engineering,Mid,22,Hamburg,Hybrid,No,4.8,3,64700.0,Active
+EMP01984,2018-04-07,,Marketing,Junior,32,Cologne,Hybrid,No,4.2,4,36300.0,Active
+EMP01985,2022-08-12,,Operations,Mid,29,Remote,On-site,Yes,2.8,5,48900.0,Active
+EMP01986,2019-07-03,,Engineering,Mid,26,Berlin,Hybrid,Yes,2.8,4,61900.0,Active
+EMP01987,2020-06-06,,Sales,Senior,30,Munich,Remote,No,3.5,1,71600.0,Active
+EMP01988,2022-03-31,,Sales,Mid,22,Hamburg,Hybrid,No,3.0,4,59500.0,Active
+EMP01989,2019-07-01,,HR,Senior,41,Cologne,Hybrid,No,4.0,3,72300.0,Active
+EMP01990,2020-01-06,,Operations,Mid,25,Remote,On-site,Yes,4.5,3,50900.0,Active
+EMP01991,2020-09-21,,Marketing,Junior,34,Berlin,Remote,No,4.5,4,40000.0,Active
+EMP01992,2024-06-13,,Marketing,Junior,32,Munich,On-site,No,3.6,3,43200.0,Active
+EMP01993,2022-05-21,,Engineering,Senior,40,Hamburg,Hybrid,No,2.2,3,73500.0,Active
+EMP01994,2018-05-12,,Marketing,Senior,50,Cologne,Remote,Yes,3.5,1,77800.0,Active
+EMP01995,2022-08-18,,Marketing,Junior,42,Remote,On-site,Yes,4.4,2,46800.0,Active
+EMP01996,2024-06-24,,Sales,Lead,36,Berlin,On-site,No,3.7,4,101700.0,Active
+EMP01997,2021-06-06,,Engineering,Junior,32,Munich,Hybrid,No,3.6,3,49800.0,Active
+EMP01998,2020-12-01,,Engineering,Junior,25,Hamburg,On-site,No,3.6,4,50300.0,Active
+EMP01999,2023-06-08,,Engineering,Mid,21,Cologne,Hybrid,No,4.1,3,63400.0,Active
+EMP02000,2022-08-11,,HR,Senior,44,Remote,Remote,No,1.5,2,77200.0,Active
+EMP02001,2024-05-06,2025-10-07,HR,Senior,26,Berlin,Remote,Yes,2.9,3,76200.0,Former
+EMP02002,2022-04-20,,Operations,Senior,37,Munich,Hybrid,No,4.5,3,63800.0,Active
+EMP02003,2023-04-12,,Marketing,Mid,42,Hamburg,On-site,No,2.7,2,58100.0,Active
+EMP02004,2019-12-31,,Marketing,Mid,36,Cologne,Remote,Yes,3.7,3,51200.0,Active
+EMP02005,2024-05-24,2025-12-15,HR,Junior,37,Remote,Hybrid,No,4.4,3,44100.0,Former
+EMP02006,2022-08-31,,Operations,Junior,28,Berlin,On-site,No,4.8,3,40000.0,Active
+EMP02007,2024-04-04,,Operations,Senior,23,Munich,Hybrid,Yes,3.9,3,65400.0,Active
+EMP02008,2019-07-18,,Customer Support,Senior,29,Hamburg,Remote,Yes,3.9,4,71600.0,Active
+EMP02009,2023-09-27,,Operations,Mid,31,Cologne,On-site,No,3.0,5,55000.0,Active
+EMP02010,2021-04-01,,Engineering,Mid,32,Remote,Remote,Yes,4.3,3,67700.0,Active
+EMP02011,2020-06-18,,Sales,Mid,21,Berlin,Remote,Yes,4.2,3,62800.0,Active
+EMP02012,2023-06-15,,HR,Junior,35,Munich,On-site,No,3.8,2,44800.0,Active
+EMP02013,2024-05-10,,Sales,Junior,35,Hamburg,On-site,No,3.9,3,43300.0,Active
+EMP02014,2018-05-21,2022-08-08,HR,Mid,34,Cologne,Hybrid,No,4.1,2,59000.0,Former
+EMP02015,2021-11-14,,Operations,Senior,27,Remote,Hybrid,No,4.3,2,71200.0,Active
+EMP02016,2022-02-15,,Sales,Junior,21,Berlin,Hybrid,No,3.3,4,47700.0,Active
+EMP02017,2021-04-16,,Sales,Mid,36,Munich,Hybrid,No,3.1,3,55000.0,Active
+EMP02018,2024-01-18,,Engineering,Senior,31,Hamburg,On-site,Yes,3.0,5,84600.0,Active
+EMP02019,2021-11-06,,Finance,Lead,36,Cologne,Hybrid,No,3.8,3,86200.0,Active
+EMP02020,2023-08-17,,Finance,Mid,37,Remote,Hybrid,No,3.4,4,64900.0,Active
+EMP02021,2020-12-31,,Engineering,Senior,39,Berlin,On-site,No,2.8,4,80700.0,Active
+EMP02022,2021-02-08,,HR,Senior,37,Munich,Hybrid,No,3.7,2,69900.0,Active
+EMP02023,2024-10-31,,Operations,Mid,41,Hamburg,On-site,No,3.0,4,57700.0,Active
+EMP02024,2023-08-01,,Sales,Lead,31,Cologne,On-site,No,3.9,4,83600.0,Active
+EMP02025,2019-02-13,,Marketing,Junior,46,Remote,On-site,No,4.4,4,38500.0,Active
+EMP02026,2021-10-13,,Finance,Mid,38,Berlin,Remote,No,2.7,2,56100.0,Active
+EMP02027,2018-04-21,,Engineering,Mid,30,Munich,Hybrid,No,2.8,3,64900.0,Active
+EMP02028,2019-09-27,,Customer Support,Senior,27,Hamburg,Hybrid,No,4.0,4,63100.0,Active
+EMP02029,2020-01-17,,Engineering,Mid,21,Cologne,On-site,No,4.2,3,67200.0,Active
+EMP02030,2022-08-06,,Customer Support,Junior,33,Remote,Hybrid,No,3.9,5,33400.0,Active
+EMP02031,2024-11-17,,Operations,Junior,48,Berlin,Hybrid,Yes,4.0,3,36100.0,Active
+EMP02032,2022-05-07,,Engineering,Junior,26,Munich,Remote,No,2.8,3,41500.0,Active
+EMP02033,2022-07-25,,Engineering,Mid,27,Hamburg,Hybrid,No,3.7,4,63000.0,Active
+EMP02034,2018-04-18,,Engineering,Mid,44,Cologne,Remote,No,4.5,3,54400.0,Active
+EMP02035,2023-04-08,,Marketing,Junior,37,Remote,Hybrid,No,4.0,5,38800.0,Active
+EMP02036,2023-08-24,,HR,Senior,50,Berlin,Hybrid,Yes,3.4,4,75000.0,Active
+EMP02037,2019-09-28,,Operations,Junior,29,Munich,Hybrid,No,4.7,1,35700.0,Active
+EMP02038,2024-04-16,,Sales,Junior,40,Hamburg,On-site,Yes,3.7,3,39900.0,Active
+EMP02039,2020-06-23,,Engineering,Mid,44,Cologne,Remote,No,4.0,4,65100.0,Active
+EMP02040,2020-05-21,,Engineering,Senior,22,Remote,On-site,Yes,4.4,3,82600.0,Active
+EMP02041,2018-10-09,,Marketing,Junior,33,Berlin,Hybrid,No,3.6,2,39500.0,Active
+EMP02042,2023-05-24,,Operations,Junior,33,Munich,On-site,No,3.1,4,35400.0,Active
+EMP02043,2023-10-23,,Engineering,Lead,35,Hamburg,On-site,Yes,3.7,2,101900.0,Active
+EMP02044,2020-08-27,,HR,Junior,24,Cologne,Remote,No,3.4,3,41500.0,Active
+EMP02045,2019-06-14,,Finance,Senior,45,Remote,Hybrid,No,3.8,1,83800.0,Active
+EMP02046,2022-06-20,,Marketing,Junior,21,Berlin,On-site,No,2.7,4,42400.0,Active
+EMP02047,2023-02-01,,Operations,Junior,39,Munich,Hybrid,No,4.5,3,38500.0,Active
+EMP02048,2023-03-05,,Customer Support,Senior,25,Hamburg,On-site,No,3.6,3,56000.0,Active
+EMP02049,2024-09-25,,Operations,Junior,36,Cologne,Remote,Yes,3.5,3,43200.0,Active
+EMP02050,2022-02-19,,Finance,Mid,29,Remote,Hybrid,No,4.2,3,65700.0,Active
+EMP02051,2023-01-26,,HR,Junior,40,Berlin,Hybrid,No,3.1,3,43300.0,Active
+EMP02052,2019-05-24,,Operations,Mid,35,Munich,Hybrid,No,5.0,1,56800.0,Active
+EMP02053,2021-11-28,,Marketing,Mid,38,Hamburg,On-site,No,3.1,3,60400.0,Active
+EMP02054,2019-04-20,,Marketing,Senior,32,Cologne,On-site,No,4.3,2,72900.0,Active
+EMP02055,2023-02-05,,Sales,Junior,51,Remote,Remote,No,3.6,4,47100.0,Active
+EMP02056,2020-12-01,,Marketing,Mid,49,Berlin,Hybrid,No,3.6,4,54100.0,Active
+EMP02057,2023-02-09,,Engineering,Senior,39,Munich,Remote,Yes,3.2,5,86300.0,Active
+EMP02058,2018-05-22,,Operations,Junior,41,Hamburg,Hybrid,No,3.3,2,40300.0,Active
+EMP02059,2021-08-11,,Customer Support,Junior,21,Cologne,Hybrid,No,4.0,2,42100.0,Active
+EMP02060,2019-09-15,,Finance,Senior,29,Remote,Hybrid,Yes,4.8,3,69500.0,Active
+EMP02061,2019-11-08,,Finance,Junior,31,Berlin,Hybrid,No,2.6,3,46900.0,Active
+EMP02062,2018-03-30,2020-08-12,Operations,Junior,26,Munich,On-site,Yes,4.0,3,39200.0,Former
+EMP02063,2020-06-30,,Engineering,Senior,31,Hamburg,Hybrid,No,4.7,4,91700.0,Active
+EMP02064,2024-10-26,,Engineering,Lead,42,Cologne,Remote,No,1.9,4,93700.0,Active
+EMP02065,2020-08-17,,Engineering,Mid,22,Remote,On-site,No,4.4,5,63600.0,Active
+EMP02066,2023-09-07,,Sales,Mid,30,Berlin,Hybrid,No,2.7,4,50100.0,Active
+EMP02067,2019-05-06,2019-12-03,Engineering,Mid,32,Munich,Hybrid,No,4.1,3,66600.0,Former
+EMP02068,2024-03-01,,Customer Support,Mid,27,Hamburg,Hybrid,No,3.3,3,46400.0,Active
+EMP02069,2018-11-18,,Customer Support,Senior,42,Cologne,Hybrid,No,3.8,4,61100.0,Active
+EMP02070,2019-08-17,,Marketing,Senior,29,Remote,Hybrid,Yes,4.1,4,75500.0,Active
+EMP02071,2020-07-04,,Operations,Junior,30,Berlin,Hybrid,No,3.4,3,45000.0,Active
+EMP02072,2020-09-25,,Finance,Junior,39,Munich,Hybrid,No,3.1,4,49300.0,Active
+EMP02073,2023-01-02,,Customer Support,Mid,43,Hamburg,On-site,No,2.9,3,46000.0,Active
+EMP02074,2023-10-26,,Engineering,Senior,38,Cologne,On-site,Yes,3.7,4,91800.0,Active
+EMP02075,2018-11-12,,Finance,Mid,34,Remote,Hybrid,No,3.3,3,55700.0,Active
+EMP02076,2023-07-18,,Operations,Lead,27,Berlin,Hybrid,Yes,3.8,2,88200.0,Active
+EMP02077,2023-11-16,2025-12-15,Finance,Junior,33,Munich,On-site,No,4.0,3,45500.0,Former
+EMP02078,2024-07-02,2025-12-15,Operations,Senior,37,Hamburg,On-site,Yes,3.3,3,69100.0,Former
+EMP02079,2019-05-24,,Marketing,Senior,34,Cologne,Hybrid,No,2.5,3,63400.0,Active
+EMP02080,2020-02-15,,Operations,Senior,33,Remote,Hybrid,No,3.6,3,70300.0,Active
+EMP02081,2022-12-23,,HR,Senior,25,Berlin,Hybrid,Yes,4.8,3,74700.0,Active
+EMP02082,2021-12-15,,Customer Support,Junior,35,Munich,Hybrid,No,3.1,3,32800.0,Active
+EMP02083,2019-10-14,,Operations,Junior,41,Hamburg,Remote,No,4.6,3,38000.0,Active
+EMP02084,2021-05-11,,Customer Support,Senior,39,Cologne,Hybrid,No,3.6,3,56100.0,Active
+EMP02085,2024-06-21,,Operations,Junior,34,Remote,On-site,No,3.9,3,34900.0,Active
+EMP02086,2023-12-06,,Engineering,Junior,23,Berlin,On-site,No,4.5,3,51200.0,Active
+EMP02087,2021-09-25,,Operations,Junior,45,Munich,On-site,No,3.5,3,38400.0,Active
+EMP02088,2023-01-16,,Sales,Mid,37,Hamburg,Hybrid,No,3.1,5,52200.0,Active
+EMP02089,2019-07-31,,HR,Lead,21,Cologne,Remote,No,3.5,4,90000.0,Active
+EMP02090,2019-07-07,,Sales,Mid,34,Remote,Hybrid,No,2.0,5,49800.0,Active
+EMP02091,2019-08-03,,Finance,Mid,24,Berlin,Hybrid,Yes,2.6,4,59100.0,Active
+EMP02092,2021-05-14,,Sales,Junior,21,Munich,Hybrid,Yes,3.2,1,39500.0,Active
+EMP02093,2022-12-31,,Engineering,Senior,38,Hamburg,Remote,Yes,4.1,4,75200.0,Active
+EMP02094,2024-01-25,,Operations,Junior,39,Cologne,Remote,No,3.7,2,43400.0,Active
+EMP02095,2018-06-23,,Engineering,Senior,33,Remote,On-site,No,3.9,1,85500.0,Active
+EMP02096,2023-06-12,,Sales,Junior,26,Berlin,On-site,Yes,3.6,4,46800.0,Active
+EMP02097,2023-11-12,,Customer Support,Senior,27,Munich,Hybrid,No,2.9,3,70400.0,Active
+EMP02098,2022-08-22,,Engineering,Senior,50,Hamburg,Hybrid,Yes,3.2,3,81500.0,Active
+EMP02099,2024-11-30,,Sales,Mid,32,Cologne,Hybrid,No,3.2,3,61200.0,Active
+EMP02100,2019-08-09,,Operations,Mid,29,Remote,Hybrid,No,1.0,3,51200.0,Active
+EMP02101,2021-09-03,,Engineering,Senior,32,Berlin,On-site,Yes,3.9,4,75300.0,Active
+EMP02102,2019-01-29,,Engineering,Mid,31,Munich,Remote,No,2.8,4,65000.0,Active
+EMP02103,2019-08-07,,HR,Mid,37,Hamburg,Hybrid,Yes,3.0,1,58200.0,Active
+EMP02104,2021-09-27,2024-03-17,Engineering,Junior,29,Cologne,On-site,No,3.3,5,52500.0,Former
+EMP02105,2022-02-03,,Customer Support,Lead,30,Remote,On-site,Yes,4.2,3,77700.0,Active
+EMP02106,2023-05-27,,Sales,Senior,31,Berlin,On-site,Yes,5.0,3,78400.0,Active
+EMP02107,2020-08-09,,Finance,Mid,30,Munich,Hybrid,No,2.6,2,64500.0,Active
+EMP02108,2023-09-12,,Engineering,Mid,40,Hamburg,Hybrid,No,4.7,3,69000.0,Active
+EMP02109,2018-06-29,,Sales,Lead,51,Cologne,Hybrid,No,3.1,4,88400.0,Active
+EMP02110,2021-05-06,,Finance,Junior,31,Remote,On-site,No,2.7,5,46300.0,Active
+EMP02111,2024-06-18,,Engineering,Junior,35,Berlin,Remote,No,3.8,3,45300.0,Active
+EMP02112,2022-12-18,,Engineering,Mid,26,Munich,Hybrid,No,3.1,3,58500.0,Active
+EMP02113,2018-09-12,,Finance,Mid,27,Hamburg,Remote,No,2.6,3,57400.0,Active
+EMP02114,2020-02-02,,Engineering,Senior,22,Cologne,Hybrid,No,3.8,5,87800.0,Active
+EMP02115,2023-12-16,,Sales,Senior,32,Remote,Hybrid,Yes,3.9,3,83200.0,Active
+EMP02116,2023-07-20,,Sales,Junior,29,Berlin,On-site,Yes,3.4,3,38400.0,Active
+EMP02117,2022-08-29,,Operations,Mid,31,Munich,Hybrid,No,4.8,4,54600.0,Active
+EMP02118,2018-04-05,,Customer Support,Senior,28,Hamburg,On-site,No,4.1,4,66200.0,Active
+EMP02119,2022-06-30,,Engineering,Mid,36,Cologne,On-site,No,3.3,3,54700.0,Active
+EMP02120,2020-05-19,,Customer Support,Mid,21,Remote,Remote,No,3.5,3,51600.0,Active
+EMP02121,2018-05-25,2022-04-10,Customer Support,Mid,38,Berlin,Hybrid,No,3.6,2,54000.0,Former
+EMP02122,2024-09-14,,Sales,Lead,32,Munich,Remote,Yes,3.6,4,80000.0,Active
+EMP02123,2022-03-18,,HR,Junior,32,Hamburg,Hybrid,No,3.3,4,45300.0,Active
+EMP02124,2022-06-03,,Operations,Mid,41,Cologne,Hybrid,No,3.0,3,50400.0,Active
+EMP02125,2019-01-23,,Customer Support,Mid,31,Remote,Remote,No,3.3,3,46600.0,Active
+EMP02126,2024-08-24,,Operations,Mid,43,Berlin,On-site,No,3.4,3,55000.0,Active
+EMP02127,2018-01-27,2022-05-26,Customer Support,Junior,25,Munich,On-site,No,3.6,3,37600.0,Former
+EMP02128,2022-12-12,2024-06-27,Sales,Junior,34,Hamburg,On-site,No,3.2,5,43500.0,Former
+EMP02129,2022-11-19,,Engineering,Senior,40,Cologne,On-site,Yes,4.3,4,83600.0,Active
+EMP02130,2018-01-07,,Engineering,Senior,21,Remote,Hybrid,Yes,4.1,4,84300.0,Active
+EMP02131,2021-08-29,,Marketing,Senior,37,Berlin,Remote,Yes,5.0,4,72600.0,Active
+EMP02132,2023-07-26,,Engineering,Senior,36,Munich,On-site,Yes,3.7,3,89800.0,Active
+EMP02133,2019-07-06,,HR,Mid,29,Hamburg,Hybrid,No,3.5,4,53500.0,Active
+EMP02134,2023-01-14,,Operations,Mid,45,Cologne,Hybrid,No,2.9,4,52000.0,Active
+EMP02135,2022-12-07,,Operations,Junior,33,Remote,Hybrid,No,3.9,3,44500.0,Active
+EMP02136,2022-12-23,,Operations,Senior,48,Berlin,Hybrid,Yes,1.4,1,60600.0,Active
+EMP02137,2019-04-06,,Operations,Junior,21,Munich,Hybrid,No,3.2,3,36600.0,Active
+EMP02138,2020-04-01,,Marketing,Mid,47,Hamburg,On-site,No,5.0,4,51700.0,Active
+EMP02139,2018-01-05,,Engineering,Senior,32,Cologne,Hybrid,Yes,4.5,3,80300.0,Active
+EMP02140,2024-01-10,,Engineering,Junior,21,Remote,Remote,No,3.4,4,45300.0,Active
+EMP02141,2018-04-16,,Sales,Junior,32,Berlin,Remote,No,2.9,3,41400.0,Active
+EMP02142,2018-10-10,,Operations,Senior,46,Munich,On-site,No,3.5,4,69300.0,Active
+EMP02143,2022-01-11,,Finance,Lead,37,Hamburg,Hybrid,Yes,2.5,3,95400.0,Active
+EMP02144,2022-03-27,,Operations,Senior,33,Cologne,Hybrid,No,3.2,4,70600.0,Active
+EMP02145,2022-09-03,,Operations,Lead,38,Remote,Hybrid,No,2.3,1,75700.0,Active
+EMP02146,2023-05-10,,Engineering,Lead,29,Berlin,Hybrid,No,4.1,3,91900.0,Active
+EMP02147,2021-08-25,,Engineering,Junior,46,Munich,On-site,Yes,4.2,3,45500.0,Active
+EMP02148,2018-02-19,2020-04-06,Marketing,Junior,32,Hamburg,On-site,No,3.0,4,46700.0,Former
+EMP02149,2019-11-24,,Operations,Mid,24,Cologne,Hybrid,No,3.4,4,56500.0,Active
+EMP02150,2019-08-28,,Operations,Senior,33,Remote,Remote,Yes,3.8,2,68200.0,Active
+EMP02151,2022-09-19,,Engineering,Mid,28,Berlin,Hybrid,No,4.4,3,64500.0,Active
+EMP02152,2018-04-18,,Customer Support,Senior,29,Munich,Hybrid,No,2.6,3,72100.0,Active
+EMP02153,2020-12-23,,Operations,Mid,27,Hamburg,Hybrid,Yes,2.7,5,58300.0,Active
+EMP02154,2019-05-12,,Customer Support,Mid,33,Cologne,On-site,No,3.4,1,43900.0,Active
+EMP02155,2018-03-27,,Engineering,Senior,33,Remote,Hybrid,No,3.9,3,83800.0,Active
+EMP02156,2019-05-21,2023-02-19,Operations,Senior,28,Berlin,On-site,No,1.8,4,60200.0,Former
+EMP02157,2022-04-26,,Engineering,Junior,36,Munich,Hybrid,No,4.5,3,46900.0,Active
+EMP02158,2024-05-27,,Engineering,Mid,21,Hamburg,Hybrid,No,3.0,3,54500.0,Active
+EMP02159,2023-06-14,,Finance,Mid,30,Cologne,Hybrid,No,3.0,4,60100.0,Active
+EMP02160,2020-03-18,,Operations,Junior,34,Remote,Hybrid,Yes,4.0,4,40100.0,Active
+EMP02161,2023-04-05,,Finance,Junior,33,Berlin,On-site,No,2.5,2,47300.0,Active
+EMP02162,2020-02-02,,Engineering,Mid,36,Munich,Hybrid,No,4.0,3,56300.0,Active
+EMP02163,2019-01-02,,Operations,Senior,40,Hamburg,Hybrid,No,2.8,3,60500.0,Active
+EMP02164,2024-11-09,,Engineering,Junior,28,Cologne,Hybrid,No,3.0,3,51000.0,Active
+EMP02165,2023-08-06,,Sales,Junior,31,Remote,On-site,Yes,3.2,3,48200.0,Active
+EMP02166,2023-10-08,,Finance,Senior,26,Berlin,Remote,No,3.8,3,68400.0,Active
+EMP02167,2018-08-18,,Finance,Lead,33,Munich,Hybrid,No,3.0,3,89100.0,Active
+EMP02168,2018-03-08,,Sales,Mid,31,Hamburg,Hybrid,No,2.9,4,59400.0,Active
+EMP02169,2018-06-20,,Marketing,Senior,37,Cologne,Remote,Yes,5.0,3,72800.0,Active
+EMP02170,2018-12-24,,Engineering,Mid,47,Remote,On-site,No,2.1,4,66800.0,Active
+EMP02171,2024-07-30,,Engineering,Mid,22,Berlin,On-site,No,5.0,5,60000.0,Active
+EMP02172,2020-09-05,,Sales,Lead,51,Munich,Remote,No,2.9,3,96200.0,Active
+EMP02173,2024-01-16,,HR,Mid,22,Hamburg,Hybrid,No,3.4,5,49300.0,Active
+EMP02174,2021-04-10,,HR,Senior,34,Cologne,Hybrid,No,4.1,2,60900.0,Active
+EMP02175,2023-08-24,,Engineering,Junior,33,Remote,Hybrid,No,2.9,3,46800.0,Active
+EMP02176,2019-05-09,,Engineering,Junior,44,Berlin,Hybrid,No,5.0,5,48200.0,Active
+EMP02177,2024-02-15,,Sales,Mid,42,Munich,Remote,No,3.5,3,58300.0,Active
+EMP02178,2020-07-10,,Operations,Mid,37,Hamburg,Hybrid,No,4.0,3,45500.0,Active
+EMP02179,2021-11-25,,Finance,Senior,58,Cologne,On-site,No,4.2,3,73400.0,Active
+EMP02180,2022-12-05,,Engineering,Lead,50,Remote,Hybrid,No,3.4,3,98300.0,Active
+EMP02181,2022-08-13,,Engineering,Senior,30,Berlin,Hybrid,No,4.0,4,74200.0,Active
+EMP02182,2021-01-14,,Sales,Junior,23,Munich,On-site,No,2.4,4,47100.0,Active
+EMP02183,2021-04-28,,Operations,Mid,29,Hamburg,Hybrid,No,1.6,3,54300.0,Active
+EMP02184,2020-11-17,,HR,Senior,32,Cologne,Hybrid,No,4.2,3,77200.0,Active
+EMP02185,2023-05-27,,Operations,Senior,38,Remote,Hybrid,No,1.7,4,64200.0,Active
+EMP02186,2020-02-05,,Customer Support,Junior,24,Berlin,Hybrid,No,4.3,3,38400.0,Active
+EMP02187,2020-03-21,,Marketing,Senior,27,Munich,On-site,No,3.5,4,65800.0,Active
+EMP02188,2021-03-30,,Engineering,Lead,30,Hamburg,On-site,No,3.7,3,94500.0,Active
+EMP02189,2021-07-20,,Sales,Junior,28,Cologne,Remote,Yes,3.3,4,39900.0,Active
+EMP02190,2022-09-15,,Marketing,Mid,33,Remote,Hybrid,No,3.7,3,58700.0,Active
+EMP02191,2020-06-14,,Engineering,Lead,40,Berlin,Hybrid,No,4.6,4,97500.0,Active
+EMP02192,2018-10-17,,Operations,Mid,30,Munich,On-site,Yes,2.6,4,54600.0,Active
+EMP02193,2024-03-22,,Marketing,Junior,25,Hamburg,Hybrid,No,2.6,3,42800.0,Active
+EMP02194,2022-12-04,,Operations,Junior,39,Cologne,Hybrid,Yes,2.9,3,42300.0,Active
+EMP02195,2023-03-24,,Marketing,Mid,42,Remote,Hybrid,Yes,2.9,3,56100.0,Active
+EMP02196,2022-07-27,,Customer Support,Mid,39,Berlin,Hybrid,No,4.3,2,48900.0,Active
+EMP02197,2019-04-28,,Engineering,Junior,36,Munich,Hybrid,No,2.8,4,45200.0,Active
+EMP02198,2021-02-01,2022-05-03,Engineering,Mid,37,Hamburg,On-site,No,2.7,4,57200.0,Former
+EMP02199,2019-04-06,,Engineering,Junior,21,Cologne,On-site,Yes,3.5,3,45400.0,Active
+EMP02200,2019-02-06,,Sales,Senior,27,Remote,Hybrid,No,5.0,1,64700.0,Active
